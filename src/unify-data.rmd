@@ -25,20 +25,23 @@ processed_dir <- here::here("data", "processed")
 taxa_files <- list.files(processed_dir, pattern = "taxa.csv$", recursive = TRUE, full.names = TRUE)
 distributions_files <- list.files(processed_dir, pattern = "distributions.csv$", recursive = TRUE, full.names = TRUE)
 
+# Version: COL26.9 XR (Catalogue of Life 2026-09-25 XR)
+col_id <- 316691
+col_reference <- "Bánki, O., Roskov, Y., Döring, M., Ower, G., Hernández Robles, D. R., Plata Corredor, C. A., Stjernegaard Jeppesen, T., Örn, A., Pape, T., Hobern, D., Garnett, S., Little, H., DeWalt, R. E., Miller, J., Orrell, T., Aalbu, R., Abbott, J., Abreu, C., Acero P, A., et al. (2026). Catalogue of Life (2026-09-25 XR). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgz9s"
+
 taxon <-
   do.call(rbind, purrr::map(taxa_files, read.csv)) |>
-  dplyr::arrange(as.numeric(.data$nubKey)) |>
+  dplyr::arrange(.data$taxonKey) |>
   dplyr::mutate(
-    taxonID = paste0("https://www.gbif.org/species/", .data$nubKey),
+    taxonID = paste0("col:", .data$taxonKey),
     scientificName = .data$scientificName,
-    kingdom = .data$kingdom,
     taxonRank = .data$taxonRank,
     taxonRemarks = "", # e.g. Sources considered for this taxon: https://doi.org/10.14284/347
     language = "en",
     license = "http://creativecommons.org/licenses/by/4.0/legalcode",
     rightsHolder = "",
-    bibliographicCitation = paste0("https://www.gbif.org/species/", .data$nubKey, ": ", .data$scientificName, " in GBIF Secretariat. GBIF Backbone Taxonomy. Checklist dataset https://doi.org/10.15468/39omei"),
-    references = paste0("https://www.gbif.org/species/", .data$nubKey),
+    bibliographicCitation = paste0("https://www.checklistbank.org/dataset/", col_id, "/taxon/", .data$taxonKey, ": ", .data$scientificName, " in", col_reference),
+    references = paste0("https://www.checklistbank.org/dataset/", col_id, "/taxon/", .data$taxonKey),
     institutionCode = "",
     datasetID = NA_character_, # doi of dataset
     datasetName = "The OneSTOP list of Introduced and Invasive Species of the European Union",
@@ -46,21 +49,21 @@ taxon <-
     ) |>
   dplyr::distinct() |>
   dplyr::select(
-    "taxonID", "scientificName", "kingdom", "taxonRank", "taxonRemarks",
-    "language", "license", "rightsHolder", "bibliographicCitation",
-    "references", "institutionCode", "datasetID", "datasetName"
+    "taxonID", "scientificName", "taxonRank", "taxonRemarks", "language",
+    "license", "rightsHolder", "bibliographicCitation", "references",
+    "institutionCode", "datasetID", "datasetName"
   )
 
 distributions <-
   do.call(rbind, purrr::map(distributions_files, read.csv)) |>
-  dplyr::arrange(as.numeric(.data$nubKey)) |>
+  dplyr::arrange(.data$taxonKey) |>
   dplyr::mutate(
-    taxonID = paste0("https://www.gbif.org/species/", .data$nubKey)
+    taxonID = paste0("col:", .data$taxonKey)
   ) |>
   dplyr::distinct() |>
   dplyr::select(
-    "taxonID", "countryCode", "occurrenceStatus", "establishmentMeans",
-    "degreeOfEstablishment", "pathway", "eventDate", "source"
+    "taxonID", "countryCode", "establishmentMeans", "degreeOfEstablishment",
+    "pathway", "eventDate", "source"
     )
 ```
 
