@@ -10,7 +10,7 @@ output: html_document
 ## Install elodea
 
 ```{r}
-pak::pak("onestop-project/elodea")
+# pak::pak("onestop-project/elodea")
 ```
 
 ## Load libraries
