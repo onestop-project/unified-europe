@@ -10,7 +10,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1009,CQKD,"Ameiurus melas (Rafinesque, 1820)",species
 1010,CQKG,"Ameiurus nebulosus (Lesueur, 1819)",species
 1011,CX4J,Amorpha fruticosa L.,species
-1012,8G39F,"Anguillicoloides crassus (Kuwahara, Niimi & Itagaki, 1974) Moravec & Taraschewski, 1988",species
+1012,8FT42,"Anguillicola crassus Kuwahara, Niimi & Itagaki, 1974",species
 1014,H6QS,Asclepias syriaca L.,species
 1015,8VVDD,Avena L.,genus
 1016,67YM7,Azolla filiculoides Lam.,species
@@ -42,16 +42,16 @@ taxonID,taxonKey,scientificName,taxonRank
 1042,YG75,"Cornu aspersum (O. F. Müller, 1774)",species
 1043,YNJJ,"Corvus splendens Vieillot, 1817",species
 1044,326B3,"Ctenopharyngodon idella (Valenciennes, 1844)",species
-1046,MYXHM,"Cydalima perspectalis (Walker, 1859)",species
+1046,ZXL8,"Cryptographis perspectalis Walker, 1859",species
 1048,359LJ,"Diamysis pengoi (Czerniavsky, 1882)",species
 1049,364SH,"Dikerogammarus bispinosus Martynov, 1925",species
 1050,364SM,"Dikerogammarus haemobaphes (Eichwald, 1841)",species
 1051,364SQ,"Dikerogammarus villosus (Sowinsky, 1894)",species
 1052,37M79,"Dreissena polymorpha (Pallas, 1771)",species
-1055,8R7XK,Dysphania aristata (L.) Mosyakin & Clemants,species
+1055,8RBN3,Teloxys aristata (L.) Moq.,species
 1056,38HFQ,Echinocystis lobata (Michx.) Torr. & A.Gray,species
-1057,38J24,"Echinogammarus ischnus (Stebbing, 1899)",species
-1058,38J3W,"Echinogammarus trichiatus (Martynov, 1932)",species
+1057,TC9N,"Chaetogammarus ischnus (Stebbing, 1899)",species
+1058,69NMB,"Chaetogammarus trichiatus Martynov, 1932",species
 1059,38X9R,Elaeagnus angustifolia L.,species
 1060,398JK,Eleusine indica (L.) Gaertn.,species
 1061,39C7P,Elodea canadensis Michx.,species
@@ -61,8 +61,8 @@ taxonID,taxonKey,scientificName,taxonRank
 1065,6GNJG,Erigeron annuus (L.) Pers.,species
 1066,6GNBD,Erigeron canadensis L.,species
 1067,3B3LX,"Eriocheir sinensis H. Milne Edwards, 1853",species
-1068,3DFNC,"Euxinia sarsi (Sowinsky, 1898)",species
-1069,3DFND,"Euxinia weidemanni (G.O. Sars, 1896)",species
+1068,7ZKYY,"Pontogammarus sarsi (Sowinsky, 1898)",species
+1069,7ZKYZ,"Pontogammarus weidemanni (G.O. Sars, 1896)",species
 1070,3DXV3,"Felis catus Linnaeus, 1758",species
 1071,6HQDF,"Ferrissia californica (Rowell, 1863)",species
 1072,6JMHT,Fraxinus pennsylvanica Marshall,species
@@ -94,12 +94,12 @@ taxonID,taxonKey,scientificName,taxonRank
 1101,6R26H,"Lumbricus rubellus Hoffmeister, 1843",species
 1102,3Z8P3,"Melanoides tuberculata (O. F. Müller, 1774)",species
 1103,4353G,"Micropterus salmoides (Lacepède, 1802)",species
-1104,4468D,Monochoria korsakowii Regel & Maack,species
+1104,8X3TX,Pontederia korsakowii (Regel & Maack) M.Pell. & C.N.Horn,species
 1105,743PJ,"Mylopharyngodon piceus (Richardson, 1846)",species
 1106,6RRQT,"Myocastor coypus (Molina, 1782)",species
 1107,46HS5,"Neogobius fluviatilis (Pallas, 1814)",species
 1108,6RW9X,"Neogobius melanostomus (Pallas, 1814)",species
-1109,46WF6,"Neovison vison (Schreber, 1777)",species
+1109,R6M2J,"Neogale vison (Schreber, 1777)",species
 1110,73ZTD,"Niphargogammarus intermedius Cărăușu, 1943",species
 1111,73ZSZ,"Niphargoides corpulentus G.O. Sars, 1895",species
 1112,4859P,"Nyctereutes procyonoides (Gray, 1834)",species
@@ -108,7 +108,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1115,48XQP,Oenothera biennis L.,species
 1116,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
 1117,49JSC,"Ondatra zibethicus (Linnaeus, 1766)",species
-1118,7W5YK,"Orconectes limosus (Rafinesque, 1817)",species
+1118,7TVRJ,"Faxonius limosus (Rafinesque, 1817)",species
 1119,6T53D,"Oreochromis mossambicus (Peters, 1852)",species
 1120,6SSRC,"Oreochromis niloticus (Linnaeus, 1758)",species
 1121,75F72,Oxalis corniculata L.,species
@@ -150,8 +150,8 @@ taxonID,taxonKey,scientificName,taxonRank
 1161,4T7YV,Robinia pseudoacacia L.,species
 1162,799R2,Rudbeckia laciniata L.,species
 1163,6YGST,Senecio inaequidens DC.,species
-1164,4X3VD,"Shablogammarus chablensis (Cărăușu, 1943)",species
-1165,4X3VF,"Shablogammarus subnudus (G.O. Sars, 1896)",species
+1164,6YLXH,"Shablogammarus shablensis (Cărăușu, 1943)",species
+1165,9X65B,"Obesogammarus subnudus (G.O. Sars, 1896)",species
 1166,4XJB8,"Sinanodonta woodiana (I. Lea, 1834)",species
 1167,4Y76S,Solidago canadensis L.,species
 1168,6Z4X2,Solidago gigantea Aiton,species
@@ -173,7 +173,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1184,5B777,Veronica persica Poir.,species
 1185,7L734,"Vespa velutina nigrithorax Buysson, 1905",subspecies
 1186,5BM7V,Vitis vulpina L.,species
-1188,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,subspecies
+1188,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.,variety
 1190,5C4YT,Xanthium spinosum L.,species
 1191,7G6SB,Xanthium strumarium L.,species
 1192,5CRWR,"Yogmelina limana Karaman & Barnard, 1979",species

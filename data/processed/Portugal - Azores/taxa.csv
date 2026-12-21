@@ -15,7 +15,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38320,LCHHJ,"Amphibalanus amphitrite (Darwin, 1854)",species
 38321,LCHL9,"Amphibalanus eburneus (Gould, 1841)",species
 38322,LCHL9,"Amphibalanus eburneus (Gould, 1841)",species
-38323,DCBB,Anacyclus australis Sieber ex Spreng.,species
+38323,YYM5,Cotula australis (Sieber ex Spreng.) Hook.fil.,species
 38324,DVQN,Andryala integrifolia L.,species
 38325,DVQN,Andryala integrifolia L.,species
 38326,DVQN,Andryala integrifolia L.,species
@@ -34,11 +34,11 @@ taxonID,taxonKey,scientificName,taxonRank
 38345,H3L8,Arundo donax L.,species
 38346,H5WL,"Ascidia interrupta Heller, 1878",species
 38347,LQ38J,Asparagopsis taxiformis (Delile) Trevisan,species
-38348,8S3GB,Aster squamatus (Spreng.) Hieron. ex Sodiro,species
+38348,8S8WY,Symphyotrichum squamatum (Spreng.) G.L.Nesom,species
 38349,67YM7,Azolla filiculoides Lam.,species
 38350,5VYG8,Bacopa monnieri (L.) Pennell,species
-38351,MMNX2,"Balanus eburneus Gould, 1841",species
-38352,MMQNL,"Balanus perforatus Bruguière, 1789",species
+38351,LCHL9,"Amphibalanus eburneus (Gould, 1841)",species
+38352,RCDCN,"Perforatus perforatus (Bruguière, 1789)",species
 38353,MMNXQ,"Balanus trigonus Darwin, 1854",species
 38354,MMNXQ,"Balanus trigonus Darwin, 1854",species
 38355,MMNXQ,"Balanus trigonus Darwin, 1854",species
@@ -73,7 +73,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38388,M9ZRK,Caulerpa prolifera (P. Forsskal) Lamouroux,species
 38389,MB2CP,Caulerpa webbiana Mont.,species
 38390,S8CR,Centranthus ruber (L.) DC.,species
-38391,VL8NQ,Ceramium cingulatum Weber Bosse,species
+38391,MPHKQ,"Ceramium cimbricum H.E.Petersen, 1924",species
 38393,VFCZ,"Ciona intestinalis (Linnaeus, 1767)",species
 38394,VJJT,Cirsium vulgare (Savi) Ten.,species
 38396,VV7W,"Clavelina lepadiformis (Müller, 1776)",species
@@ -106,8 +106,8 @@ taxonID,taxonKey,scientificName,taxonRank
 38428,37QK2,Drosanthemum floribundum (Haw.) Schwantes,species
 38430,38QWY,"Ectopleura crocea (Agassiz, 1862)",species
 38431,38QWY,"Ectopleura crocea (Agassiz, 1862)",species
-38432,6DXH3,Egeria densa Planch.,species
-38433,38V65,Eichhornia crassipes (Mart.) Solms,species
+38432,39C7S,Elodea densa (Planch.) Casp.,species
+38433,4LTW6,Pontederia crassipes Mart.,species
 38434,6F8WM,"Engina turbinella (Kiener, 1836)",species
 38435,6GNL6,Erigeron bonariensis L.,species
 38436,6GNBD,Erigeron canadensis L.,species
@@ -171,8 +171,8 @@ taxonID,taxonKey,scientificName,taxonRank
 38500,84QN6,"Mycale Gray, 1867",genus
 38501,458YG,Myriophyllum aquaticum (Vell.) Verdc.,species
 38502,73T5L,"Mytilus edulis Linnaeus, 1758",species
-38503,QJGSG,"Neosiphonia harveyi (J.W.Bailey) M.-S.Kim, H.-G.Choi, Guiry & G.W.Saunders, 2001",species
-38504,VL8MQ,Neosiphonia sphaerocarpa (Børgesen) M.-S.Kim & I.K.Lee,species
+38503,RRQT6,Polysiphonia harveyi Bailey,species
+38504,VJR4K,Melanothamnus sphaerocarpus (Børgesen) Díaz-Tapia & Maggs,species
 38505,4722B,Nephrolepis cordifolia (L.) C.Presl,species
 38506,48696,Nymphaea alba L.,species
 38507,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
@@ -188,17 +188,17 @@ taxonID,taxonKey,scientificName,taxonRank
 38517,4DW4Y,Paspalum dilatatum Poir.,species
 38518,4DW5G,Paspalum distichum L.,species
 38519,76CHM,"Pelophylax perezi (López-Seoane, 1885)",species
-38521,76LBW,Pennisetum villosum Fresen.,species
+38521,S5H5,Cenchrus longisetus M.C.Johnst.,species
 38522,6V3PB,"Perca fluviatilis Linnaeus, 1758",species
 38523,RCDCN,"Perforatus perforatus (Bruguière, 1789)",species
 38524,4F8P4,"Perophora viridis Verrill, 1871",species
 38525,4F9QY,Persicaria capitata (Buch.-Ham. ex D.Don) H.Gross,species
-38526,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
-38527,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
-38528,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
-38529,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
-38530,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
-38531,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
+38526,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
+38527,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
+38528,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
+38529,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
+38530,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
+38531,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
 38532,4GRNB,Phormium tenax J.R.Forst. & G.Forst.,species
 38535,4HGZ8,"Physella acuta (Draparnaud, 1805)",species
 38536,4HM9F,Phytolacca americana L.,species
@@ -212,11 +212,11 @@ taxonID,taxonKey,scientificName,taxonRank
 38552,4L4HT,"Polyclinum aurantium Milne Edwards, 1841",species
 38553,4LV2Q,"Popillia japonica Newman, 1838",species
 38554,7WLRT,"Procambarus clarkii (Girard, 1852)",species
-38555,S9Y5W,"Pseudaletia unipuncta (Haworth, 1809)",species
+38555,945LQ,"Mythimna (Pseudaletia) unipuncta (Haworth, 1809)",species
 38556,SKMNN,"Pterosiphonia pinnulata (Kützing) Maggs & Hommersand, 1993",species
 38557,4QYBQ,"Pyura tessellata (Forbes, 1848)",species
 38558,4QYBQ,"Pyura tessellata (Forbes, 1848)",species
-38559,4R9F3,"Radix balthica (Linnaeus, 1758)",species
+38559,D7YW,"Ampullaceana balthica (Linnaeus, 1758)",species
 38561,4RM6W,"Rattus rattus (Linnaeus, 1758)",species
 38562,4S4H5,Rhaphiolepis indica (L.) Lindl.,species
 38563,4T27V,Ricinus communis L.,species
@@ -233,7 +233,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38576,4VCFN,"Schizoporella unicornis (Johnston in Wood, 1844)",species
 38577,4VZ46,Scrophularia auriculata L.,species
 38578,4Y39K,Solanum mauritianum Scop.,species
-38579,4Y5GK,Soleirolia soleirolii (Req.) Dandy,species
+38579,4DMCN,Parietaria soleirolii (Req.) Spreng.,species
 38581,4YF5V,Spartium junceum L.,species
 38583,SYN5M,"Sphaerotrichia divaricata (C.Agardh) Kylin, 1940",species
 38584,SYN5M,"Sphaerotrichia divaricata (C.Agardh) Kylin, 1940",species

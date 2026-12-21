@@ -37,7 +37,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122546,67HW6,Anthriscus caucalis M.Bieb.,species
 122547,5VHVT,Anthriscus cerefolium (L.) Hoffm.,species
 122548,F2W4,Antirrhinum majus L.,species
-122551,LNQKQ,Arachis hypogea L.,species
+122551,G2TD,Arachis hypogaea L.,species
 122555,VJT6M,"Armoracia rusticana G.Gaertn., B.Mey. & Scherb.",species
 122556,GTSZ,Aronia melanocarpa (Michx.) Elliott,species
 122557,GVZ9,Artemisia abrotanum L.,species
@@ -53,26 +53,26 @@ taxonID,taxonKey,scientificName,taxonRank
 122569,GWWW,Artemisia sieversiana Ehrh. ex Willd.,species
 122570,H6QS,Asclepias syriaca L.,species
 122571,HBJ4,Asparagus officinalis L.,species
-122574,99GDX,Aster × salignus Willd.,species
-122575,HR98,Aster × versicolor Willd.,species
+122574,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom,species
+122575,7B6K8,Symphyotrichum × versicolor (Willd.) G.L.Nesom,species
 122576,688F5,Atriplex hortensis L.,species
 122577,JLPB,Atriplex sagittata Borkh.,species
 122578,JLPX,Atriplex sibirica L.,species
 122579,JLR8,Atriplex tatarica L.,species
 122580,JLWL,Atropa belladonna L.,species
 122581,K49Z,"Axis axis (Erxleben, 1777)",species
-122582,MMQBK,"Balanus improvisus Darwin, 1854",species
+122582,LCHLX,"Amphibalanus improvisus (Darwin, 1854)",species
 122583,KVC3,Bassia hyssopifolia (Pall.) Kuntze,species
 122584,L65P,Beckmannia syzigachne (Steud.) Fernald,species
 122585,LKQK,Bergenia crassifolia (L.) Fritsch,species
 122586,LS97,Bidens frondosa L.,species
 122587,MJ92,Borago officinalis L.,species
 122588,5WRC3,"Branta canadensis (Linnaeus, 1758)",species
-122589,CX97R,Brassica elongata subsp. elongata,subspecies
-122590,5G24W,Brassica elongata subsp. integrifolia (Boiss.) Breistr.,subspecies
+122589,C7BDG,Guenthera persica subsp. persica,subspecies
+122590,8GMLC,Guenthera persica (Boiss. & Hohen.) D.A.German,species
 122591,N7ZK,Brassica juncea (L.) Czern.,species
 122592,N82B,Brassica napus L.,species
-122593,M53VZ,Brassica nigra (L.) W.D.J.Koch,species
+122593,C8744,Rhamphospermum nigrum (L.) Al-Shehbaz,species
 122595,NDDV,Bromus squarrosus L.,species
 122596,NFXS,Brunnera macrophylla (Adams) I.M.Johnst.,species
 122597,NJ97,Bryonia alba L.,species
@@ -89,7 +89,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122611,S6FY,Centaurea diffusa Lam.,species
 122612,69GB5,Centaurea iberica Trevis. ex Spreng.,species
 122613,SK4D,Cerastium biebersteinii DC.,species
-122616,SKXT,Cerasus tomentosa (Thunb.) Wall.,species
+122616,4N99T,Prunus tomentosa Thunb.,species
 122620,SSYB,"Cercopagis pengoi (Ostroumov, 1891)",species
 122621,T56N,"Cervus nippon Temminck, 1838",species
 122622,69MTX,Chaenomeles japonica (Thunb.) Lindl. ex Spach,species
@@ -99,7 +99,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122627,TFDJ,Chaiturus marrubiastrum (L.) Ehrh. ex Rchb.,species
 122628,MQ247,Chara connivens Salzm. ex A.Braun,species
 122629,5XQWG,"Chelicorophium curvispinum (G.O. Sars, 1895)",species
-122636,92Y28,Chenopodium strictum Roth,species
+122636,TX8H,Chenopodium album L.,species
 122637,TXNQ,Chenopodium vulvaria L.,species
 122638,5XZS4,Chondrilla pauciflora Ledeb.,species
 122639,5YD8L,Chorispora tenella (Pall.) DC.,species
@@ -107,7 +107,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122643,WX9R,Colchicum autumnale L.,species
 122644,XFFY,Commelina communis L.,species
 122645,XV57,Conringia orientalis (L.) Dumort.,species
-122646,XV7V,Consolida orientalis (Gay) Schrödinger,species
+122646,34HZZ,Delphinium ajacis L.,species
 122648,6B288,"Cordylophora caspia (Pallas, 1771)",species
 122649,6B29X,"Coregonus muksun (Pallas, 1814)",species
 122650,YDB5,"Coregonus peled (Gmelin, 1789)",species
@@ -117,7 +117,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122656,YP2H,Corydalis capnoides (L.) Pers.,species
 122658,6B7N7,Cosmos bipinnatus Cav.,species
 122659,YXYX,Cotoneaster horizontalis Decne.,species
-122660,YY2R,Cotoneaster lucidus Schltdl.,species
+122660,YXTH,Cotoneaster acutifolius Turcz.,species
 122661,YY39,Cotoneaster melanocarpus G.Lodd.,species
 122662,7NTPV,"Craspedacusta Lankester, 1880",genus
 122663,Z88C,Crataegus mollis (Torr. & A.Gray) Scheele,species
@@ -158,7 +158,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122708,3BBHY,Erysimum cuspidatum (M.Bieb.) DC.,species
 122709,6H3WR,Erysimum marschallianum Andrz. ex M.Bieb.,species
 122710,3BBRH,Erysimum repandum L.,species
-122711,3BBSR,"Erysimum strictum G.Gaertn., B.Mey. & Scherb.",species
+122711,6GS8F,Erysimum virgatum Roth,species
 122712,3BH52,Eschscholzia californica Cham.,species
 122713,3CNHH,Euphorbia cyparissias L.,species
 122714,3CQ74,Euphorbia peplus L.,species
@@ -166,11 +166,11 @@ taxonID,taxonKey,scientificName,taxonRank
 122716,3DS9T,Fagopyrum tataricum (L.) Gaertn.,species
 122717,3DSK5,Fagus sylvatica L.,species
 122718,3DT58,Falcaria vulgaris Bernh.,species
-122719,933X5,Fragaria ananassa Duchesne,species
+122719,6JK32,Fragaria × ananassa (Weston) Rozier,species
 122720,4KYG,Fragaria L.,genus
 122721,6JN3T,Fraxinus americana L.,species
 122722,6JVSD,Galanthus nivalis L.,species
-122724,3F2Q5,Galatella punctata (Waldst. & Kit.) Nees,species
+122724,7JT9Q,Galatella sedifolia subsp. sedifolia,subspecies
 122725,3F55R,Galinsoga parviflora Cav.,species
 122726,3F55T,Galinsoga quadriradiata Ruiz & Pav.,species
 122727,3F8M6,"Gammarus tigrinus Sexton, 1939",species
@@ -189,7 +189,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122741,3HXYK,Gypsophila perfoliata L.,species
 122742,3HXZH,Gypsophila repens L.,species
 122743,3K5WN,Helianthus grosseserratus M.Martens,species
-122744,B467Y,Helianthus lenticularis Douglas ex Lindl.,species
+122744,3K5TS,Helianthus annuus L.,species
 122745,6LHPB,Helianthus petiolaris Nutt.,species
 122747,3K62W,Helianthus strumosus L.,species
 122748,3K63N,Helianthus tuberosus L.,species
@@ -200,23 +200,23 @@ taxonID,taxonKey,scientificName,taxonRank
 122754,3KXGJ,Heracleum sosnowskyi Manden.,species
 122755,3L53Y,Hesperis matronalis L.,species
 122756,3L55M,Hesperis pycnotricha Borbás & Degen,species
-122757,3LKCV,Hibiscus trionum L.,species
+122757,58W7X,Trionum annuum Medik.,species
 122758,3M2F8,Hippophae rhamnoides L.,species
 122761,3MNYC,Hordeum jubatum L.,species
 122763,3MNZ5,Hordeum marinum Huds.,species
-122764,3MP3C,Hordeum spontaneum K.Koch,species
+122764,5HZ82,Hordeum vulgare subsp. spontaneum (K.Koch) Asch. & Graebn.,subspecies
 122765,6MNPZ,Hylotelephium sieboldii (Regel) H.Ohba,species
 122766,3NGSC,Hylotelephium spectabile (Boreau) H.Ohba,species
 122767,3NM47,Hyoscyamus pusillus L.,species
 122768,6MR5M,"Hypophthalmichthys molitrix (Valenciennes, 1844)",species
-122769,6MT5F,Hyssopus officinalis L.,species
+122769,CD7P2,Dracocephalum officinale subsp. officinale,subspecies
 122770,3P79B,Iberis amara L.,species
 122771,3P7D4,Iberis umbellata L.,species
 122772,3PB88,"Ictalurus punctatus (Rafinesque, 1818)",species
 122773,3PJSV,Impatiens glandulifera Royle,species
 122774,3PK9K,Impatiens parviflora DC.,species
 122775,3PT6J,Inula helenium L.,species
-122777,DS868,Ipomoea hederacea var. hederacea,variety
+122777,3PWL6,Ipomoea nil (L.) Roth,species
 122778,6MWFS,Ipomoea purpurea (L.) Roth,species
 122779,3PZQ9,Iris × germanica L.,species
 122781,3QRSG,Juglans cinerea L.,species
@@ -229,8 +229,8 @@ taxonID,taxonKey,scientificName,taxonRank
 122790,3SKVM,Lathyrus hirsutus L.,species
 122791,3SKYF,Lathyrus odoratus L.,species
 122792,3SL39,Lathyrus tuberosus L.,species
-122795,3T4LV,Lembotropis nigricans (L.) Griseb.,species
-122796,6P8RY,Lens culinaris Medik.,species
+122795,6C9KZ,Cytisus nigricans L.,species
+122796,5BCRM,Vicia lens (L.) Coss. & Germ.,species
 122797,6P99B,Lepidium campestre (L.) W.T.Aiton,species
 122798,6P8ZX,Lepidium densiflorum Schrad.,species
 122799,6PBG5,Lepidium latifolium L.,species
@@ -253,7 +253,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122817,3VZH4,Lonicera tatarica L.,species
 122818,6R28C,Lunaria annua L.,species
 122819,7JZ5G,Lunaria annua subsp. annua,subspecies
-122820,5JFLB,Lunaria annua subsp. pachyrhiza (Borbás) Hayek,subspecies
+122820,C7NTY,Lunaria annua subsp. pachyrrhiza (Borbás) Maire & Petitm.,subspecies
 122821,3WFL5,Lupinus polyphyllus Lindl.,species
 122822,3WHGX,Luzula luzuloides (Lam.) Dandy & Wilmott,species
 122825,3WKGV,Lycium barbarum L.,species
@@ -282,7 +282,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122853,73SNC,Narcissus pseudonarcissus L.,species
 122854,6S5ZD,Nasturtium officinale W.T.Aiton,species
 122855,6RW9X,"Neogobius melanostomus (Pallas, 1814)",species
-122856,46WF6,"Neovison vison (Schreber, 1777)",species
+122856,R6M2J,"Neogale vison (Schreber, 1777)",species
 122857,46XFX,Nepeta amoena Stapf,species
 122858,46XJB,Nepeta cataria L.,species
 122859,46XMQ,Nepeta grandiflora M.Bieb.,species
@@ -301,7 +301,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122872,49JSC,"Ondatra zibethicus (Linnaeus, 1766)",species
 122873,49L68,Onobrychis viciifolia Scop.,species
 122875,49LG8,Onopordum acanthium L.,species
-122876,7W5YK,"Orconectes limosus (Rafinesque, 1817)",species
+122876,7TVRJ,"Faxonius limosus (Rafinesque, 1817)",species
 122877,758GT,Ornithogalum nutans L.,species
 122878,758K8,Ornithogalum umbellatum L.,species
 122879,758C8,Ornithopus sativus Brot.,species
@@ -309,7 +309,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122881,74ZBP,"Oryctolagus cuniculus (Linnaeus, 1758)",species
 122882,4B9VF,"Ovis aries Linnaeus, 1758",species
 122883,75F72,Oxalis corniculata L.,species
-122884,7NJ5J,Oxalis repens Thunb.,species
+122884,7MBKG,Oxalis corniculata var. atropurpurea Planch.,variety
 122887,7W7FR,"Pacifastacus leniusculus (Dana, 1852)",species
 122890,4CD8S,Panicum capillare L.,species
 122891,4CDHS,Panicum dichotomiflorum Michx.,species
@@ -382,7 +382,7 @@ taxonID,taxonKey,scientificName,taxonRank
 122969,4TCN9,Rorippa austriaca (Crantz) Besser,species
 122970,4TCXN,Rosa blanda Aiton,species
 122972,4TDX9,Rosa rugosa Thunb.,species
-122973,799ZY,Rosa virginiana Herrm.,species
+122973,5KY2N,Rosa virginiana subsp. virginiana,subspecies
 122974,6X9M4,Rubus odoratus L.,species
 122975,4TMB7,Rudbeckia hirta L.,species
 122976,799R2,Rudbeckia laciniata L.,species
@@ -439,7 +439,7 @@ taxonID,taxonKey,scientificName,taxonRank
 123050,56HWX,Thladiantha dubia Bunge,species
 123053,7BYQC,Tiarella cordifolia L.,species
 123054,7CC2T,Tilia platyphyllos Scop.,species
-123055,5LKYC,Tragopogon dubius subsp. major (Jacq.) Vollm.,subspecies
+123055,5LKYB,Tragopogon dubius subsp. dubius,subspecies
 123056,TLNGN,"Tribolium destructor Uyttenboogaart, 1933",species
 123057,58PVS,Trifolium incarnatum L.,species
 123058,58Q4Z,Trifolium resupinatum L.,species
@@ -450,7 +450,7 @@ taxonID,taxonKey,scientificName,taxonRank
 123063,59KYV,Tulipa gesneriana L.,species
 123064,59L6K,Tulipa sylvestris L.,species
 123065,59PPD,Turgenia latifolia (L.) Hoffm.,species
-123066,7F85Y,Vaccaria hispanica (Mill.) Rauschert,species
+123066,3HY44,Gypsophila vaccaria (L.) Sm.,species
 123067,85LF,Vaccinium L.,genus
 123068,7FBNK,Valerianella locusta (L.) Laterr.,species
 123069,7FPGM,Verbascum blattaria L.,species
@@ -464,8 +464,8 @@ taxonID,taxonKey,scientificName,taxonRank
 123077,5BFGJ,Vinca minor L.,species
 123078,5BH9J,Viola odorata L.,species
 123080,5BM7B,Vitis vinifera L.,species
-123081,5BSJ3,Vulpia myuros (L.) C.C.Gmel.,species
-123082,5C4XD,Xanthium albinum (Widder) H.Scholz & Sukopp,species
+123081,6HT4F,Festuca myuros L.,species
+123082,5S56R,Xanthium orientale var. albinum (Widder) Adema & M.T.Jansen,variety
 123083,5C4YT,Xanthium spinosum L.,species
 123084,7G6SB,Xanthium strumarium L.,species
-123085,TW5H4,Zizania latifolia (Griseb.) Stapf,species
+123085,8X9SZ,Zizania latifolia (Griseb.) Hance ex F.Muell.,species

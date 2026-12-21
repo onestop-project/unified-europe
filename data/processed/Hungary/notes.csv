@@ -1,8 +1,8 @@
 taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1003,BCBF,Ailanthus altissima Swingle,scientificName_replaced_by_backbone_name,BCBF,Ailanthus altissima (Mill.) Swingle
 1007,BWJDR,"Amathillina cristata G.O.Sars, 1894",scientificName_replaced_by_backbone_name,BWJDR,"Amathillina cristata Grimm in G.O. Sars, 1894"
-1012,8G39F,"Anguillicoloides crassus (Kuwahara, Niimi & Itagaki, 1974) Moravec & Taraschewski, 1988",merged_with_accepted,8G39F,"Anguillicoloides crassus (Kuwahara, Niimi & Itagaki, 1974) Moravec & Taraschewski, 1988"
-1013,675W9,"Anodonta woodiana (I.Lea, 1834)",no_matching_distribution,675W9,"Anodonta (Pteranodon) woodiana I. Lea, 1834"
+1012,8G39F,"Anguillicoloides crassus (Kuwahara, Niimi & Itagaki, 1974) Moravec & Taraschewski, 1988",merged_with_accepted,8FT42,"Anguillicola crassus Kuwahara, Niimi & Itagaki, 1974"
+1013,675W9,"Anodonta woodiana (I.Lea, 1834)",no_matching_distribution,4XJB8,"Sinanodonta woodiana (I. Lea, 1834)"
 1017,36X4,Azolla Lamarck,scientificName_replaced_by_backbone_name,36X4,Azolla Lam.
 1027,TC9W,"Chaetogammarus placidus (G.O.Sars, 1896)",scientificName_replaced_by_backbone_name,TC9W,"Chaetogammarus placidus (G.O. Sars, 1896)"
 1028,7TP24,"Chaetogammarus warpachowskyi Sars, 1897",scientificName_replaced_by_backbone_name,7TP24,"Chaetogammarus warpachowskyi (G.O. Sars, 1894)"
@@ -17,42 +17,42 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1039,5ZYZK,"Corbicula fluminea (O.F.Müller, 1774)",scientificName_replaced_by_backbone_name,5ZYZK,"Corbicula fluminea (O. F. Müller, 1774)"
 1042,YG75,"Cornu aspersum (O.F.Müller, 1774)",scientificName_replaced_by_backbone_name,YG75,"Cornu aspersum (O. F. Müller, 1774)"
 1045,32LNF,Cuscuta campestris Yunck.,no_matching_distribution,32LNF,Cuscuta campestris Yunck.
-1046,MYXHM,"Cydalima perspectalis (Walker, 1859)",merged_with_accepted,MYXHM,"Cydalima perspectalis (Walker, 1859)"
-1047,7LNBW,Cyperus esculentus var. leptostachyus Boeckeler,no_matching_distribution,7LNBW,Cyperus esculentus var. leptostachyus Boeckeler
-1053,5GYWG,"Dreissena rostriformis bugensis Andrusov, 1897",no_matching_distribution,5GYWG,"Dreissena rostriformis bugensis Andrusov, 1897"
-1054,37Z6M,Duchesnea indica (Andr.) Focke,no_matching_distribution,37Z6M,Duchesnea indica (Andrews) Focke
-1055,8R7XK,Dysphania aristata (L.) Mosyakin & Clemants,merged_with_accepted,8R7XK,Dysphania aristata (L.) Mosyakin & Clemants
+1046,MYXHM,"Cydalima perspectalis (Walker, 1859)",merged_with_accepted,ZXL8,"Cryptographis perspectalis Walker, 1859"
+1047,7LNBW,Cyperus esculentus var. leptostachyus Boeckeler,no_matching_distribution,33C6P,Cyperus esculentus L.
+1053,5GYWG,"Dreissena rostriformis bugensis Andrusov, 1897",no_matching_distribution,37M64,"Dreissena bugensis Andrusov, 1897"
+1054,37Z6M,Duchesnea indica (Andr.) Focke,no_matching_distribution,VM7PL,Potentilla indica (Andrews) Th.Wolf
+1055,8R7XK,Dysphania aristata (L.) Mosyakin & Clemants,merged_with_accepted,8RBN3,Teloxys aristata (L.) Moq.
 1056,38HFQ,Echinocystis lobata Torr. & A.Gray,scientificName_replaced_by_backbone_name,38HFQ,Echinocystis lobata (Michx.) Torr. & A.Gray
-1057,38J24,"Echinogammarus ischnus (Stebbing, 1899)",merged_with_accepted,38J24,"Echinogammarus ischnus (Stebbing, 1899)"
-1058,38J3W,"Echinogammarus trichiatus (Martynov, 1932)",merged_with_accepted,38J3W,"Echinogammarus trichiatus (Martynov, 1932)"
+1057,38J24,"Echinogammarus ischnus (Stebbing, 1899)",merged_with_accepted,TC9N,"Chaetogammarus ischnus (Stebbing, 1899)"
+1058,38J3W,"Echinogammarus trichiatus (Martynov, 1932)",merged_with_accepted,69NMB,"Chaetogammarus trichiatus Martynov, 1932"
 1062,39C89,Elodea nuttallii St.John,scientificName_replaced_by_backbone_name,39C89,Elodea nuttallii (Planch.) H.St.John
 1064,6GCW8,Erechtites hieracifolia (L.) Raf.,scientificName_replaced_by_backbone_name,6GCW8,Erechtites hieraciifolius (L.) Raf. ex DC.
 1065,6GNJG,Erigeron annuus Pers.,scientificName_replaced_by_backbone_name,6GNJG,Erigeron annuus (L.) Pers.
 1067,3B3LX,"Eriocheir sinensis H.Milne Edwards, 1853",scientificName_replaced_by_backbone_name,3B3LX,"Eriocheir sinensis H. Milne Edwards, 1853"
-1068,3DFNC,"Euxinia sarsi (Sowinsky, 1898)",merged_with_accepted,3DFNC,"Euxinia sarsi (Sowinsky, 1898)"
-1069,3DFND,"Euxinia weidemanni (G.O.Sars, 1896)",merged_with_accepted,3DFND,"Euxinia weidemanni (G.O. Sars, 1896)"
-1077,6JXQG,"Gasterosteus gymnurus Cuvier, 1829",no_matching_distribution,6JXQG,"Gasterosteus gymnurus Cuvier, 1829"
+1068,3DFNC,"Euxinia sarsi (Sowinsky, 1898)",merged_with_accepted,7ZKYY,"Pontogammarus sarsi (Sowinsky, 1898)"
+1069,3DFND,"Euxinia weidemanni (G.O.Sars, 1896)",merged_with_accepted,7ZKYZ,"Pontogammarus weidemanni (G.O. Sars, 1896)"
+1077,6JXQG,"Gasterosteus gymnurus Cuvier, 1829",no_matching_distribution,3FCKT,"Gasterosteus aculeatus Linnaeus, 1758"
 1078,3GJJH,"Gmelina aestuarica Carausu, 1943",scientificName_replaced_by_backbone_name,3GJJH,"Gmelina aestuarica Cărăușu, 1943"
 1081,3KQ9P,"Hemimysis anomala G.O.Sars, 1907",scientificName_replaced_by_backbone_name,3KQ9P,"Hemimysis anomala G.O. Sars, 1907"
-1084,6MFMD,Humulus japonicus Sieb. & Zucc.,no_matching_distribution,6MFMD,Humulus japonicus Siebold & Zucc.
+1084,6MFMD,Humulus japonicus Sieb. & Zucc.,no_matching_distribution,6MFNV,Humulus scandens (Lour.) Merr.
 1085,6MJYZ,Hydrocotyle ranunculoides L.f.,scientificName_replaced_by_backbone_name,6MJYZ,Hydrocotyle ranunculoides L.fil.
 1090,6MWSH,"Iphigenella acanthopoda G.O.Sars, 1896",scientificName_replaced_by_backbone_name,6MWSH,"Iphigenella acanthopoda G.O. Sars, 1896"
-1091,3QF3V,Iva xanthifolia Nutt.,no_matching_distribution,3QF3V,Iva xanthiifolia Nutt.
+1091,3QF3V,Iva xanthifolia Nutt.,no_matching_distribution,6C4GJ,Cyclachaena xanthiifolia (Nutt.) Fresen.
 1092,3QK5Q,"Jaera sarsi Valkanov, 1936",scientificName_replaced_by_backbone_name,3QK5Q,"Jaera (Jaera) sarsi Valkanov, 1936"
 1094,6NJLF,"Katamysis warpachowskyi G.O.Sars, 1893",scientificName_replaced_by_backbone_name,6NJLF,"Katamysis warpachowskyi G.O. Sars, 1893"
 1095,3S6CY,"Lanceogammarus andrussowi (G.O.Sars, 1896)",scientificName_replaced_by_backbone_name,3S6CY,"Lanceogammarus andrussowi (G.O. Sars, 1896)"
 1096,CM46N,"Lasius neglectus van Loon, Boomsma & Andrásfalvy, 1990",scientificName_replaced_by_backbone_name,CM46N,"Lasius neglectus Van Loon et al., 1990"
 1100,3VKPP,"Lithoglyphus naticoides (C.Pfeiffer, 1828)",scientificName_replaced_by_backbone_name,3VKPP,"Lithoglyphus naticoides (C. Pfeiffer, 1828)"
 1102,3Z8P3,"Melanoides tuberculata (O.F.Müller, 1774)",scientificName_replaced_by_backbone_name,3Z8P3,"Melanoides tuberculata (O. F. Müller, 1774)"
-1104,4468D,Monochoria korsakowii Regel & Maack,merged_with_accepted,4468D,Monochoria korsakowii Regel & Maack
-1109,46WF6,"Neovison vison (Schreber, 1777)",merged_with_accepted,46WF6,"Neovison vison (Schreber, 1777)"
+1104,4468D,Monochoria korsakowii Regel & Maack,merged_with_accepted,8X3TX,Pontederia korsakowii (Regel & Maack) M.Pell. & C.N.Horn
+1109,46WF6,"Neovison vison (Schreber, 1777)",merged_with_accepted,R6M2J,"Neogale vison (Schreber, 1777)"
 1110,73ZTD,"Niphargogammarus intermedius (Carausu, 1943)",scientificName_replaced_by_backbone_name,73ZTD,"Niphargogammarus intermedius Cărăușu, 1943"
 1111,73ZSZ,"Niphargoides corpulentus G.O.Sars, 1895",scientificName_replaced_by_backbone_name,73ZSZ,"Niphargoides corpulentus G.O. Sars, 1895"
 1113,74DSL,"Obesogammarus crassus (G.O.Sars, 1894)",scientificName_replaced_by_backbone_name,74DSL,"Obesogammarus crassus (G.O. Sars, 1894)"
 1114,74DTZ,"Obesogammarus obesus (G.O.Sars, 1894)",scientificName_replaced_by_backbone_name,74DTZ,"Obesogammarus obesus (G.O. Sars, 1894)"
-1118,7W5YK,"Orconectes limosus (Rafinesque, 1817)",merged_with_accepted,7W5YK,"Orconectes limosus (Rafinesque, 1817)"
+1118,7W5YK,"Orconectes limosus (Rafinesque, 1817)",merged_with_accepted,7TVRJ,"Faxonius limosus (Rafinesque, 1817)"
 1124,4BMPH,"Oxyura jamaicensis (Gmelin, 1789)",scientificName_replaced_by_backbone_name,4BMPH,"Oxyura jamaicensis (J. F. Gmelin, 1789)"
-1128,7KH7Z,Panicum miliaceum subsp. ruderale (Kitag.) Tzvelev,no_matching_distribution,7KH7Z,Panicum miliaceum subsp. ruderale (Kitag.) Tzvelev
+1128,7KH7Z,Panicum miliaceum subsp. ruderale (Kitag.) Tzvelev,no_matching_distribution,6TMS7,Panicum miliaceum L.
 1129,4D4BD,"Paramysis bakuensis G.O.Sars, 1895",scientificName_replaced_by_backbone_name,4D4BD,"Paramysis (Paramysis) bakuensis G.O. Sars, 1895"
 1130,CVK65,"Paramysis intermedia (Czerniavsky, 1882)",scientificName_replaced_by_backbone_name,CVK65,"Paramysis (Mesomysis) intermedia (Czerniavsky, 1882)"
 1131,CVK6R,"Paramysis kessleri sarsi (Derzhavin, 1925)",scientificName_replaced_by_backbone_name,CVK6R,"Paramysis (Paramysis) kessleri sarsi (Derzhavin, 1925)"
@@ -61,7 +61,7 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1134,4D667,"Paraniphargoides motasi (Carausu, 1943)",scientificName_replaced_by_backbone_name,4D667,"Paraniphargoides motasi (Cărăușu, 1943)"
 1135,4DTTH,Parthenocissus inserta (A.Kerner) Fritsch,no_matching_distribution,4DTTH,Parthenocissus inserta (A.Kern.) Fritsch
 1136,4DTTH,Parthenocissus inserta (A.Kerner) Fritsch,no_matching_distribution,4DTTH,Parthenocissus inserta (A.Kern.) Fritsch
-1139,4HM9Z,Phytolacca esculenta Van Houtte,no_matching_distribution,4HM9Z,Phytolacca esculenta Van Houtte
+1139,4HM9Z,Phytolacca esculenta Van Houtte,no_matching_distribution,5QQGS,Phytolacca acinosa var. esculenta (Van Houtte) Maxim.
 1143,77W2Q,"Pontogammarus borceae Carausu, 1943",scientificName_replaced_by_backbone_name,77W2Q,"Pontogammarus borceae Cărăușu, 1943"
 1146,S3TKT,"Potamopyrgus antipodarum (Gray, 1843)",scientificName_replaced_by_backbone_name,S3TKT,"Potamopyrgus antipodarum (J. E. Gray, 1843)"
 1150,6WF43,"Pseudocuma cercarioides Sars, 1894",scientificName_replaced_by_backbone_name,6WF43,"Pseudocuma (Stenocuma) cercarioides Sars, 1894"
@@ -72,8 +72,8 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1156,4RV9L,Reynoutria bohemica Chrtek & Chrtková,scientificName_replaced_by_backbone_name,4RV9L,Reynoutria × bohemica Chrtek & Chrtková
 1158,6WRZD,Reynoutria sachalinensis Nakai,scientificName_replaced_by_backbone_name,6WRZD,Reynoutria sachalinensis (F.Schmidt) Nakai
 1159,6WRZD,Reynoutria sachalinensis Nakai,scientificName_replaced_by_backbone_name,6WRZD,Reynoutria sachalinensis (F.Schmidt) Nakai
-1164,4X3VD,"Shablogammarus chablensis (Carausu, 1943)",merged_with_accepted,4X3VD,"Shablogammarus chablensis (Cărăușu, 1943)"
-1165,4X3VF,"Shablogammarus subnudus (G.O.Sars, 1896)",merged_with_accepted,4X3VF,"Shablogammarus subnudus (G.O. Sars, 1896)"
+1164,4X3VD,"Shablogammarus chablensis (Carausu, 1943)",merged_with_accepted,6YLXH,"Shablogammarus shablensis (Cărăușu, 1943)"
+1165,4X3VF,"Shablogammarus subnudus (G.O.Sars, 1896)",merged_with_accepted,9X65B,"Obesogammarus subnudus (G.O. Sars, 1896)"
 1166,4XJB8,"Sinanodonta woodiana (I.Lea, 1834)",scientificName_replaced_by_backbone_name,4XJB8,"Sinanodonta woodiana (I. Lea, 1834)"
 1169,6YVQ5,Sorghum halepense Pers.,scientificName_replaced_by_backbone_name,6YVQ5,Sorghum halepense (L.) Pers.
 1170,7Q2TG,"Stenogammarus carausui Derzhavin & Pjatakova, 1962",scientificName_replaced_by_backbone_name,7Q2TG,"Stenogammarus Martynov, 1924"
@@ -83,7 +83,7 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1177,7B6K2,Symphyotrichum salignum (Willd.) G.L.Nesom,scientificName_replaced_by_backbone_name,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom
 1179,C8JV7,"Trachemys scripta (Thunberg in Schoepff, 1792)",scientificName_replaced_by_backbone_name,C8JV7,"Trachemys scripta (Thunberg, 1792)"
 1182,BTTN7,"Uroniphargoides spinicaudatus (Carausu, 1943)",scientificName_replaced_by_backbone_name,BTTN7,"Uroniphargoides spinicaudatus (Cărăușu, 1943)"
-1187,VN88G,Xanthium albinum subsp. riparium (Celak.) Widd. & Wagenitz,no_matching_distribution,VN88G,Xanthium albinum subsp. riparium (Čelak.) Widder & Wagenitz
-1188,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,merged_with_accepted,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter
-1189,5C4YQ,Xanthium saccharatum Wallr.,no_matching_distribution,5C4YQ,Xanthium saccharatum Wallr.
+1187,VN88G,Xanthium albinum subsp. riparium (Celak.) Widd. & Wagenitz,no_matching_distribution,5S56S,Xanthium orientale var. riparium (Čelak.) Adema & M.T.Jansen
+1188,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,merged_with_accepted,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.
+1189,5C4YQ,Xanthium saccharatum Wallr.,no_matching_distribution,99Y4W,Xanthium orientale var. saccharatum (Wallr.) M.Hassl.
 1191,7G6SB,Xanthium strumarium Lour.,scientificName_replaced_by_backbone_name,7G6SB,Xanthium strumarium L.

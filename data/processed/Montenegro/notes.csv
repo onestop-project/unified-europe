@@ -2,33 +2,33 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 121752,89W76,"Aedes albopictus Skuse, 1894",scientificName_replaced_by_backbone_name,89W76,"Aedes (Stegomyia) albopictus (Skuse, 1894)"
 121753,BCBF,Ailanthus altissima Swingle,scientificName_replaced_by_backbone_name,BCBF,Ailanthus altissima (Mill.) Swingle
 121760,FDY2,"Aphis illinoisensis Shimer, 1866",scientificName_replaced_by_backbone_name,FDY2,"Aphis (Aphis) illinoisensis Shimer, 1866"
-121763,5W735,Aster novi-belgii L.,no_matching_distribution,5W735,Aster novi-belgii L.
-121764,8S3GB,Aster squamatus Hieron.,merged_with_accepted,8S3GB,Aster squamatus (Spreng.) Hieron. ex Sodiro
+121763,5W735,Aster novi-belgii L.,no_matching_distribution,53Q8L,Symphyotrichum novi-belgii (L.) G.L.Nesom
+121764,8S3GB,Aster squamatus Hieron.,merged_with_accepted,8S8WY,Symphyotrichum squamatum (Spreng.) G.L.Nesom
 121767,VJSTZ,Broussonetia papyrifera Vent.,scientificName_replaced_by_backbone_name,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.
 121770,RG7K,Carpobrotus edulis N.E.Br.,scientificName_replaced_by_backbone_name,RG7K,Carpobrotus edulis (L.) N.E.Br.
-121771,TLR5,Chamomilla suaveolens (Pursh) Rydb.,no_matching_distribution,TLR5,Chamomilla suaveolens (Pursh) Rydb.
-121774,B6ZDQ,Conyza albida Willd. ex Spreng.,no_matching_distribution,B6ZDQ,Conyza albida Willd. ex Spreng.
-121775,Y24D,Conyza bonariensis (L.) Cronq.,no_matching_distribution,Y24D,Conyza bonariensis (L.) Cronquist
-121776,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,Y24W,Conyza canadensis (L.) Cronquist
+121771,TLR5,Chamomilla suaveolens (Pursh) Rydb.,no_matching_distribution,736RP,Matricaria discoidea DC.
+121774,B6ZDQ,Conyza albida Willd. ex Spreng.,no_matching_distribution,6GP4C,Erigeron floribundus (Kunth) Sch.Bip.
+121775,Y24D,Conyza bonariensis (L.) Cronq.,no_matching_distribution,6GNL6,Erigeron bonariensis L.
+121776,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,6GNBD,Erigeron canadensis L.
 121779,3XKC,Cuscuta caesattiana Bertol.,scientificName_replaced_by_backbone_name,3XKC,Cuscuta L.
 121780,32LNF,Cuscuta campestris Yunck.,no_matching_distribution,32LNF,Cuscuta campestris Yunck.
 121782,38HFQ,Echinocystis lobata Torr. & A.Gray,scientificName_replaced_by_backbone_name,38HFQ,Echinocystis lobata (Michx.) Torr. & A.Gray
 121785,6GNJG,Erigeron annuus Pers.,scientificName_replaced_by_backbone_name,6GNJG,Erigeron annuus (L.) Pers.
-121786,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,5H68J,Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz
+121786,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,6GNJG,Erigeron annuus (L.) Pers.
 121788,3CQCF,Euphorbia prostrata Ait.,scientificName_replaced_by_backbone_name,3CQCF,Euphorbia prostrata Aiton
-121792,P56YY,Helianthus xlaetiflorus,no_matching_distribution,P56YY,Helianthus xlaetiflorus Pers.
-121793,6LRJF,"Herpestes auropunctatus (Hodgson, 1836)",no_matching_distribution,6LRJF,"Herpestes auropunctatus (Hodgson, 1836)"
+121792,P56YY,Helianthus xlaetiflorus,no_matching_distribution,3K5XG,Helianthus × laetiflorus Pers.
+121793,6LRJF,"Herpestes auropunctatus (Hodgson, 1836)",no_matching_distribution,CGHSK,"Urva auropunctata (Hodgson, 1836)"
 121803,3WFM6,Lupinus regalis (Hort.) Bergmans,scientificName_replaced_by_backbone_name,3WFM6,Lupinus × regalis Bergmans
-121808,7XF5X,Narcissus polyanthos Loisel.,no_matching_distribution,7XF5X,Narcissus polyanthos Loisel.
+121808,7XF5X,Narcissus polyanthos Loisel.,no_matching_distribution,7YJFB,Narcissus papyraceus subsp. polyanthos (Loisel.) Asch. & Graebn.
 121811,6SK2H,Oenothera fallax Renner,scientificName_replaced_by_backbone_name,6SK2H,Oenothera × fallax Renner
-121814,753PL,Opuntia vulgaris Gibbes,no_matching_distribution,753PL,Opuntia vulgaris Mill.
+121814,753PL,Opuntia vulgaris Gibbes,no_matching_distribution,9YKCH,Opuntia humifusa subsp. humifusa
 121815,4DTTH,Parthenocissus inserta (A.Kerner) Fritsch,no_matching_distribution,4DTTH,Parthenocissus inserta (A.Kern.) Fritsch
-121818,4DWJZ,Paspalum paspalodes (Michx.) Scribn.,no_matching_distribution,4DWJZ,Paspalum paspalodes (Michx.) Scribn.
+121818,4DWJZ,Paspalum paspalodes (Michx.) Scribn.,no_matching_distribution,4DW5G,Paspalum distichum L.
 121819,9XW52,"Penaeus aztecus Ives, 1891",no_matching_distribution,9XW52,"Penaeus aztecus Ives, 1891"
 121832,6YVQ5,Sorghum halepense Pers.,scientificName_replaced_by_backbone_name,6YVQ5,Sorghum halepense (L.) Pers.
-121834,4ZCQH,Sporobolus poiretii (Roem. & Schult.) Hitchc.,no_matching_distribution,4ZCQH,Sporobolus poiretii (Roem. & Schult.) Hitchc.
+121834,4ZCQH,Sporobolus poiretii (Roem. & Schult.) Hitchc.,no_matching_distribution,4ZCLN,Sporobolus junceus (P.Beauv.) Kunth
 121837,54MB6,Tamarix dalmatica Baum,scientificName_replaced_by_backbone_name,54MB6,Tamarix dalmatica B.R.Baum
-121839,8Q7FG,"Tinocallis kahawaluokalani (Kirkaldy, 1906)",no_matching_distribution,8Q7FG,"Tinocallis (Sarucallis) kahawaluokalani (Kirkaldy, 1907)"
-121842,5LSPX,Xanthium echinatum subsp. italicum (Moretti) O.de Bolòs & J.Vigo,no_matching_distribution,5LSPX,Xanthium echinatum subsp. italicum (Moretti) O.Bolòs & Vigo
-121844,7KWC6,Xanthium strumarium italicum (Moretti) D.Löve,no_matching_distribution,7KWC6,Xanthium strumarium subsp. italicum (Moretti) D.Löve
-,53PMS,Symphoricarpos albus (L.) S.F.Blake,no_matching_distribution,53PMS,Symphoricarpos albus (L.) S.F.Blake
+121839,8Q7FG,"Tinocallis kahawaluokalani (Kirkaldy, 1906)",no_matching_distribution,8PCJN,"Sarucallis kahawaluokalani (Kirkaldy, 1907)"
+121842,5LSPX,Xanthium echinatum subsp. italicum (Moretti) O.de Bolòs & J.Vigo,no_matching_distribution,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.
+121844,7KWC6,Xanthium strumarium italicum (Moretti) D.Löve,no_matching_distribution,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.
+,53PMS,Symphoricarpos albus (L.) S.F.Blake,no_matching_distribution,99TB4,Symphoricarpos albus (L.) K.Koch

@@ -105,7 +105,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60124,7NVMY,"Dendostrea Swainson, 1835",genus
 60125,373RT,Dodonaea viscosa (L.) Jacq.,species
 60127,6DKDK,Drosanthemum hispidum (L.) Schwantes,species
-60128,38V65,Eichhornia crassipes (Mart.) Solms,species
+60128,4LTW6,Pontederia crassipes Mart.,species
 60129,39NJT,"Enchelycore anatina (Lowe, 1838)",species
 60130,6FTQD,"Epinephelus malabaricus (Bloch & Schneider, 1801)",species
 60131,3B2J8,Eriobotrya japonica (Thunb.) Lindl.,species
@@ -118,11 +118,11 @@ taxonID,taxonKey,scientificName,taxonRank
 60139,3CP7X,Euphorbia hypericifolia L.,species
 60140,3CPMM,Euphorbia maculata L.,species
 60141,3CQCF,Euphorbia prostrata Aiton,species
-60142,NV8HK,Euphorbia serpens Baill.,species
+60142,3CPWC,Euphorbia neocaledonica Boiss.,species
 60143,3D77N,"Eurythoe laevisetis Fauvel, 1914",species
 60144,3DS8L,Fagopyrum esculentum Moench,species
 60145,6J77G,"Fistularia commersonii Rüppell, 1838",species
-60146,PD2CC,Freesia alba Baker,species
+60146,6JM8G,Freesia refracta (Jacq.) Klatt,species
 60147,6JM95,Freesia leichtlinii Klatt,species
 60148,6JM8G,Freesia refracta (Jacq.) Klatt,species
 60149,6K3WF,"Fulvia fragilis (Forsskål, 1775)",species
@@ -130,7 +130,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60152,3H4C5,Gossypium hirsutum L.,species
 60153,3JFLP,Halophila stipulacea (Forssk.) Asch.,species
 60154,3JFLP,Halophila stipulacea (Forssk.) Asch.,species
-60155,7RH6M,"Haminoea cyanomarginata Heller & T. E. Thompson, 1983",species
+60155,7RTD2,"Lamprohaminoea ovalis (Pease, 1868)",species
 60156,3K63N,Helianthus tuberosus L.,species
 60157,3KV39,"Heniochus intermedius Steindachner, 1893",species
 60158,3KYK3,"Herdmania momus (Savigny, 1816)",species
@@ -138,7 +138,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60160,3M8HL,"Holocentrus adscensionis (Osbeck, 1765)",species
 60162,6MJMD,"Hydroides elegans (Haswell, 1883) [nomen protectum]",species
 60163,6N96S,Ipomoea indica (Burm.) Merr.,species
-60164,3PZGP,Iris albicans Lange,species
+60164,PL5YX,Iris florentina L.,species
 60165,6MXYP,Iris xiphium L.,species
 60167,3RHCG,"Kyphosus vaigiensis (Quoy & Gaimard, 1825)",species
 60168,3RX8X,"Lagocephalus sceleratus (Gmelin, 1789)",species
@@ -153,7 +153,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60179,VJR5L,Lophocladia lallemandii (Montagne) F.Schmitz,species
 60180,3WG9S,"Lutjanus fulviflamma (Forsskål, 1775)",species
 60181,3WKK3,Lycium ferocissimum Miers,species
-60182,3WLP6,Lycopersicon esculentum Mill.,species
+60182,4Y369,Solanum lycopersicum L.,species
 60183,3XMQD,Malephora crocea (Jacq.) Schwantes,species
 60184,3XMQK,Malephora lutea (Haw.) Schwantes,species
 60185,6R5P8,"Maritigrella fuscopunctata (Prudhoe, 1978)",species
@@ -180,8 +180,8 @@ taxonID,taxonKey,scientificName,taxonRank
 60213,4CYRR,"Paraleucilla magna Klautau, Monteiro & Borojevic, 2004",species
 60214,4D6PW,"Paranthura japonica Richardson, 1909",species
 60215,4DY9K,Passiflora caerulea L.,species
-60216,76CJ2,"Pelophylax bedriagae (Camerano, 1882)",species
-60219,76LBW,Pennisetum villosum Fresen.,species
+60216,76CHR,"Pelophylax ridibundus (Pallas, 1771)",species
+60219,S5H5,Cenchrus longisetus M.C.Johnst.,species
 60220,773T8,"Percnon gibbesi (H. Milne Edwards, 1853)",species
 60222,775FK,Persicaria senegalensis (Meisn.) Soják,species
 60223,777GZ,Phalaris canariensis L.,species
@@ -191,7 +191,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60227,4HFJV,Physalis peruviana L.,species
 60228,4HM9F,Phytolacca americana L.,species
 60229,4HWV3,Pimpinella anisum L.,species
-60230,7HRPL,"Pinctada imbricata radiata (Leach, 1814)",subspecies
+60230,8SXG6,"Pinctada radiata (Leach, 1814)",species
 60231,4J27Y,Pinus halepensis Mill.,species
 60232,77KSK,Pinus pinea L.,species
 60233,CQVTN,Pittosporum tobira W.T.Aiton,species
@@ -223,7 +223,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60263,4YC6L,Sorghum bicolor (L.) Moench,species
 60264,6YVQ5,Sorghum halepense (L.) Pers.,species
 60266,4Z2GH,"Sphoeroides pachygaster (Müller & Troschel, 1848)",species
-60267,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",species
+60267,4Z2MX,"Sphyraena pinguis Günther, 1874",species
 60269,4ZNP4,"Stegastes variabilis (Castelnau, 1855)",species
 60270,525XX,"Stenothoe georgiana Bynum & Fox, 1977",species
 60271,52CCT,"Stephanolepis diaspros Fraser-Brunner, 1940",species
@@ -235,7 +235,7 @@ taxonID,taxonKey,scientificName,taxonRank
 60279,5BFGF,Vinca major L.,species
 60280,5BM7B,Vitis vinifera L.,species
 60281,5BV3M,Washingtonia filifera (T.Moore & Mast.) H.Wendl. ex de Bary,species
-60282,5BV46,Washingtonia robusta H.Wendl.,species
+60282,5S4QM,Washingtonia filifera var. robusta (H.Wendl.) Parish,variety
 60283,5BV69,"Watersipora arcuata Banta, 1969",species
 60286,5C4YT,Xanthium spinosum L.,species
 60287,7G6SB,Xanthium strumarium L.,species

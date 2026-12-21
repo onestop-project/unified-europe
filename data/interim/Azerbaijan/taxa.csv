@@ -1,5 +1,5 @@
 usage_id,taxonID,scientificName,taxonomicStatus,acceptedKey,acceptedName,acceptedTaxonRank
-8LGD,1001,Abra ovata,synonym,8LGD,"Abra ovata (R. A. Philippi, 1836)",species
+8LGD,1001,Abra ovata,synonym,8LGV,"Abra segmentum (Récluz, 1843)",species
 8LGV,1002,Abra segmentum,accepted,8LGV,"Abra segmentum (Récluz, 1843)",species
 8RQG,1003,Acalypha australis,accepted,8RQG,Acalypha australis L.,species
 89W72,1004,Aedes aegypti,accepted,89W72,"Aedes (Stegomyia) aegypti (Linnaeus, 1762)",species
@@ -16,18 +16,18 @@ TVR,1014,Ammannia aegyptiaca,accepted,TVR,Ammannia L.,genus
 LCHLX,1015,Amphibalanus improvisus,accepted,LCHLX,"Amphibalanus improvisus (Darwin, 1854)",species
 DZZN,1016,Anguilla anguilla,accepted,DZZN,"Anguilla anguilla (Linnaeus, 1758)",species
 8VVG4,1017,Bambusa arundinacea,accepted,8VVG4,Bambusa Schreb.,genus
-LWY7,1018,Bison bonasus,synonym,LWY7,"Bison bonasus (Linnaeus, 1758)",species
+LWY7,1018,Bison bonasus,synonym,MLPT,"Bos bonasus Linnaeus, 1758",species
 NCVX,1019,Bromus carinatus,accepted,NCVX,Bromus carinatus Hook. & Arn.,species
 NCVZ,1020,Bromus catharticus,accepted,NCVZ,Bromus catharticus Vahl,species
 R32J,1021,Carassius carassius,accepted,R32J,"Carassius carassius (Linnaeus, 1758)",species
 R32T,1022,Carassius gibelio,accepted,R32T,"Carassius gibelio (Bloch, 1782)",species
-8W27S,1023,Pennisetum alopecuroides,synonym,8W27S,Pennisetum Rich.,genus
+8W27S,1023,Pennisetum alopecuroides,synonym,8VW2R,Cenchrus L.,genus
 SKNH,1024,Cerastoderma glaucum,accepted,SKNH,"Cerastoderma glaucum (Bruguière, 1789)",species
 SNVM,1025,Ceratophyllum demersum,accepted,SNVM,Ceratophyllum demersum L.,species
 T56N,1026,Cervus nippon,accepted,T56N,"Cervus nippon Temminck, 1838",species
 TVBL,1027,Chelon auratus,accepted,TVBL,"Chelon auratus (Risso, 1810)",species
 TVC8,1028,Chelon saliens,accepted,TVC8,"Chelon saliens (Risso, 1810)",species
-MC2J9,1029,Chinchilla brevicauda,synonym,MC2J9,"Chinchilla brevicauda Waterhouse, 1848",species
+MC2J9,1029,Chinchilla brevicauda,synonym,5XS4V,"Chinchilla chinchilla (Lichtenstein, 1829)",species
 5Y8DH,1030,Chloris virgata,accepted,5Y8DH,Chloris virgata Sw.,species
 5ZYZX,1031,Corbicula fluminalis,accepted,5ZYZX,"Corbicula fluminalis (O. F. Müller, 1774)",species
 326B3,1032,Ctenopharyngodon idella,accepted,326B3,"Ctenopharyngodon idella (Valenciennes, 1844)",species
@@ -49,7 +49,7 @@ MC2J9,1029,Chinchilla brevicauda,synonym,MC2J9,"Chinchilla brevicauda Waterhouse
 3FCKT,1048,Gasterosteus aculeatus,accepted,3FCKT,"Gasterosteus aculeatus Linnaeus, 1758",species
 3GGRR,1049,Glyphodes pyloalis,accepted,3GGRR,"Glyphodes pyloalis Walker, 1859",species
 3GP7B,1050,Gobio artvinicus,accepted,3GP7B,"Gobio artvinicus Turan, Japoshvili, Aksu & Bektaş, 2016",species
-474CR,1051,Nereis diversicolor,synonym,474CR,"Nereis (Hediste) diversicolor O.F. Müller, 1776",species
+474CR,1051,Nereis diversicolor,synonym,3JZBG,"Hediste diversicolor (O.F. Müller, 1776)",species
 6LPMT,1052,Hemiculter leucisculus,accepted,6LPMT,"Hemiculter leucisculus (Basilewsky, 1855)",species
 6LPMT,1053,Hemiculter leucisculus,accepted,6LPMT,"Hemiculter leucisculus (Basilewsky, 1855)",species
 935C8,1054,Hyphantria cunea,accepted,935C8,"Hyphantria cunea (Drury, 1773)",species
@@ -63,7 +63,7 @@ MC2J9,1029,Chinchilla brevicauda,synonym,MC2J9,"Chinchilla brevicauda Waterhouse
 6RMT2,1062,Mnemiopsis leidyi,accepted,6RMT2,"Mnemiopsis leidyi A. Agassiz, 1865",species
 446LR,1063,Monodacna colorata,accepted,446LR,"Monodacna colorata (Eichwald, 1829)",species
 44J42,1064,Mugil cephalus,accepted,44J42,"Mugil cephalus Linnaeus, 1758",species
-46WF6,1065,Neovison vison,synonym,46WF6,"Neovison vison (Schreber, 1777)",species
+46WF6,1065,Neovison vison,synonym,R6M2J,"Neogale vison (Schreber, 1777)",species
 6RRQT,1066,Myocastor coypus,accepted,6RRQT,"Myocastor coypus (Molina, 1782)",species
 45GCQ,1067,Mytilaster lineatus,accepted,45GCQ,"Mytilaster lineatus (Gmelin, 1791)",species
 6S4TM,1068,Mytilopsis leucophaeata,accepted,6S4TM,"Mytilopsis leucophaeata (Conrad, 1831)",species
@@ -90,16 +90,16 @@ S3TKT,1084,Potamopyrgus antipodarum,accepted,S3TKT,"Potamopyrgus antipodarum (J.
 4SBRY,1089,Rhithropanopeus harrisii,accepted,4SBRY,"Rhithropanopeus harrisii (Gould, 1841)",species
 4T7YV,1090,Robinia pseudoacacia,accepted,4T7YV,Robinia pseudoacacia L.,species
 6WZR6,1091,Saiga tatarica,accepted,6WZR6,"Saiga tatarica (Linnaeus, 1766)",species
-6XCVS,1092,Salmo gegarkuni,synonym,6XCVS,"Salmo gegarkuni Kessler, 1877",species
+6XCVS,1092,Salmo gegarkuni,synonym,6XCXY,"Salmo ischchan Kessler, 1877",species
 79Y2K,1093,Sciurus vulgaris,accepted,79Y2K,"Sciurus (Sciurus) vulgaris Linnaeus, 1758",species
-SVLG7,1094,Siegesbeckia orientalis,synonym,SVLG7,"Siegesbeckia Steud., orth. var.",genus
-4Y42K,1095,Solanum rostratum,synonym,4Y42K,Solanum rostratum Dunal,species
+SVLG7,1094,Siegesbeckia orientalis,synonym,7GRK,Sigesbeckia L.,genus
+4Y42K,1095,Solanum rostratum,synonym,4XZHQ,Solanum angustifolium Houst. ex Mill.,species
 4Y2CJ,1096,Solanum elaeagnifolium,accepted,4Y2CJ,Solanum elaeagnifolium Cav.,species
-4YCF4,1097,Sorghum technicum,synonym,4YCF4,Sorghum technicum (Körn.) Trab.,species
+4YCF4,1097,Sorghum technicum,synonym,CF4ZM,Sorghum bicolor subsp. bicolor,subspecies
 6YVQ5,1098,Sorghum halepense,accepted,6YVQ5,Sorghum halepense (L.) Pers.,species
-Y2MV,1099,Conyzanthus graminifolius,synonym,Y2MV,Conyzanthus graminifolius (Spreng.) Tamamsch.,species
-8S4ZQ,1100,Conyzanthus squamatus,synonym,8S4ZQ,Conyzanthus squamatus (Spreng.) Tamamsch.,species
+Y2MV,1099,Conyzanthus graminifolius,synonym,53Q7V,Symphyotrichum graminifolium (Spreng.) G.L.Nesom,species
+8S4ZQ,1100,Conyzanthus squamatus,synonym,8S8WY,Symphyotrichum squamatum (Spreng.) G.L.Nesom,species
 ,1101,Newcastle Disease Virus (NDV),,,,
 5C4YT,1102,Xanthium spinosum,accepted,5C4YT,Xanthium spinosum L.,species
 7G6SB,1103,Xanthium strumarium,accepted,7G6SB,Xanthium strumarium L.,species
-SBK9L,1104,Pyrrhalta luteola,synonym,SBK9L,"Pyrrhalta luteola (Müller, 1766)",species
+SBK9L,1104,Pyrrhalta luteola,synonym,TYN6D,"Xanthogaleruca luteola (Müller, 1766)",species

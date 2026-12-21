@@ -24,20 +24,20 @@ taxonID,taxonKey,scientificName,taxonRank
 158523,GVZ9,Artemisia abrotanum L.,species
 158524,GW3N,Artemisia argyi H.Lév. & Vaniot,species
 158525,GW9Y,Artemisia dracunculus L.,species
-158526,LJKLY,Artemisia siversiana Ehrh. ex Willd.,species
+158526,GWWW,Artemisia sieversiana Ehrh. ex Willd.,species
 158528,H6QS,Asclepias syriaca L.,species
-158529,99GDX,Aster × salignus Willd.,species
+158529,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom,species
 158530,688F5,Atriplex hortensis L.,species
 158532,K2GH,Avena fatua L.,species
 158533,67YVX,Avena sterilis L.,species
-158534,LTWB4,Avena sterilis subsp. ludoviciana (Durieu) Gillet & Magne,subspecies
+158534,BBFZ8,Avena sterilis subsp. ludoviciana (Durieu) Nyman,subspecies
 158535,5WJTR,"Beroe ovata Bruguière, 1789",species
 158536,LS97,Bidens frondosa L.,species
 158538,N6WK,"Branchiura sowerbyi Beddard, 1892",species
-158539,5G24W,Brassica elongata subsp. integrifolia (Boiss.) Breistr.,subspecies
+158539,8GMLC,Guenthera persica (Boiss. & Hohen.) D.A.German,species
 158540,N7ZK,Brassica juncea (L.) Czern.,species
 158541,N82B,Brassica napus L.,species
-158542,M53VZ,Brassica nigra (L.) W.D.J.Koch,species
+158542,C8744,Rhamphospermum nigrum (L.) Al-Shehbaz,species
 158543,5G266,Brassica rapa subsp. oleifera (DC.) Metzg.,subspecies
 158545,695NB,Bunias orientalis L.,species
 158546,PJC6,Calendula arvensis L.,species
@@ -66,7 +66,7 @@ taxonID,taxonKey,scientificName,taxonRank
 158583,YT59,"Corythucha arcuata (Say, 1832)",species
 158584,YT5N,"Corythucha ciliata (Say, 1832)",species
 158586,326B3,"Ctenopharyngodon idella (Valenciennes, 1844)",species
-158589,MYXHM,"Cydalima perspectalis (Walker, 1859)",species
+158589,ZXL8,"Cryptographis perspectalis Walker, 1859",species
 158590,342N9,"Dama dama (Linnaeus, 1758)",species
 158591,34B7C,Datura stramonium L.,species
 158592,363DQ,Digitaria ciliaris (Retz.) Koeler,species
@@ -77,7 +77,7 @@ taxonID,taxonKey,scientificName,taxonRank
 158599,37M64,"Dreissena bugensis Andrusov, 1897",species
 158601,6DSM2,Dysphania ambrosioides (L.) Mosyakin & Clemants,species
 158602,38DKH,Ecballium elaterium (L.) A.Rich.,species
-158603,NBBH8,Echinochloa frumentacea Link,species
+158603,CD9RS,Echinochloa colona subsp. edulis (Honda) Banfi & Galasso,subspecies
 158604,38HFQ,Echinocystis lobata (Michx.) Torr. & A.Gray,species
 158605,38X9R,Elaeagnus angustifolia L.,species
 158606,39C7P,Elodea canadensis Michx.,species
@@ -109,7 +109,7 @@ taxonID,taxonKey,scientificName,taxonRank
 158635,3K5VG,Helianthus decapetalus L.,species
 158636,3K63N,Helianthus tuberosus L.,species
 158637,3KQ9P,"Hemimysis anomala G.O. Sars, 1907",species
-158638,3LKCV,Hibiscus trionum L.,species
+158638,58W7X,Trionum annuum Medik.,species
 158639,3MNYC,Hordeum jubatum L.,species
 158640,6MFNY,Humulus lupulus L.,species
 158641,3NM2H,Hyoscyamus albus L.,species
@@ -121,7 +121,7 @@ taxonID,taxonKey,scientificName,taxonRank
 158647,3PW7M,Ipomoea hederacea Jacq.,species
 158649,6NGWJ,Juncus tenuis Willd.,species
 158652,3RTC5,Lactuca sativa L.,species
-158653,6NW2M,Lallemantia iberica (M.Bieb.) Fisch. & C.A.Mey.,species
+158653,6DJJ2,Dracocephalum ibericum M.Bieb.,species
 158654,3SL24,Lathyrus sativus L.,species
 158655,6P8ZX,Lepidium densiflorum Schrad.,species
 158656,6PBBR,Lepidium sativum L.,species
@@ -173,8 +173,8 @@ taxonID,taxonKey,scientificName,taxonRank
 158712,4HM9F,Phytolacca americana L.,species
 158713,4HPZF,Picea abies (L.) H.Karst.,species
 158714,4J2J5,Pinus sylvestris L.,species
-158715,77MMF,Pisum sativum L.,species
-158716,5KGQL,Pisum sativum subsp. sativum,subspecies
+158715,3SKYG,Lathyrus oleraceus Lam.,species
+158716,3SKYG,Lathyrus oleraceus Lam.,species
 158719,4M2DF,Portulaca oleracea L.,species
 158720,S3TKT,"Potamopyrgus antipodarum (J. E. Gray, 1843)",species
 158722,4N8QW,Prunus cerasifera Ehrh.,species
@@ -200,21 +200,21 @@ taxonID,taxonKey,scientificName,taxonRank
 158744,6YPNF,Silybum marianum (L.) Gaertn.,species
 158745,4XJB8,"Sinanodonta woodiana (I. Lea, 1834)",species
 158746,4XJCN,Sinapis alba L.,species
-158750,5L7S9,Solanum villosum subsp. villosum,subspecies
+158750,4Y4PP,Solanum villosum Mill.,species
 158751,4Y76S,Solidago canadensis L.,species
 158752,6YVQ5,Sorghum halepense (L.) Pers.,species
 158753,6YVQ5,Sorghum halepense (L.) Pers.,species
 158754,4Z547,Spinacia oleracea L.,species
-158756,885QR,"Theodoxus (Theodoxus) euxinus (Clessin, 1885)",species
-158757,885QW,"Theodoxus (Theodoxus) pallasi Lindholm, 1924",species
+158756,56C5W,"Theodoxus fluviatilis (Linnaeus, 1758)",species
+158757,8GQF9,"Theodoxus major Issel, 1865",species
 158758,57WT4,Tragus racemosus (L.) All.,species
 158759,58PVS,Trifolium incarnatum L.,species
 158760,58R59,Trigonella caerulea (L.) Ser.,species
 158761,58R6D,Trigonella foenum-graecum L.,species
 158762,7FDNP,Vallisneria spiralis L.,species
 158763,7FPJK,Veronica opaca Fr.,species
-158764,5C4XD,Xanthium albinum (Widder) H.Scholz & Sukopp,species
-158765,VN88G,Xanthium albinum subsp. riparium (Čelak.) Widder & Wagenitz,subspecies
+158764,5S56R,Xanthium orientale var. albinum (Widder) Adema & M.T.Jansen,variety
+158765,5S56S,Xanthium orientale var. riparium (Čelak.) Adema & M.T.Jansen,variety
 158766,5C4YT,Xanthium spinosum L.,species
 158767,7G6SB,Xanthium strumarium L.,species
 158769,CX2NH,Xanthium strumarium subsp. strumarium,subspecies

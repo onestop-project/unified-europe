@@ -1,43 +1,43 @@
 taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 90500,89W76,"Aedes albopictus Skuse, 1894",scientificName_replaced_by_backbone_name,89W76,"Aedes (Stegomyia) albopictus (Skuse, 1894)"
 90501,L6CVZ,Aedes japonicus japonicus,scientificName_replaced_by_backbone_name,L6CVZ,"Aedes japonicus japonicus (Theobald, 1901)"
-90511,HQCQ,Aster lanceolatus Willd.,no_matching_distribution,HQCQ,Aster × lanceolatus Willd.
+90511,HQCQ,Aster lanceolatus Willd.,no_matching_distribution,53Q87,Symphyotrichum lanceolatum (Willd.) G.L.Nesom
 90515,LKQK,Bergenia crassifolia Fritsch,scientificName_replaced_by_backbone_name,LKQK,Bergenia crassifolia (L.) Fritsch
 90519,698MR,"Cameraria ohridella Deschka & Dimic, 1986",scientificName_replaced_by_backbone_name,698MR,"Cameraria ohridella Deschka & Dimić, 1986"
 90520,QHN7,"Campylopus introflexus Bridel, 1819",scientificName_replaced_by_backbone_name,QHN7,Campylopus introflexus (Hedw.) Brid.
 90521,68ZXN,Carassius auratus var. auratus,scientificName_replaced_by_backbone_name,68ZXN,"Carassius auratus (Linnaeus, 1758)"
-90528,MRW8R,Columba livia f. domestica,merged_with_accepted,MRW8R,"Columba livia f. domestica Gmelin, 1789"
+90528,MRW8R,Columba livia f. domestica,merged_with_accepted,MRW8S,"Columba livia var. domestica J.F.Gmelin, 1789"
 90532,32ZQB,"Cygnus olor (Gmelin, 1789)",scientificName_replaced_by_backbone_name,32ZQB,"Cygnus olor (J. F. Gmelin, 1789)"
 90533,33C6P,Cyperus esculentus Liebm,scientificName_replaced_by_backbone_name,33C6P,Cyperus esculentus L.
 90535,8BXJH,"Drosophila suzukii (Matsumura, 1931)",scientificName_replaced_by_backbone_name,8BXJH,"Drosophila (Sophophora) suzukii (Matsumura, 1931)"
 90538,6GNJG,Erigeron annuus Pers.,scientificName_replaced_by_backbone_name,6GNJG,Erigeron annuus (L.) Pers.
 90553,3KKX8,Hemerocallis fulva L.,scientificName_replaced_by_backbone_name,3KKX8,Hemerocallis fulva (L.) L.
 90556,3NL6B,"Hymenoscyphus fraxineus (T.Kowalski) Baral, Queloz & Hosoya, 2014",scientificName_replaced_by_backbone_name,3NL6B,"Hymenoscyphus fraxineus (T. Kowalski) Baral, Queloz & Hosoya"
-90575,7NJ5B,Oxalis fontana Bunge,merged_with_accepted,7NJ5B,Oxalis fontana Bunge
+90575,7NJ5B,Oxalis fontana Bunge,merged_with_accepted,7NJ5M,Oxalis stricta L.
 90577,4CJK3,Papaver somniferum L.,filtered_on_establishmentMeans,4CJK3,Papaver somniferum L.
 90579,6TVD7,Paulownia tomentosa Steud.,scientificName_replaced_by_backbone_name,6TVD7,Paulownia tomentosa (Thunb.) Steud.
-90583,4HFCQ,Physalis alkekengi L.,no_matching_distribution,4HFCQ,Physalis alkekengi L.
+90583,4HFCQ,Physalis alkekengi L.,no_matching_distribution,BSSV,Alkekengi officinarum Moench
 90585,4JN38,Platanus hispanica Ten.,filtered_on_establishmentMeans,4JN38,Platanus × hispanica Mill. ex Münchh.
 90601,6YKG8,Setaria italica P.Beauv.,scientificName_replaced_by_backbone_name,6YKG8,Setaria italica (L.) P.Beauv.
 90602,6YPNF,Silybum marianum Gaertn.,scientificName_replaced_by_backbone_name,6YPNF,Silybum marianum (L.) Gaertn.
 90608,535KW,Stropharia rugosoannulata Farl.,scientificName_replaced_by_backbone_name,535KW,Stropharia rugosoannulata Farl. ex Murrill
 90609,99TB4,Symphoricarpos albus (L.) C.Koch,scientificName_replaced_by_backbone_name,99TB4,Symphoricarpos albus (L.) K.Koch
 90616,5B777,Veronica persica hort. ex Poir.,scientificName_replaced_by_backbone_name,5B777,Veronica persica Poir.
-,HQL9,Aster novae-angliae L.,no_matching_distribution,HQL9,Aster novae-angliae L.
-,5W735,Aster novi-belgii L.,no_matching_distribution,5W735,Aster novi-belgii L.
-,HR4Q,Aster tradescantii L.,no_matching_distribution,HR4Q,Aster tradescantii L.
-,R4V2,Cardaria draba (L.) Desv.,no_matching_distribution,R4V2,Cardaria draba (L.) Desv.
-,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,Y24W,Conyza canadensis (L.) Cronquist
-,YHCQ,Coronopus didymus (L.) Sm.,no_matching_distribution,YHCQ,Coronopus didymus (L.) Sm.
-,6FT78,Epilobium adenocaulon Hausskn.,no_matching_distribution,6FT78,Epilobium adenocaulon Hausskn.
-,3B998,Erophila praecox (Steven) DC.,no_matching_distribution,3B998,Erophila praecox (Steven) DC.
-,3DTQX,Fallopia aubertii (Louis Henry) J.Holub,no_matching_distribution,3DTQX,Fallopia aubertii (L.Henry) Holub
-,3DTRD,Fallopia japonica (Houtt.) Ronse Decraene,no_matching_distribution,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.
-,3F553,Galinsoga ciliata (Rafin.) S.F.Blake,no_matching_distribution,3F553,Galinsoga ciliata (Raf.) S.F.Blake
-,3K622,Helianthus rigidus (Cass.) Desf.,no_matching_distribution,3K622,Helianthus rigidus (Cass.) Desf.
-,3VZ97,Lonicera henryi Hemsl.,no_matching_distribution,3VZ97,Lonicera henryi Hemsl.
-,VJSJ7,Polygonum polystachyum Meisn.,no_matching_distribution,VJSJ7,Polygonum polystachyum Wall. ex Meisn.
-,4W9YS,Sedum spurium Bieb.,no_matching_distribution,4W9YS,Sedum spurium M.Bieb.
-,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,5H68J,Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz
-,5H68K,Erigeron annuus subsp. strigosus (Muehl. ex Willd.) Wagenitz,no_matching_distribution,5H68K,Erigeron annuus subsp. strigosus (Muhl. ex Willd.) Wagenitz
+,HQL9,Aster novae-angliae L.,no_matching_distribution,53Q8K,Symphyotrichum novae-angliae (L.) G.L.Nesom
+,5W735,Aster novi-belgii L.,no_matching_distribution,53Q8L,Symphyotrichum novi-belgii (L.) G.L.Nesom
+,HR4Q,Aster tradescantii L.,no_matching_distribution,7B6JJ,Symphyotrichum tradescantii (L.) G.L.Nesom
+,R4V2,Cardaria draba (L.) Desv.,no_matching_distribution,6P8ZF,Lepidium draba L.
+,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,6GNBD,Erigeron canadensis L.
+,YHCQ,Coronopus didymus (L.) Sm.,no_matching_distribution,6P8ZL,Lepidium didymum L.
+,6FT78,Epilobium adenocaulon Hausskn.,no_matching_distribution,5H4YF,Epilobium ciliatum subsp. ciliatum
+,3B998,Erophila praecox (Steven) DC.,no_matching_distribution,C72TC,Draba verna var. praecox (Steven) M.Bieb.
+,3DTQX,Fallopia aubertii (Louis Henry) J.Holub,no_matching_distribution,3DTQY,Fallopia baldschuanica (Regel) Holub
+,3DTRD,Fallopia japonica (Houtt.) Ronse Decraene,no_matching_distribution,793ZB,Reynoutria japonica Houtt.
+,3F553,Galinsoga ciliata (Rafin.) S.F.Blake,no_matching_distribution,3F55T,Galinsoga quadriradiata Ruiz & Pav.
+,3K622,Helianthus rigidus (Cass.) Desf.,no_matching_distribution,5HM59,Helianthus pauciflorus subsp. pauciflorus
+,3VZ97,Lonicera henryi Hemsl.,no_matching_distribution,3VZ35,Lonicera acuminata Wall.
+,VJSJ7,Polygonum polystachyum Meisn.,no_matching_distribution,3RBY6,Koenigia polystachya (Wall. ex Meisn.) T.M.Schust. & Reveal
+,4W9YS,Sedum spurium Bieb.,no_matching_distribution,7ZCQW,Phedimus spurius subsp. spurius
+,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,6GNJG,Erigeron annuus (L.) Pers.
+,5H68K,Erigeron annuus subsp. strigosus (Muehl. ex Willd.) Wagenitz,no_matching_distribution,6GQ7J,Erigeron strigosus Muhl. ex Willd.
 ,6GNJG,Erigeron annuus var. annuus,no_matching_distribution,6GNJG,Erigeron annuus (L.) Pers.

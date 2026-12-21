@@ -39,15 +39,15 @@ taxonID,taxonKey,scientificName,taxonRank
 50540,K2GH,Avena fatua L.,species
 50541,K2QJ,Avena sativa L.,species
 50542,K6K8,"Babka gymnotrachelus (Kessler, 1857)",species
-50543,MTMP6,Bassia scoparia (L.) A.J.Scott,species
-50544,7JFF3,Beta vulgaris subsp. vulgaris,subspecies
+50543,KVF9,Bassia scoparia (L.) Voss,species
+50544,LNNK,Beta vulgaris L.,species
 50545,LS97,Bidens frondosa L.,species
 50546,LSKW,Bidens subalternans DC.,species
 50547,M72N,Blitum capitatum L.,species
 50548,N82B,Brassica napus L.,species
-50549,M53VZ,Brassica nigra (L.) W.D.J.Koch,species
+50549,C8744,Rhamphospermum nigrum (L.) Al-Shehbaz,species
 50550,N82N,Brassica oleracea L.,species
-50551,5G268,Brassica rapa subsp. rapa L.,subspecies
+50551,5G268,Brassica rapa subsp. rapa,subspecies
 50552,NCTM,Bromus arvensis L.,species
 50553,NDCY,Bromus secalinus L.,species
 50554,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.,species
@@ -55,7 +55,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50556,PJDZ,Calendula officinalis L.,species
 50557,PTRG,Callistephus chinensis (L.) Nees,species
 50558,698MR,"Cameraria ohridella Deschka & Dimić, 1986",species
-50559,699XG,Campsis radicans (L.) Seem.,species
+50559,B3FXV,Campsis radicans (L.) Bureau,species
 50560,QM84,Cannabis sativa L.,species
 50561,R32T,"Carassius gibelio (Bloch, 1782)",species
 50562,R32W,"Carassius langsdorfii Temminck & Schlegel, 1846",species
@@ -109,7 +109,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50615,3DTQY,Fallopia baldschuanica (Regel) Holub,species
 50616,6JJ2V,Forsythia × intermedia Zabel,species
 50617,6JJ32,Forsythia viridissima Lindl.,species
-50618,933X5,Fragaria ananassa Duchesne,species
+50618,6JK32,Fragaria × ananassa (Weston) Rozier,species
 50619,6K7NT,Gaillardia pulchella Foug.,species
 50620,6JW4N,Galanthus elwesii Hook.f.,species
 50621,3F55R,Galinsoga parviflora Cav.,species
@@ -125,9 +125,9 @@ taxonID,taxonKey,scientificName,taxonRank
 50631,3K63N,Helianthus tuberosus L.,species
 50632,3KKX8,Hemerocallis fulva (L.) L.,species
 50633,6LS3M,Heracleum mantegazzianum Sommier & Levier,species
-50634,3L2WG,"Herpestes javanicus (É. Geoffroy Saint-Hilaire, 1818)",species
+50634,CGHSZ,"Urva javanica (É. Geoffroy Saint-Hilaire, 1818)",species
 50635,3L53Y,Hesperis matronalis L.,species
-50636,3LKCV,Hibiscus trionum L.,species
+50636,58W7X,Trionum annuum Medik.,species
 50637,6MDJP,Hordeum vulgare L.,species
 50639,6MH3S,Hyacinthus orientalis L.,species
 50640,3N49Q,Hydrangea arborescens L.,species
@@ -151,7 +151,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50659,3RTC5,Lactuca sativa L.,species
 50661,3SL24,Lathyrus sativus L.,species
 50662,3SN47,Laurus nobilis L.,species
-50663,6P8RY,Lens culinaris Medik.,species
+50663,5BCRM,Vicia lens (L.) Coss. & Germ.,species
 50664,6PB3R,Lepidium virginicum L.,species
 50665,3TG2F,"Lepomis gibbosus (Linnaeus, 1758)",species
 50666,3V528,Linum usitatissimum L.,species
@@ -162,7 +162,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50672,6R26H,"Lumbricus rubellus Hoffmeister, 1843",species
 50673,3WFL5,Lupinus polyphyllus Lindl.,species
 50674,3WKGV,Lycium barbarum L.,species
-50675,3WLP6,Lycopersicon esculentum Mill.,species
+50675,4Y369,Solanum lycopersicum L.,species
 50676,3WZQK,Maclura pomifera (Raf. ex Sarg.) C.K.Schneid.,species
 50678,3XRDW,Malva trimestris (L.) Salisb.,species
 50679,6QT8R,Malva verticillata L.,species
@@ -205,7 +205,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50718,6TVD7,Paulownia tomentosa (Thunb.) Steud.,species
 50719,76TV9,Perilla frutescens (L.) Britton,species
 50720,4F9VK,Persicaria orientalis (L.) Spach,species
-50721,76WCQ,Petroselinum crispum (Mill.) A.W.Hill,species
+50721,5KBFC,Petroselinum crispum subsp. crispum,subspecies
 50723,4FJZW,Phacelia tanacetifolia Benth.,species
 50724,777GZ,Phalaris canariensis L.,species
 50725,778SQ,Phaseolus vulgaris L.,species
@@ -213,7 +213,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50727,4HFJV,Physalis peruviana L.,species
 50728,6VHZC,Physocarpus opulifolius (L.) Maxim.,species
 50729,4HM9F,Phytolacca americana L.,species
-50730,77MMF,Pisum sativum L.,species
+50730,3SKYG,Lathyrus oleraceus Lam.,species
 50732,4JN3Q,Platanus orientalis L.,species
 50733,4JPPV,Platycladus orientalis (L.) Franco,species
 50734,6W7RT,"Ponticola kessleri (Günther, 1861)",species
@@ -221,7 +221,7 @@ taxonID,taxonKey,scientificName,taxonRank
 50736,4M2DF,Portulaca oleracea L.,species
 50737,VM7PL,Potentilla indica (Andrews) Th.Wolf,species
 50738,77Z2S,"Proterorhinus semilunaris (Heckel, 1837)",species
-50739,4N8T5,Prunus dulcis (Mill.) D.A.Webb,species
+50739,VJSW5,Prunus amygdalus Batsch,species
 50741,4P9F3,"Pseudorasbora parva (Temminck & Schlegel, 1846)",species
 50742,6WHCL,Pseudotsuga menziesii (Mirb.) Franco,species
 50743,CGCLG,Pueraria montana var. lobata (Willd.) Maesen & S.M.Almeida ex Sanjappa & Predeep,variety
@@ -250,8 +250,8 @@ taxonID,taxonKey,scientificName,taxonRank
 50767,4X2CK,Setaria faberi R.A.W.Herrm.,species
 50768,6YKG8,Setaria italica (L.) P.Beauv.,species
 50769,4X7H6,Sicyos angulatus L.,species
-50770,SVLG7,"Siegesbeckia Steud., orth. var.",genus
-50771,4XJCV,Sinapis arvensis L.,species
+50770,7GRK,Sigesbeckia L.,genus
+50771,C873Z,Rhamphospermum arvense (L.) Andrz. ex Besser,species
 50772,4XSRC,Sisyrinchium montanum Greene,species
 50773,4Y2CJ,Solanum elaeagnifolium Cav.,species
 50774,4Y4K6,Solanum tuberosum L.,species
@@ -281,11 +281,11 @@ taxonID,taxonKey,scientificName,taxonRank
 50800,5B777,Veronica persica Poir.,species
 50801,5BCNM,Vicia ervilia (L.) Willd.,species
 50802,7G2QH,Vicia faba L.,species
-50803,5LRD9,Vicia sativa subsp. sativa L.,subspecies
+50803,5LRD9,Vicia sativa subsp. sativa,subspecies
 50804,5BFGF,Vinca major L.,species
 50805,5BHLM,Viola sororia Willd.,species
 50806,9DQYB,Wisteria sinensis (Sims) DC.,species
-50807,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,subspecies
+50807,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.,variety
 50808,5C4YT,Xanthium spinosum L.,species
 50809,5CT79,Yucca gloriosa L.,species
 50810,5CXX5,Zea mays L.,species

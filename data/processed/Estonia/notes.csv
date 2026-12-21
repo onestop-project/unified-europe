@@ -1,83 +1,81 @@
 taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 89501,63Z6Q,Abies balsamea Mill.,scientificName_replaced_by_backbone_name,63Z6Q,Abies balsamea (L.) Mill.
-89503,8KFG,Abies phanerolepis (Fernald) T.S.Liu,no_matching_distribution,8KFG,Abies phanerolepis (Fernald) T.S.Liu
-89505,LRH9L,"Ablattaria laevigata (Fabricius, 1775)",no_matching_distribution,LRH9L,"Ablattaria laevigata (Fabricius, 1775)"
+89503,8KFG,Abies phanerolepis (Fernald) T.S.Liu,no_matching_distribution,7L7JZ,Abies balsamea var. phanerolepis Fernald
+89505,LRH9L,"Ablattaria laevigata (Fabricius, 1775)",no_matching_distribution,4XDV3,"Silpha (Ablattaria) laevigata Fabricius, 1775"
 89508,64FSN,"Acartia tonsa Dana, 1849",scientificName_replaced_by_backbone_name,64FSN,"Acartia (Acanthacartia) tonsa Dana, 1849-1852"
 89514,94L9,Acer tataricum,scientificName_replaced_by_backbone_name,94L9,Acer tataricum L.
-89515,64GZN,"Achatina fulica (Férussac, 1821)",no_matching_distribution,64GZN,"Achatina fulica (Férussac, 1821)"
+89515,64GZN,"Achatina fulica (Férussac, 1821)",no_matching_distribution,7RXXP,"Lissachatina fulica (Bowdich, 1822)"
 89519,9C5J,"Acipenser gueldenstaedtii Brandt & Ratzeburg, 1831",scientificName_replaced_by_backbone_name,9C5J,"Acipenser gueldenstaedtii Brandt & Ratzeburg, 1833"
-89524,L52SM,Actaea erythrocarpa Fisch.,no_matching_distribution,L52SM,Actaea erythrocarpa Fischer
+89524,L52SM,Actaea erythrocarpa Fisch.,no_matching_distribution,7J8K6,Actaea rubra subsp. rubra
 89525,8PLLG,"Acyrthosiphon caraganae caraganae (Cholodkovsky, 1908)",scientificName_replaced_by_backbone_name,8PLLG,"Acyrthosiphon (Acyrthosiphon) caraganae caraganae (Cholodkovsky, 1908)"
 89526,9XJN,"Adelges laricis Vallot, 1836",scientificName_replaced_by_backbone_name,9XJN,"Adelges (Adelges) laricis Vallot, 1836"
 89527,9XK4,"Adelges nordmannianae (Eckstein, 1890)",scientificName_replaced_by_backbone_name,9XK4,"Adelges (Dreyfusia) nordmannianae (Eckstein, 1890)"
 89534,L6PFS,"Ahasverus advena (Waltl, 1834)",scientificName_replaced_by_backbone_name,L6PFS,"Ahasverus advena (Walt, 1832)"
-89550,87BSM,Alyssum desertorum Stapf,merged_with_accepted,87BSM,Alyssum desertorum Stapf
+89550,87BSM,Alyssum desertorum Stapf,merged_with_accepted,CCVS,Alyssum turkestanicum Regel & Schmalh. ex Regel
 89556,CH35,Amaranthus hybridus,scientificName_replaced_by_backbone_name,CH35,Amaranthus hybridus L.
-89557,5FJKP,Amaranthus hybridus subsp. cruentus (L.) Thell.,no_matching_distribution,5FJKP,Amaranthus hybridus subsp. cruentus (L.) Thell.
-89558,CH54,Amaranthus paniculatus,no_matching_distribution,CH54,Amaranthus paniculatus L.
-89560,L7678,Amaranthus thellungianus Nevski,no_matching_distribution,L7678,Amaranthus thellungianus Nevski
+89557,5FJKP,Amaranthus hybridus subsp. cruentus (L.) Thell.,no_matching_distribution,CGZR,Amaranthus cruentus L.
+89558,CH54,Amaranthus paniculatus,no_matching_distribution,CGZR,Amaranthus cruentus L.
+89560,L7678,Amaranthus thellungianus Nevski,no_matching_distribution,9YQ7C,Amaranthus graecizans subsp. silvestris (Tourn. ex Vill.) Brenan
 89561,5TZQZ,Ambrosia artemisiifolia,no_matching_distribution,5TZQZ,Ambrosia artemisiifolia L.
-89562,CPNV,Ambrosia coronopifolia,no_matching_distribution,CPNV,Ambrosia coronopifolia Torr. & A.Gray
+89562,CPNV,Ambrosia coronopifolia,no_matching_distribution,CPQ6,Ambrosia psilostachya DC.
 89565,CQMS,Amelanchier alnifolia Nutt.,scientificName_replaced_by_backbone_name,CQMS,Amelanchier alnifolia (Nutt.) Nutt.
 89566,92SRR,Amelanchier spicata K.Koch,scientificName_replaced_by_backbone_name,92SRR,Amelanchier × spicata (Lam.) K.Koch
-89568,D8DG,Amsinckia micrantha Suksdorf,no_matching_distribution,D8DG,Amsinckia micrantha Suksd.
+89568,D8DG,Amsinckia micrantha Suksdorf,no_matching_distribution,66H6W,Amsinckia menziesii (Lehm.) A.Nelson & J.F.Macbr.
 89569,66KW2,Anaphalis margaritacea (L.) Benth. & Hook.f.,scientificName_replaced_by_backbone_name,66KW2,Anaphalis margaritacea (L.) Benth.
-89572,67422,Anisantha sterilis (L.) Nevski,no_matching_distribution,67422,Anisantha sterilis (L.) Nevski
-89573,5V3PN,Anisantha tectorum (L.) Nevski,no_matching_distribution,5V3PN,Anisantha tectorum (L.) Nevski
+89572,67422,Anisantha sterilis (L.) Nevski,no_matching_distribution,VL7N3,Bromus sterilis L.
+89573,5V3PN,Anisantha tectorum (L.) Nevski,no_matching_distribution,6937F,Bromus tectorum L.
 89575,66XWS,"Anser caerulescens (Linnaeus, 1758)",no_matching_distribution,66XWS,"Anser caerulescens (Linnaeus, 1758)"
 89578,5VHVT,Anthriscus cerefolium Hoffm.,scientificName_replaced_by_backbone_name,5VHVT,Anthriscus cerefolium (L.) Hoffm.
-89579,67HVZ,Anthriscus fumarioides,no_matching_distribution,67HVZ,Anthriscus fumarioides (Waldst. & Kit.) Spreng.
+89579,67HVZ,Anthriscus fumarioides,no_matching_distribution,5FNQS,Anthriscus sylvestris subsp. fumarioides (Waldst. & Kit.) Spalik
 89582,LRRZQ,"Anuraphis farfarae (C.L.Koch, 1854)",scientificName_replaced_by_backbone_name,LRRZQ,"Anuraphis farfarae (Koch, 1854)"
 89583,LRSKC,"Anuraphis subterranea (F.Walker, 1852)",scientificName_replaced_by_backbone_name,LRSKC,"Anuraphis subterranea (Walker, 1852)"
 89584,9YNBK,"Aphelenchoides ritzemabosi (Schwartz, 1911)",scientificName_replaced_by_backbone_name,9YNBK,"Aphelenchoides ritzemabosi (Schwartz, 1911) Steiner & Buhrer, 1932"
 89585,67LPX,"Aphis sambuci Linnaeus, 1758",scientificName_replaced_by_backbone_name,67LPX,"Aphis (Aphis) sambuci Linnaeus, 1758"
 89586,5VNF8,"Aphis umbrella (Börner, 1950)",scientificName_replaced_by_backbone_name,5VNF8,"Aphis (Aphis) umbrella (Börner, 1950)"
-89587,8P66Y,"Aphrastasia pectinatae (Cholodkovsky, 1888)",no_matching_distribution,8P66Y,"Aphrastasia pectinatae (Cholodkovsky, 1888)"
-89591,C6CRH,Arabis pendula Lachen. ex Rchb.,no_matching_distribution,C6CRH,Arabis pendula (Desf.) Lachen. ex Rchb.
-89593,8W6M9,Aralia mandschurica Seem.,no_matching_distribution,8W6M9,Aralia mandschurica Seem.
+89587,8P66Y,"Aphrastasia pectinatae (Cholodkovsky, 1888)",no_matching_distribution,9XJS,"Adelges (Aphrastasia) pectinatae (Cholodkovsky, 1888)"
+89591,C6CRH,Arabis pendula Lachen. ex Rchb.,no_matching_distribution,6WHCY,Pseudoturritis turrita (L.) Al-Shehbaz
+89593,8W6M9,Aralia mandschurica Seem.,no_matching_distribution,7KYC5,Aralia elata var. glabrescens (Franch. & Sav.) Pojark.
 89594,LCSNZ,"Aridius nodifer (Westwood, 1839)",no_matching_distribution,LCSNZ,"Aridius nodifer (Westwood, 1839)"
 89595,7NPPK,"Arion lusitanicus J.Mabille, 1868",no_matching_distribution,7NPPK,"Arion A. Férussac, 1819"
-89597,GS3X,Armeniaca vulgaris,no_matching_distribution,GS3X,Armeniaca vulgaris Lam.
+89597,GS3X,Armeniaca vulgaris,no_matching_distribution,4N8NW,Prunus armeniaca L.
 89598,VJT6M,"Armoracia rusticana P.Gaertn., B.Mey. & Scherb.",scientificName_replaced_by_backbone_name,VJT6M,"Armoracia rusticana G.Gaertn., B.Mey. & Scherb."
 89599,GTSZ,Aronia melanocarpa Nutt. ex Elliott,scientificName_replaced_by_backbone_name,GTSZ,Aronia melanocarpa (Michx.) Elliott
 89600,GTT7,Aronia prunifolia (Marsh.) Rehd.,no_matching_distribution,GTT7,Aronia × prunifolia (Marshall) Rehder
-89605,GWDF,Artemisia gnaphalodes,no_matching_distribution,GWDF,Artemisia gnaphalodes Nutt.
-89607,LJKLY,Artemisia siversiana Ehrh. ex Willd.,merged_with_accepted,LJKLY,Artemisia siversiana Ehrh. ex Willd.
-89611,HCMX,Asperula cynanchica L.,merged_with_accepted,HCMX,Asperula cynanchica L.
-89615,8R3GP,Aster lanceolatus (L.) Kuntze,no_matching_distribution,8R3GP,Aster lanceolatus (L.) Kuntze
-89616,99GDX,Aster salignus L.,merged_with_accepted,99GDX,Aster × salignus Willd.
-89617,7JBGP,Aster tripolium subsp. pannonicus,no_matching_distribution,7JBGP,Aster tripolium subsp. pannonicus (Jacq.) Soó
-89625,JLJG,Atriplex megalotheca M.Pop.,no_matching_distribution,JLJG,Atriplex megalotheca Popov
+89605,GWDF,Artemisia gnaphalodes,no_matching_distribution,5FSKS,Artemisia ludoviciana subsp. ludoviciana
+89607,LJKLY,Artemisia siversiana Ehrh. ex Willd.,merged_with_accepted,GWWW,Artemisia sieversiana Ehrh. ex Willd.
+89611,HCMX,Asperula cynanchica L.,merged_with_accepted,9V58G,Cynanchica pyrenaica subsp. cynanchica (L.) P.Caputo & Del Guacchio
+89615,8R3GP,Aster lanceolatus (L.) Kuntze,no_matching_distribution,8RT52,Euthamia lanceolata (L.) G.L.Nesom
+89616,99GDX,Aster salignus L.,merged_with_accepted,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom
+89617,7JBGP,Aster tripolium subsp. pannonicus,no_matching_distribution,58Z34,Tripolium pannonicum (Jacq.) Dobrocz.
+89625,JLJG,Atriplex megalotheca M.Pop.,no_matching_distribution,5MGCM,Atriplex centralasiatica var. megalotheca (Popov) G.L.Chu
 89627,JLLX,Atriplex patens (Litv.) Iljin,no_matching_distribution,JLLX,Atriplex patens (Litv.) Iljin
 89629,JLPB,Atriplex sagittata Bkh.,scientificName_replaced_by_backbone_name,JLPB,Atriplex sagittata Borkh.
 89635,LNL53,"Attagenus unicolor (Brahm, 1791)",scientificName_replaced_by_backbone_name,LNL53,"Attagenus unicolor (Brahm, 1790)"
 89636,JR6J,"Aulacorthum solani (Kaltenbach, 1843)",scientificName_replaced_by_backbone_name,JR6J,"Aulacorthum (Aulacorthum) solani (Kaltenbach, 1843)"
 89637,JTGN,"Aureoboletus projectellus (Murrill) Halling, 2015",scientificName_replaced_by_backbone_name,JTGN,Aureoboletus projectellus (Murrill) Halling
-89642,MMQBK,Balanus improvisus,merged_with_accepted,MMQBK,"Balanus improvisus Darwin, 1854"
-89643,5FWDL,Ballota nigra subsp. nigra,scientificName_replaced_by_backbone_name,5FWDL,Ballota nigra subsp. nigra L.
+89642,MMQBK,Balanus improvisus,merged_with_accepted,LCHLX,"Amphibalanus improvisus (Darwin, 1854)"
 89644,KHNL,Ballota nigra var. foetida,no_matching_distribution,KHNL,Ballota nigra L.
-89645,5WF55,Bassia eriantha Kuntze,no_matching_distribution,5WF55,Bassia eriantha (Fisch. & C.A.Mey.) Kuntze
-89646,KVBV,Bassia hirsuta (L.) Ascherson,no_matching_distribution,KVBV,Bassia hirsuta (L.) Asch.
+89645,5WF55,Bassia eriantha Kuntze,no_matching_distribution,9XHHC,Bassia eriophora (Schrad.) Asch.
+89646,KVBV,Bassia hirsuta (L.) Ascherson,no_matching_distribution,6ZBCP,Spirobassia hirsuta (L.) Freitag & G.Kadereit
 89647,KVC3,Bassia hyssopifolia Kuntze,scientificName_replaced_by_backbone_name,KVC3,Bassia hyssopifolia (Pall.) Kuntze
 89649,KVF9,Bassia scoparia (L.) Voss,no_matching_distribution,KVF9,Bassia scoparia (L.) Voss
-89650,KVFB,Bassia sedoides (Pall.) Ascherson,no_matching_distribution,KVFB,Bassia sedoides (Pall.) Asch.
+89650,KVFB,Bassia sedoides (Pall.) Ascherson,no_matching_distribution,6XZF7,Sedobassia sedoides (Pall.) Freitag & G.Kadereit
 89651,L65P,Beckmannia syzigachne Fernald,scientificName_replaced_by_backbone_name,L65P,Beckmannia syzigachne (Steud.) Fernald
 89655,LP4J,Betula alleghaniensis Britton,no_matching_distribution,LP4J,Betula alleghaniensis Britton
-89660,7RKWK,"Blaniulus guttulatus (Bosc, 1792)",merged_with_accepted,7RKWK,"Blaniulus guttulatus (Bosc, 1792)"
+89660,7RKWK,"Blaniulus guttulatus (Bosc, 1792)",merged_with_accepted,68MDN,"Blaniulus guttulatus (Fabricius, 1798)"
 89664,5X29G,"Brachycaudus cardui (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,5X29G,"Brachycaudus (Prunaphis) cardui (Linnaeus, 1758)"
-89665,8MXBF,Brachyiulus littoralis,merged_with_accepted,8MXBF,"Brachyiulus littoralis Verhoeff, 1898"
-89667,N7YG,Brassica elongata Ehrh.,merged_with_accepted,N7YG,Brassica elongata Ehrh.
-89670,C6FVW,Brassica napus subsp. rapifera Metzg. ex Sinskaya,merged_with_accepted,C6FVW,Brassica napus subsp. rapifera Metzg.
-89671,M53VZ,Brassica nigra (L.) W.D.J.Koch,merged_with_accepted,M53VZ,Brassica nigra (L.) W.D.J.Koch
+89665,8MXBF,Brachyiulus littoralis,merged_with_accepted,MWPN,"Brachyiulus pusillus (Leach, 1816)"
+89667,N7YG,Brassica elongata Ehrh.,merged_with_accepted,5HK3V,Guenthera elongata subsp. elongata
+89670,C6FVW,Brassica napus subsp. rapifera Metzg. ex Sinskaya,merged_with_accepted,5MN37,Brassica napus var. rapifera Metzg.
+89671,M53VZ,Brassica nigra (L.) W.D.J.Koch,merged_with_accepted,C8744,Rhamphospermum nigrum (L.) Al-Shehbaz
 89673,5G25Z,Brassica rapa subsp. chinensis (L.) P.Hanelt,scientificName_replaced_by_backbone_name,5G25Z,Brassica rapa subsp. chinensis (L.) Hanelt
-89674,5G268,Brassica rapa subsp. rapa,scientificName_replaced_by_backbone_name,5G268,Brassica rapa subsp. rapa L.
-89675,NCR7,Bromopsis riparia (Rehmann) Holub,no_matching_distribution,NCR7,Bromopsis riparia (Rehmann) Holub
+89675,NCR7,Bromopsis riparia (Rehmann) Holub,no_matching_distribution,NDC4,Bromus riparius Rehmann
 89676,NCVX,Bromus carinatus,scientificName_replaced_by_backbone_name,NCVX,Bromus carinatus Hook. & Arn.
 89679,ND3L,Bromus inermis Leyss.,no_matching_distribution,ND3L,Bromus inermis Leyss.
 89681,ND4L,Bromus lanceolatus Roth,no_matching_distribution,ND4L,Bromus lanceolatus Roth
 89686,VL7N3,Bromus sterilis,scientificName_replaced_by_backbone_name,VL7N3,Bromus sterilis L.
 89687,6937F,Bromus tectorum,scientificName_replaced_by_backbone_name,6937F,Bromus tectorum L.
-89688,NDH2,Bromus willdenowii,no_matching_distribution,NDH2,Bromus willdenowii Kunth
+89688,NDH2,Bromus willdenowii,no_matching_distribution,NCVZ,Bromus catharticus Vahl
 89689,M8RTV,"Bruchus pisorum (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,M8RTV,"Bruchus pisorum Linnaeus, 1758"
 89691,NFXS,Brunnera macrophylla I.M.Johnst.,scientificName_replaced_by_backbone_name,NFXS,Brunnera macrophylla (Adams) I.M.Johnst.
 89700,PTRG,Callistephus chinensis Nees,scientificName_replaced_by_backbone_name,PTRG,Callistephus chinensis (L.) Nees
@@ -85,346 +83,344 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 89703,698MR,"Cameraria ohridella Deschka & Dimic, 1986",scientificName_replaced_by_backbone_name,698MR,"Cameraria ohridella Deschka & Dimić, 1986"
 89704,QHN7,"Campylopus introflexus Bridel, 1819",scientificName_replaced_by_backbone_name,QHN7,Campylopus introflexus (Hedw.) Brid.
 89707,QZY2,Caragana frutex K.Koch,scientificName_replaced_by_backbone_name,QZY2,Caragana frutex (L.) K.Koch
-89709,R4V2,Cardaria draba (L.) Desv.,no_matching_distribution,R4V2,Cardaria draba (L.) Desv.
-89715,69H9V,Celosia cristata L.,merged_with_accepted,69H9V,Celosia cristata L.
+89709,R4V2,Cardaria draba (L.) Desv.,no_matching_distribution,6P8ZF,Lepidium draba L.
+89715,69H9V,Celosia cristata L.,merged_with_accepted,BMHVM,Celosia argentea f. cristata (L.) Schinz
 89716,3K5Z,Centaurea dealbata,scientificName_replaced_by_backbone_name,3K5Z,Centaurea L.
 89718,69GB5,Centaurea iberica Trevir. ex Spreng.,scientificName_replaced_by_backbone_name,69GB5,Centaurea iberica Trevis. ex Spreng.
-89720,S7BX,Centaurea rhenana,no_matching_distribution,S7BX,Centaurea rhenana Boreau
-89724,SKQR,Cerasus avium,no_matching_distribution,SKQR,Cerasus avium (L.) Moench
-89726,69LBJ,Cerasus tomentosa,no_matching_distribution,69LBJ,Cerasus tomentosa (Thunb.) Yas.Endo
+89720,S7BX,Centaurea rhenana,no_matching_distribution,7JJPD,Centaurea stoebe subsp. stoebe
+89724,SKQR,Cerasus avium,no_matching_distribution,4N8P4,Prunus avium (L.) L.
+89726,69LBJ,Cerasus tomentosa,no_matching_distribution,4N99T,Prunus tomentosa Thunb.
 89728,SW6D,"Cercyon laminatus Sharp, 1873",scientificName_replaced_by_backbone_name,SW6D,"Cercyon (Paracycreon) laminatus Sharp, 1873"
 89729,T56G,"Cervus elaphus Linnaeus, 1758",no_matching_distribution,T56G,"Cervus elaphus Linnaeus, 1758"
 89732,T9NL,Chaenorhinum minus Lange,scientificName_replaced_by_backbone_name,T9NL,Chaenorhinum minus (L.) Lange
-89735,TLR4,Chamomilla recutita (L.) Rauschert,no_matching_distribution,TLR4,Chamomilla recutita (L.) Rauschert
-89736,TLR5,Chamomilla suaveolens (Pursh) Rydb.,no_matching_distribution,TLR5,Chamomilla suaveolens (Pursh) Rydb.
+89735,TLR4,Chamomilla recutita (L.) Rauschert,no_matching_distribution,72V3R,Matricaria chamomilla L.
+89736,TLR5,Chamomilla suaveolens (Pursh) Rydb.,no_matching_distribution,736RP,Matricaria discoidea DC.
 89737,MQ247,Chara connivens Salzmann ex A.Braun,scientificName_replaced_by_backbone_name,MQ247,Chara connivens Salzm. ex A.Braun
 89738,5XQWG,"Chelicorophium curvispinum (G.O.Sars, 1895)",scientificName_replaced_by_backbone_name,5XQWG,"Chelicorophium curvispinum (G.O. Sars, 1895)"
 89740,3MS5,Chenopodium ambrosioides,scientificName_replaced_by_backbone_name,3MS5,Chenopodium L.
-89741,8R7GL,Chenopodium aristatum,no_matching_distribution,8R7GL,Chenopodium aristatum L.
-89742,BP92P,Chenopodium berlandieri subsp. zschackei (Murr) A.Zobel,no_matching_distribution,BP92P,Chenopodium berlandieri subsp. zschackei (Murr) Zobel
+89741,8R7GL,Chenopodium aristatum,no_matching_distribution,8RBN3,Teloxys aristata (L.) Moq.
+89742,BP92P,Chenopodium berlandieri subsp. zschackei (Murr) A.Zobel,no_matching_distribution,5N2FN,Chenopodium berlandieri var. zschackei (Murr) Murr
 89743,3MS5,Chenopodium botrys,no_matching_distribution,3MS5,Chenopodium L.
-89745,TXBC,Chenopodium chenopodioides (L.) Aellen,no_matching_distribution,TXBC,Chenopodium chenopodioides (L.) Aellen
-89747,TXD5,Chenopodium foliosum (Moench) Ascherson,no_matching_distribution,TXD5,Chenopodium foliosum Moench ex Asch.
+89745,TXBC,Chenopodium chenopodioides (L.) Aellen,no_matching_distribution,4BCJD,"Oxybasis chenopodioides (L.) S.Fuentes, Uotila & Borsch"
+89747,TXD5,Chenopodium foliosum (Moench) Ascherson,no_matching_distribution,5FYDH,Blitum virgatum subsp. virgatum
 89748,9JZ9K,Chenopodium opulifolium Schrad.,scientificName_replaced_by_backbone_name,9JZ9K,Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz
 89750,3MS5,Chenopodium schraderanum,no_matching_distribution,3MS5,Chenopodium L.
-89751,TXN8,Chenopodium urbicum Trosganzenvoet,merged_with_accepted,TXN8,Chenopodium urbicum L.
-89753,5XYH6,"Cholodkovskya viridana (Cholodkovsky, 1896)",no_matching_distribution,5XYH6,"Cholodkovskya viridanus (Cholodkovsky, 1896)"
+89751,TXN8,Chenopodium urbicum Trosganzenvoet,merged_with_accepted,4BCJQ,"Oxybasis urbica (L.) S.Fuentes, Uotila & Borsch"
+89753,5XYH6,"Cholodkovskya viridana (Cholodkovsky, 1896)",no_matching_distribution,652ZL,"Adelges (Cholodkovskya) viridanus (Cholodkovsky, 1896)"
 89754,5YD8L,Chorispora tenella DC.,scientificName_replaced_by_backbone_name,5YD8L,Chorispora tenella (Pall.) DC.
-89755,5YJSQ,Chrysanthemum carinatum,no_matching_distribution,5YJSQ,Chrysanthemum carinatum Schousb.
-89756,MPWB9,Chrysanthemum segetum,merged_with_accepted,MPWB9,Chrysanthemum segetum L.
+89755,5YJSQ,Chrysanthemum carinatum,no_matching_distribution,3G6TY,Glebionis carinata (Schousb.) Tzvelev
+89756,MPWB9,Chrysanthemum segetum,merged_with_accepted,6KGR2,Glebionis segetum (L.) Fourr.
 89758,VCSP,"Cinara cuneomaculata (Del Guercio, 1909)",scientificName_replaced_by_backbone_name,VCSP,"Cinara (Cinara) cuneomaculata (Del Guercio, 1909)"
 89759,VCYR,"Cinara cupressi (Buckton, 1881)",scientificName_replaced_by_backbone_name,VCYR,"Cinara (Cupressobium) cupressi (Buckton, 1881)"
 89760,5Z7NB,"Cinara laricis (Hartig, 1839)",scientificName_replaced_by_backbone_name,5Z7NB,"Cinara (Cinara) laricis (Hartig, 1839)"
 89761,VMHN,Citrullus lanatus (Thunb.) Matsumura & Nakai,scientificName_replaced_by_backbone_name,VMHN,Citrullus lanatus (Thunb.) Matsum. & Nakai
 89762,VJSP2,Claytonia perfoliata Donn.,scientificName_replaced_by_backbone_name,VJSP2,Claytonia perfoliata Donn. ex Willd.
-89764,5GHDL,Clematis alpina subsp. sibirica (L.) O.Kuntze,no_matching_distribution,5GHDL,Clematis alpina subsp. sibirica (L.) Kuntze
+89764,5GHDL,Clematis alpina subsp. sibirica (L.) O.Kuntze,no_matching_distribution,5YZ5L,Clematis sibirica (L.) Mill.
 89768,X4S7,Collomia linearis (Cav.) Nutt.,scientificName_replaced_by_backbone_name,X4S7,Collomia linearis Nutt.
 89769,XBFW,"Columba livia Gmelin, 1789",scientificName_replaced_by_backbone_name,XBFW,"Columba livia J. F. Gmelin, 1789"
 89771,XV57,Conringia orientalis Dumort.,scientificName_replaced_by_backbone_name,XV57,Conringia orientalis (L.) Dumort.
-89772,XV6K,Consolida ajacis (L.) Schur,merged_with_accepted,XV6K,Consolida ajacis (L.) Schur
-89773,XV7V,Consolida orientalis (J.Gay) R.Schrödinger,merged_with_accepted,XV7V,Consolida orientalis (Gay) Schrödinger
-89774,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,Y24W,Conyza canadensis (L.) Cronquist
+89772,XV6K,Consolida ajacis (L.) Schur,merged_with_accepted,34HZZ,Delphinium ajacis L.
+89773,XV7V,Consolida orientalis (J.Gay) R.Schrödinger,merged_with_accepted,34HZZ,Delphinium ajacis L.
+89774,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,6GNBD,Erigeron canadensis L.
 89780,CFN2D,Corispermum declinatum Steph. ex Steven,scientificName_replaced_by_backbone_name,CFN2D,Corispermum declinatum Stephan ex Steven
-89781,YFGN,Corispermum leptopterum,no_matching_distribution,YFGN,Corispermum leptopterum (Asch.) Iljin
+89781,YFGN,Corispermum leptopterum,no_matching_distribution,VJSJG,Corispermum pallasii Steven
 89782,YG75,"Cornu aspersum (O.F.Müller, 1774)",scientificName_replaced_by_backbone_name,YG75,"Cornu aspersum (O. F. Müller, 1774)"
 89783,YGGQ,Cornus alba L.,no_matching_distribution,YGGQ,Cornus alba L.
-89785,5GM6N,Cornus sericea subsp. sericea,no_matching_distribution,5GM6N,Cornus sericea subsp. sericea
+89785,5GM6N,Cornus sericea subsp. sericea,no_matching_distribution,YGMJ,Cornus sericea L.
 89786,6B4B7,Coronilla varia,no_matching_distribution,6B4B7,Coronilla varia L.
-89787,YHD5,Coronopus squamatus (Forssk.) Asch.,no_matching_distribution,YHD5,Coronopus squamatus (Forssk.) Asch.
+89787,YHD5,Coronopus squamatus (Forssk.) Asch.,no_matching_distribution,6P8YQ,Lepidium coronopus (L.) Al-Shehbaz
 89788,YP2H,Corydalis capnoides Pers.,scientificName_replaced_by_backbone_name,YP2H,Corydalis capnoides (L.) Pers.
 89789,6B5JM,Corydalis nobilis Pers.,scientificName_replaced_by_backbone_name,6B5JM,Corydalis nobilis (L.) Pers.
 89790,YQW8,Corynephorus canescens P.Beauv.,scientificName_replaced_by_backbone_name,YQW8,Corynephorus canescens (L.) P.Beauv.
-89793,YXXS,Cotoneaster foveolatus Rehder & E.H.Wilson,merged_with_accepted,YXXS,Cotoneaster foveolatus Rehder & E.H.Wilson
-89795,YY2R,Cotoneaster lucidus Schltdl.,merged_with_accepted,YY2R,Cotoneaster lucidus Schltdl.
+89793,YXXS,Cotoneaster foveolatus Rehder & E.H.Wilson,merged_with_accepted,YY3S,Cotoneaster moupinensis Franch.
+89795,YY2R,Cotoneaster lucidus Schltdl.,merged_with_accepted,YXTH,Cotoneaster acutifolius Turcz.
 89796,YY46,Cotoneaster nebrodensis K.Koch,scientificName_replaced_by_backbone_name,YY46,Cotoneaster nebrodensis (Guss.) Koch
 89799,Z859,Crataegus laevigata DC.,scientificName_replaced_by_backbone_name,Z859,Crataegus laevigata (Poir.) DC.
-89804,6BFKX,Crepis sancta (L.) Babc.,merged_with_accepted,6BFKX,Crepis sancta (L.) Babc.
+89804,6BFKX,Crepis sancta (L.) Babc.,merged_with_accepted,5GP6P,Crepis sancta subsp. sancta
 89807,6BMXB,"Ctenocephalides felis (Bouche, 1835)",scientificName_replaced_by_backbone_name,6BMXB,"Ctenocephalides felis (Bouché, 1835)"
-89809,328V4,Cucubalus baccifer L.,no_matching_distribution,328V4,Cucubalus baccifer L.
-89813,N78FX,"Culex pipiens molestus Forskal, 1775",merged_with_accepted,N78FX,"Culex pipiens f. molestus Forskål, 1775"
+89809,328V4,Cucubalus baccifer L.,no_matching_distribution,9YJVD,Silene baccifera (L.) Durande
+89813,N78FX,"Culex pipiens molestus Forskal, 1775",merged_with_accepted,32BNW,"Culex (Culex) pipiens Linnaeus, 1758"
 89814,32LNF,Cuscuta campestris Yunck.,no_matching_distribution,32LNF,Cuscuta campestris Yunck.
-89816,93TDR,"Cuscuta epithymum subsp. trifolii Simonk., 1887",no_matching_distribution,93TDR,Cuscuta epithymum subsp. trifolii (Bab.) Simonk.
+89816,93TDR,"Cuscuta epithymum subsp. trifolii Simonk., 1887",no_matching_distribution,5NDQ4,Cuscuta epithymum var. trifolii (Bab.) Trab.
 89817,B3GQF,Cuscuta gronovii Willd.,scientificName_replaced_by_backbone_name,B3GQF,Cuscuta gronovii Willd. ex Schult.
 89819,32ZQ4,"Cygnus atratus (Latham, 1790)",no_matching_distribution,32ZQ4,"Cygnus atratus (Latham, 1790)"
 89820,32ZQB,"Cygnus olor (Gmelin, 1789)",scientificName_replaced_by_backbone_name,32ZQB,"Cygnus olor (J. F. Gmelin, 1789)"
 89821,VJTMB,"Cymbalaria muralis P.Gaertner, B.Meyer & Scherb.",scientificName_replaced_by_backbone_name,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb."
 89823,9CKHH,Cytisus glaber,no_matching_distribution,9CKHH,Cytisus Desf.
-89824,33RYW,Cytisus hirsutus L.,merged_with_accepted,33RYW,Cytisus hirsutus L.
-89828,MZT42,Daucus carota subsp. sativus (Hoffm.) Schübl. & Martens,merged_with_accepted,MZT42,Daucus carota subsp. sativus (Hoffm.) Schübl. & G.Martens
+89824,33RYW,Cytisus hirsutus L.,merged_with_accepted,TJKG,Chamaecytisus hirsutus (L.) Link
+89828,MZT42,Daucus carota subsp. sativus (Hoffm.) Schübl. & Martens,merged_with_accepted,BMQWM,Daucus carota var. sativus Hoffm.
 89830,KV7SH,"Dermestes ater De Geer, 1774",scientificName_replaced_by_backbone_name,KV7SH,"Dermestes Linnaeus, 1758"
 89831,NDJGQ,"Dermestes frischi Kugelann, 1792",scientificName_replaced_by_backbone_name,NDJGQ,"Dermestes frischii Kugelann, 1792"
-89835,6CPP3,Dianthus fischeri Spreng.,no_matching_distribution,6CPP3,Dianthus fischeri Spreng.
+89835,6CPP3,Dianthus fischeri Spreng.,no_matching_distribution,6CPYB,Dianthus chinensis L.
 89837,6CRPK,"Diaporthe vaccinii Shear, 1931",no_matching_distribution,6CRPK,Diaporthe vaccinii Shear
 89838,9WQ96,"Dictyocaulus filaria (Rudolphi, 1809)",scientificName_replaced_by_backbone_name,9WQ96,"Dictyocaulus filaria (Rudolphi, 1809) Railliet & Henry, 1907"
 89839,9WQ97,"Dictyocaulus viviparus (Bloch, 1782)",scientificName_replaced_by_backbone_name,9WQ97,"Dictyocaulus viviparus (Bloch, 1782) Railliet & Henry, 1907"
 89845,36NTB,Diplotaxis muralis DC.,scientificName_replaced_by_backbone_name,36NTB,Diplotaxis muralis (L.) DC.
 89847,36Q7T,Dipsacus fullonum L.,no_matching_distribution,36Q7T,Dipsacus fullonum L.
-89848,8PSHY,"Diuraphis noxia (Kurdjumov, 1913)",merged_with_accepted,8PSHY,"Diuraphis noxia (Kurdjumov, 1913)"
+89848,8PSHY,"Diuraphis noxia (Kurdjumov, 1913)",merged_with_accepted,8Q6V4,"Diuraphis (Diuraphis) muehlei (Börner, 1950)"
 89852,37KDC,Dracocephalum thymiflorum L.,no_matching_distribution,37KDC,Dracocephalum thymiflorum L.
 89854,NKTW8,"Drepanosiphum aceris C.L.Koch, 1855",scientificName_replaced_by_backbone_name,NKTW8,"Drepanosiphum aceris Koch, 1855"
-89855,37NGC,Dreyfusia nordmannianae,no_matching_distribution,37NGC,"Dreyfusia nordmannianae (Eckstein, 1890)"
-89856,37Z6M,Duchesnea indica,no_matching_distribution,37Z6M,Duchesnea indica (Andrews) Focke
+89855,37NGC,Dreyfusia nordmannianae,no_matching_distribution,9XK4,"Adelges (Dreyfusia) nordmannianae (Eckstein, 1890)"
+89856,37Z6M,Duchesnea indica,no_matching_distribution,VM7PL,Potentilla indica (Andrews) Th.Wolf
 89858,38HFQ,Echinocystis lobata Torr. & A.Gray,scientificName_replaced_by_backbone_name,38HFQ,Echinocystis lobata (Michx.) Torr. & A.Gray
-89862,38S7M,"Edaphus beszedesi Reitter, 1914",no_matching_distribution,38S7M,"Edaphus beszedesi Reitter, 1914"
+89862,38S7M,"Edaphus beszedesi Reitter, 1914",no_matching_distribution,38SFR,"Edaphus lederi Eppelsheim, 1878"
 89864,398XR,Eleutherococcus senticosus Maxim.,scientificName_replaced_by_backbone_name,398XR,Eleutherococcus senticosus (Rupr. & Maxim.) Maxim.
 89866,39CZ2,Elsholtzia ciliata (Thunb.) Hylander,scientificName_replaced_by_backbone_name,39CZ2,Elsholtzia ciliata (Thunb.) Hyl.
 89868,VM5PF,Elymus trachycaulus (Link) Gould ex Shinners,no_matching_distribution,VM5PF,Elymus trachycaulus (Link) Gould
 89870,39SSF,"Endrosis sarcitrella (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,39SSF,"Endrosis sarcitrella Linnaeus, 1758"
-89871,NMW9R,"Epauloecus unicolor (Piller & Mitterpacher, 1783)",no_matching_distribution,NMW9R,"Epauloecus unicolor (Piller & Mitterpacher, 1783)"
+89871,NMW9R,"Epauloecus unicolor (Piller & Mitterpacher, 1783)",no_matching_distribution,T88C7,"Tipnus unicolor (Piller & Mitterpacher, 1783)"
 89872,6G2CX,"Ephestia elutella (Hubner, 1796)",scientificName_replaced_by_backbone_name,6G2CX,"Ephestia elutella (Hübner, 1796)"
-89874,6FT78,Epilobium adenocaulon Hausskn.,no_matching_distribution,6FT78,Epilobium adenocaulon Hausskn.
-89876,6G596,Epilobium glandulosum Lehm.,no_matching_distribution,6G596,Epilobium glandulosum Lehm.
-89878,6GJYW,Erica herbacea L.,no_matching_distribution,6GJYW,Erica herbacea L.
+89874,6FT78,Epilobium adenocaulon Hausskn.,no_matching_distribution,5H4YF,Epilobium ciliatum subsp. ciliatum
+89876,6G596,Epilobium glandulosum Lehm.,no_matching_distribution,5H4YG,Epilobium ciliatum subsp. glandulosum (Lehm.) Hoch & P.H.Raven
+89878,6GJYW,Erica herbacea L.,no_matching_distribution,6GKM2,Erica carnea L.
 89879,6GNJG,Erigeron annuus Pers.,scientificName_replaced_by_backbone_name,6GNJG,Erigeron annuus (L.) Pers.
 89880,6GPVP,Erigeron speciosus DC.,no_matching_distribution,6GPVP,Erigeron speciosus (Lindl.) DC.
 89881,3B3LX,"Eriocheir sinensis H.Milne Edwards, 1853",scientificName_replaced_by_backbone_name,3B3LX,"Eriocheir sinensis H. Milne Edwards, 1853"
 89883,6GQNW,Erucastrum gallicum O.E.Schulz,scientificName_replaced_by_backbone_name,6GQNW,Erucastrum gallicum (Willd.) O.E.Schulz
-89884,3BB2W,Eryngium planum Lapeyr.,no_matching_distribution,3BB2W,Eryngium planum Lapeyr.
+89884,3BB2W,Eryngium planum Lapeyr.,no_matching_distribution,8532L,Eryngium bourgatii Gouan
+89888,3CGWZ,Euonymus hamiltonianus Wall.,merged_with_accepted,3CH5M,Euonymus sieboldianus Blume
 89889,3CGYG,Euonymus latifolius Mill.,scientificName_replaced_by_backbone_name,3CGYG,Euonymus latifolius (L.) Mill.
 89890,3CGZC,Euonymus macropterus Rupr.,no_matching_distribution,3CGZC,Euonymus macropterus Rupr.
 89891,6H9SW,Euonymus nanus M.Bieb.,no_matching_distribution,6H9SW,Euonymus nanus M.Bieb.
-89892,3CH3N,Euonymus planipes (Koehne) Koehne,no_matching_distribution,3CH3N,Euonymus planipes (Koehne) Koehne
+89892,3CH3N,Euonymus planipes (Koehne) Koehne,no_matching_distribution,3CH4Z,Euonymus sachalinensis (F.Schmidt) Maxim.
 89898,3DS9T,Fagopyrum tataricum Gaertn.,scientificName_replaced_by_backbone_name,3DS9T,Fagopyrum tataricum (L.) Gaertn.
-89901,3DTRD,Fallopia japonica,no_matching_distribution,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.
-89902,3DTRL,Fallopia sachalinensis,no_matching_distribution,3DTRL,Fallopia sachalinensis (F.Schmidt) Ronse Decr.
+89901,3DTRD,Fallopia japonica,no_matching_distribution,793ZB,Reynoutria japonica Houtt.
+89902,3DTRL,Fallopia sachalinensis,no_matching_distribution,6WRZD,Reynoutria sachalinensis (F.Schmidt) Nakai
 89903,6HVJD,Fibigia clypeata Medik.,scientificName_replaced_by_backbone_name,6HVJD,Fibigia clypeata (L.) Medik.
 89904,6JJ2R,Forsythia suspensa Vahl,scientificName_replaced_by_backbone_name,6JJ2R,Forsythia suspensa (Thunb.) Vahl
-89905,933X5,Fragaria ananassa (Weston) Duchesne ex Rozier,merged_with_accepted,933X5,Fragaria ananassa Duchesne
+89905,933X5,Fragaria ananassa (Weston) Duchesne ex Rozier,merged_with_accepted,6JK32,Fragaria × ananassa (Weston) Rozier
 89912,3F3ZH,Galeopsis pubescens Bess.,scientificName_replaced_by_backbone_name,3F3ZH,Galeopsis pubescens Besser
-89913,3F553,Galinsoga ciliata (Rafin.) S.F.Blake,no_matching_distribution,3F553,Galinsoga ciliata (Raf.) S.F.Blake
-89915,6K9DS,Galium rubioides L.,merged_with_accepted,6K9DS,Galium rubioides L.
+89913,3F553,Galinsoga ciliata (Rafin.) S.F.Blake,no_matching_distribution,3F55T,Galinsoga quadriradiata Ruiz & Pav.
+89915,6K9DS,Galium rubioides L.,merged_with_accepted,VG9Q9,Trichogalium rubioides (L.) Kadereit & Schneew.
 89918,6K99B,"Gammarus lacustris G.O.Sars, 1863",scientificName_replaced_by_backbone_name,6K99B,"Gammarus lacustris G.O. Sars, 1863"
 89923,3FV3V,Geranium pyrenaicum Burm.f.,scientificName_replaced_by_backbone_name,3FV3V,Geranium pyrenaicum Burm. f.
 89928,8FTB2,"Globodera pallida (Stone, 1973)",scientificName_replaced_by_backbone_name,8FTB2,"Globodera pallida (Stone, 1973) Behrens, 1975"
 89929,8FTB3,"Globodera rostochiensis (Wollenweber, 1923)",scientificName_replaced_by_backbone_name,8FTB3,"Globodera rostochiensis (Wollenweber, 1923) Skarbilovich, 1959"
-89930,6KJ6L,Globularia punctata,no_matching_distribution,6KJ6L,Globularia punctata Lapeyr.
-89933,P3YDK,"Gnathocerus cornutus (Fabricius, 1798)",merged_with_accepted,P3YDK,"Gnathocerus cornutus (Fabricius, 1798)"
-89934,PK2MD,"Graptemys kohni Cagle, 1953",no_matching_distribution,PK2MD,"Graptemys kohnii (Baur, 1890)"
+89930,6KJ6L,Globularia punctata,no_matching_distribution,6KJ5R,Globularia bisnagarica L.
+89933,P3YDK,"Gnathocerus cornutus (Fabricius, 1798)",merged_with_accepted,P4BKJ,"Gnatocerus cornutus (Fabricius, 1798)"
+89934,PK2MD,"Graptemys kohni Cagle, 1953",no_matching_distribution,7H7N2,"Graptemys pseudogeographica kohnii (Baur, 1890)"
 89936,6KTPJ,"Gryllus campestris Linnaeus, 1758",scientificName_replaced_by_backbone_name,6KTPJ,"Gryllus (Gryllus) campestris Linnaeus, 1758"
-89944,5HMTQ,Heliopsis helianthoides subsp. scabra (Dunal) Fisher,no_matching_distribution,5HMTQ,Heliopsis helianthoides subsp. scabra (Dunal) Fisher
+89944,5HMTQ,Heliopsis helianthoides subsp. scabra (Dunal) Fisher,no_matching_distribution,7LT25,Heliopsis helianthoides var. scabra (Dunal) Fernald
 89946,3KKX8,Hemerocallis fulva L.,scientificName_replaced_by_backbone_name,3KKX8,Hemerocallis fulva (L.) L.
 89948,3KQ9P,"Hemimysis anomala G.O.Sars, 1907",scientificName_replaced_by_backbone_name,3KQ9P,"Hemimysis anomala G.O. Sars, 1907"
 89952,3KXFT,Heracleum pubescens M.Bieb.,scientificName_replaced_by_backbone_name,3KXFT,Heracleum pubescens (Hoffm.) M.Bieb.
 89956,88CB2,"Heterodera schachtii Schmidt, 1871",scientificName_replaced_by_backbone_name,88CB2,"Heterodera schachtii A. Schmidt, 1871"
-89957,3LKCV,Hibiscus trionum L.,merged_with_accepted,3LKCV,Hibiscus trionum L.
+89957,3LKCV,Hibiscus trionum L.,merged_with_accepted,58W7X,Trionum annuum Medik.
 89958,3LQ2H,Hieracium koehleri Dahlst.,scientificName_replaced_by_backbone_name,3LQ2H,Hieracium koehleri (Zahn) Dahlst.
-89959,6M7MB,Hieracium sylvularum Jord. ex Bor.,no_matching_distribution,6M7MB,Hieracium sylvularum Jord. ex Boreau
+89959,6M7MB,Hieracium sylvularum Jord. ex Bor.,no_matching_distribution,7K8CH,Hieracium murorum subsp. sylvularum (Jord. ex Boreau) Zahn
 89961,3M43V,Hirschfeldia incana (L.) Lagr.-Foss.,no_matching_distribution,3M43V,Hirschfeldia incana (L.) Lagr.-Foss.
 89962,6M9RT,"Hofmannophila pseudospretella (Stainton, 1849)",scientificName_replaced_by_backbone_name,6M9RT,"Hofmannophila pseudospretella Stainton, 1849"
-89963,3MNWP,Hordeum distichon,merged_with_accepted,3MNWP,Hordeum distichon L.
-89964,6MDK7,Hordeum geniculatum Thell.,no_matching_distribution,6MDK7,Hordeum geniculatum Thell.
-89965,6MDJW,Hordeum glaucum,no_matching_distribution,6MDJW,Hordeum glaucum Steud.
-89968,3MV27,"Huso huso (Linnaeus, 1758)",merged_with_accepted,3MV27,"Huso huso (Linnaeus, 1758)"
+89963,3MNWP,Hordeum distichon,merged_with_accepted,5HZ7X,Hordeum vulgare subsp. distichon (L.) Körn.
+89964,6MDK7,Hordeum geniculatum Thell.,no_matching_distribution,ZJGR,Crithopsis delileana (Schult.) Roshev.
+89965,6MDJW,Hordeum glaucum,no_matching_distribution,5HZ7B,Hordeum murinum subsp. glaucum (Steud.) Tzvelev
+89968,3MV27,"Huso huso (Linnaeus, 1758)",merged_with_accepted,V9VZD,"Acipenser huso Linnaeus, 1758"
 89970,3NGTV,"Hylotrupes bajulus (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,3NGTV,"Hylotrupes bajulus (Linné, 1758)"
-89973,6MT5F,Hyssopus officinalis L.,merged_with_accepted,6MT5F,Hyssopus officinalis L.
+89973,6MT5F,Hyssopus officinalis L.,merged_with_accepted,CD7P2,Dracocephalum officinale subsp. officinale
 89980,8PCF6,"Impatientinum asiaticum Nevsky, 1929",scientificName_replaced_by_backbone_name,8PCF6,"Impatientinum (Impatientinum) asiaticum Nevsky, 1929"
 89984,3PZQ9,Iris germanica L.,scientificName_replaced_by_backbone_name,3PZQ9,Iris × germanica L.
 89985,6N9NL,"Isochaetides michaelseni (LastoÄ kin, 1937)",scientificName_replaced_by_backbone_name,6N9NL,"Isochaetides michaelseni (Lastočkin, 1937)"
-89986,3QF3V,Iva xanthifolia Nutt.,no_matching_distribution,3QF3V,Iva xanthiifolia Nutt.
+89986,3QF3V,Iva xanthifolia Nutt.,no_matching_distribution,6C4GJ,Cyclachaena xanthiifolia (Nutt.) Fresen.
 89987,3QRRT,Juglans ailanthifolia Carrière,scientificName_replaced_by_backbone_name,3QRRT,Juglans ailantifolia Carrière
 89994,6NSGF,Lactuca tatarica C.A.Mey.,scientificName_replaced_by_backbone_name,6NSGF,Lactuca tatarica (L.) C.A.Mey.
 89996,84PJR,Laonome armata,scientificName_replaced_by_backbone_name,84PJR,"Laonome Malmgren, 1866"
 89997,6NYWF,Larix decidua Mill.,scientificName_replaced_by_backbone_name,6NYWF,Larix decidua (L.) Mill.
 89998,C7L2V,Larix lubarskii Sukaczev,no_matching_distribution,C7L2V,Larix lubarskii Sukaczev
 90000,Q8SGL,"Lasioderma serricorne (Fabricius, 1792)",scientificName_replaced_by_backbone_name,Q8SGL,"Lasioderma serricorne Fabricius, 1792"
-90006,CQKJH,Lavatera thuringiaca,merged_with_accepted,CQKJH,Lavatera L.
-90007,3SNK3,Lavatera trimestris,no_matching_distribution,3SNK3,Lavatera trimestris L.
-90008,6P8RY,Lens culinaris Medik.,merged_with_accepted,6P8RY,Lens culinaris Medik.
+90006,CQKJH,Lavatera thuringiaca,merged_with_accepted,5KQB,Malva L.
+90007,3SNK3,Lavatera trimestris,no_matching_distribution,3XRDW,Malva trimestris (L.) Salisb.
+90008,6P8RY,Lens culinaris Medik.,merged_with_accepted,5BCRM,Vicia lens (L.) Coss. & Germ.
 90009,6P9GH,Lepidium africanum (Burm.f.) DC.,scientificName_replaced_by_backbone_name,6P9GH,Lepidium africanum (Burm.fil.) DC.
-90015,VG5DQ,"Lepisma saccharina Linnaeus, 1758",merged_with_accepted,VG5DQ,"Lepisma saccharina Linnaeus, 1758"
+90015,VG5DQ,"Lepisma saccharina Linnaeus, 1758",merged_with_accepted,Q86XD,"Lepisma saccharinum Linnaeus, 1758"
 90018,7247H,Leucanthemum maximum DC.,scientificName_replaced_by_backbone_name,7247H,Leucanthemum maximum (Ramond) DC.
 90022,6PYTF,Ligustrum vulgare L.,no_matching_distribution,6PYTF,Ligustrum vulgare L.
 90026,6PZD8,"Limacus flavus (Linnaeus, 1758)",no_matching_distribution,6PZD8,"Limacus flavus (Linnaeus, 1758)"
 90028,6QGPD,Linaria repens Mill.,scientificName_replaced_by_backbone_name,6QGPD,Linaria repens (L.) Mill.
-90030,6QJPG,Liposcelis divinatorius,merged_with_accepted,6QJPG,"Liposcelis divinatorius Pearman, 1946"
+90030,6QJPG,Liposcelis divinatorius,merged_with_accepted,3VB7Z,"Liposcelis decolor (Pearman, 1925)"
 90039,3VZ9Z,Lonicera involucrata Banks ex Spreng.,scientificName_replaced_by_backbone_name,3VZ9Z,Lonicera involucrata (Richards.) Banks ex Spreng.
 90047,3WHGX,Luzula luzuloides (Lam.) Dandy,scientificName_replaced_by_backbone_name,3WHGX,Luzula luzuloides (Lam.) Dandy & Wilmott
-90048,3WJMR,Lychnis chalcedonica,no_matching_distribution,3WJMR,Lychnis chalcedonica L.
-90049,3WJN6,Lychnis coronaria,no_matching_distribution,3WJN6,Lychnis coronaria (L.) Desr.
-90051,3WLP6,Lycopersicon esculentum (L.) Karst. ex Farw.,merged_with_accepted,3WLP6,Lycopersicon esculentum Mill.
+90048,3WJMR,Lychnis chalcedonica,no_matching_distribution,6YP73,Silene chalcedonica (L.) E.H.L.Krause
+90049,3WJN6,Lychnis coronaria,no_matching_distribution,4XBXJ,Silene coronaria (L.) Clairv.
+90051,3WLP6,Lycopersicon esculentum (L.) Karst. ex Farw.,merged_with_accepted,4Y369,Solanum lycopersicum L.
 90052,VDWNM,"Macrosiphum euphorbiae (C.Thomas, 1878)",scientificName_replaced_by_backbone_name,VDWNM,"Macrosiphum (Macrosiphum) euphorbiae (Thomas, 1878)"
 90054,3XJ3H,Mahonia aquifolium (Pursh) Nutt.,no_matching_distribution,3XJ3H,Mahonia aquifolium (Pursh) Nutt.
-90055,QH2W7,Malcolmia africana (L.) R.Br.,merged_with_accepted,QH2W7,Malcolmia africana (L.) R. Br.
+90055,QH2W7,Malcolmia africana (L.) R.Br.,merged_with_accepted,5327W,Strigosella africana (L.) Botsch.
 90056,VK8LK,Malus domestica,no_matching_distribution,VK8LK,Malus domestica (Suckow) Borkh.
 90058,94HZM,Malva alcea subsp. excisa (Rchb.) Holub,no_matching_distribution,94HZM,Malva alcea subsp. excisa (Rchb.) Holub
 90060,3XR9F,Malva neglecta Wallr,scientificName_replaced_by_backbone_name,3XR9F,Malva neglecta Wallr.
 90068,5JK4Z,Matthiola longipetala subsp. bicornis (Sm.) P.W.Ball,no_matching_distribution,5JK4Z,Matthiola longipetala subsp. bicornis (Sibth. & Sm.) P.W.Ball
-90070,3YNK6,Medicago denticulata,no_matching_distribution,3YNK6,Medicago denticulata Willd.
+90070,3YNK6,Medicago denticulata,no_matching_distribution,3YNNJ,Medicago polymorpha L.
 90071,3YNLP,Medicago laciniata Mill.,scientificName_replaced_by_backbone_name,3YNLP,Medicago laciniata (L.) Mill.
-90072,QHS87,Medicago minima (L.) L.,merged_with_accepted,QHS87,Medicago minima (L.) L.
+90072,QHS87,Medicago minima (L.) L.,merged_with_accepted,3YNMD,Medicago minima (L.) Bartal.
 90073,9CLB5,Medicago romanica,no_matching_distribution,9CLB5,Medicago L.
-90074,5JKGJ,Medicago sativa subsp. caerulea,no_matching_distribution,5JKGJ,Medicago sativa subsp. caerulea (Less. ex Ledeb.) Schmalh.
-90075,5JKGR,Medicago sativa subsp. sativa,scientificName_replaced_by_backbone_name,5JKGR,Medicago sativa subsp. sativa L.
+90074,5JKGJ,Medicago sativa subsp. caerulea,no_matching_distribution,9DC24,Medicago lessingii Fisch. & C.A.Mey. ex Kar.
 90076,3YNQS,Medicago varia Martyn,scientificName_replaced_by_backbone_name,3YNQS,Medicago × varia Martyn
 90078,3Z56H,Melampsoridium hiratsukanum S.Ito ex Hirats.f.,scientificName_replaced_by_backbone_name,3Z56H,Melampsoridium hiratsukanum S. Ito ex Hirats. f.
 90081,8GCCK,"Meloidogyne incognita (Kofoid & White, 1919)",scientificName_replaced_by_backbone_name,8GCCK,"Meloidogyne incognita (Kofoid & White, 1919) Chitwood, 1949"
 90082,3ZRRN,Mentha dalmatica Tausch,scientificName_replaced_by_backbone_name,3ZRRN,Mentha × dalmatica Tausch
 90083,72ZGR,Mentha piperita L.,scientificName_replaced_by_backbone_name,72ZGR,Mentha × piperita L.
 90085,72ZVX,Mentha × gentilis,scientificName_replaced_by_backbone_name,72ZVX,Mentha × gentilis L.
-90087,43HL4,Mimulus guttatus Fisch. ex DC.,no_matching_distribution,43HL4,Mimulus guttatus DC.
-90088,43HN6,Mimulus moschatus Douglas ex Lindl.,no_matching_distribution,43HN6,Mimulus moschatus Douglas ex Lindl.
+90087,43HL4,Mimulus guttatus Fisch. ex DC.,no_matching_distribution,3BCS5,Erythranthe guttata (DC.) G.L.Nesom
+90088,43HN6,Mimulus moschatus Douglas ex Lindl.,no_matching_distribution,3BCSZ,Erythranthe moschata (Douglas ex Lindl.) G.L.Nesom
 90089,QWJTS,"Mindarus abietinus C.L.Koch, 1857",scientificName_replaced_by_backbone_name,QWJTS,"Mindarus abietinus Koch, 1857"
 90092,4488W,"Monomorium pharaonis (Linnaeus, 1758)",no_matching_distribution,4488W,"Monomorium pharaonis (Linnaeus, 1758)"
 90093,BYF9V,"Muellerius capillaris (Müller, 1889)",scientificName_replaced_by_backbone_name,BYF9V,"Muellerius capillaris (Müller, 1889) Cameron, 1927"
 90094,44NK3,"Mus musculus Linnaeus, 1758",scientificName_replaced_by_backbone_name,44NK3,"Mus (Mus) musculus Linnaeus, 1758"
-90096,44QYZ,"Mustela vison Schreber, 1777",no_matching_distribution,44QYZ,"Mustela vison Schreber, 1777"
+90096,44QYZ,"Mustela vison Schreber, 1777",no_matching_distribution,R6M2J,"Neogale vison (Schreber, 1777)"
 90097,44R8F,Mutinus ravenelii (Berk. & M.A.Curtis) E.Fisch.,scientificName_replaced_by_backbone_name,44R8F,Mutinus ravenelii (Berk.) E. Fisch.
-90100,44Y4C,"Mycosphaerella dearnessii M.E.Barr, 1972",no_matching_distribution,44Y4C,Mycosphaerella dearnessii M.E. Barr
+90100,44Y4C,"Mycosphaerella dearnessii M.E.Barr, 1972",no_matching_distribution,3ST8X,Lecanosticta acicola (Thüm.) Syd.
 90102,743RS,Myosotis sylvatica Hoffm.,scientificName_replaced_by_backbone_name,743RS,Myosotis sylvatica Ehrh. ex Hoffm.
 90103,45DGC,Myrrhis odorata Scop.,scientificName_replaced_by_backbone_name,45DGC,Myrrhis odorata (L.) Scop.
 90104,45HZX,"Myzus cerasi (Fabricius, 1775)",scientificName_replaced_by_backbone_name,45HZX,"Myzus (Myzus) cerasi (Fabricius, 1775)"
 90105,45J3R,"Myzus persicae (Sulzer, 1776)",scientificName_replaced_by_backbone_name,45J3R,"Myzus (Nectarosiphon) persicae (Sulzer, 1776)"
 90110,QWS24,"Necrobia rufipes (De Geer, 1775)",scientificName_replaced_by_backbone_name,QWS24,"Necrobia rufipes (Fabricius, 1781)"
-90112,QZJB3,Nematus laricis,no_matching_distribution,QZJB3,"Nematus laricis Hartig, 1837"
+90112,QZJB3,Nematus laricis,no_matching_distribution,SCL2M,"Pristiphora laricis (Hartig, 1837)"
 90120,47PFV,Nonea pulla DC.,scientificName_replaced_by_backbone_name,47PFV,Nonea pulla (L.) DC.
-90121,47PW7,Nopoiulus venustus,no_matching_distribution,47PW7,"Nopoiulus venustus (Meinert, 1868)"
+90121,47PW7,Nopoiulus venustus,no_matching_distribution,47PVR,"Nopoiulus kochii (Gervais, 1847)"
 90122,4859P,"Nyctereutes procyonoides (Gray, 1834)",no_matching_distribution,4859P,"Nyctereutes procyonoides (Gray, 1834)"
 90123,74HSL,Oecobius annulipes,scientificName_replaced_by_backbone_name,74HSL,"Oecobius annulipes Lucas, 1846"
-90125,74K32,Oenothera depressa Greene,no_matching_distribution,74K32,Oenothera depressa Greene
+90125,74K32,Oenothera depressa Greene,no_matching_distribution,5JYZW,Oenothera villosa subsp. villosa
 90126,48Y6K,Oenothera rubricaulis,scientificName_replaced_by_backbone_name,48Y6K,Oenothera × rubricaulis Kleb.
-90135,6T56H,"Orchestia cavimana Heller, 1865",no_matching_distribution,6T56H,"Orchestia cavimana Heller, 1865"
-90136,7W5YK,"Orconectes limosus (Rafinesque, 1817)",merged_with_accepted,7W5YK,"Orconectes limosus (Rafinesque, 1817)"
-90142,757TH,Orobanche purpurea Raf.,no_matching_distribution,757TH,Orobanche purpurea Raf.
-90143,KS9GV,Orobanche ramosa Smith,no_matching_distribution,KS9GV,Orobanche ramosa
+90135,6T56H,"Orchestia cavimana Heller, 1865",no_matching_distribution,ZZGC,"Cryptorchestia cavimana (Heller, 1865)"
+90136,7W5YK,"Orconectes limosus (Rafinesque, 1817)",merged_with_accepted,7TVRJ,"Faxonius limosus (Rafinesque, 1817)"
+90142,757TH,Orobanche purpurea Raf.,no_matching_distribution,7586K,Orobanche variegata Wallr.
+90143,KS9GV,Orobanche ramosa Smith,no_matching_distribution,4FYYT,Phelipanche ramosa (L.) Pomel
 90147,4B3JC,"Otiorhynchus sulcatus (Fabricius, 1775)",scientificName_replaced_by_backbone_name,4B3JC,"Otiorhynchus (Dorymerus) sulcatus (Fabricius, 1775)"
-90148,4B43S,"Otiorhynchus tenebricosus (Herbst, 1784)",merged_with_accepted,4B43S,"Otiorhynchus tenebricosus (Herbst, 1784)"
-90150,7NJ5B,Oxalis fontana Bunge,merged_with_accepted,7NJ5B,Oxalis fontana Bunge
+90148,4B43S,"Otiorhynchus tenebricosus (Herbst, 1784)",merged_with_accepted,72H8M,Liparus tenebriodes
+90150,7NJ5B,Oxalis fontana Bunge,merged_with_accepted,7NJ5M,Oxalis stricta L.
 90151,7NJ5M,Oxalis stricta L.,no_matching_distribution,7NJ5M,Oxalis stricta L.
 90152,4BK2P,Oxyria digyna Hill,scientificName_replaced_by_backbone_name,4BK2P,Oxyria digyna (L.) Hill
 90160,CVK65,"Paramysis intermedia (Czerniavsky, 1882)",scientificName_replaced_by_backbone_name,CVK65,"Paramysis (Mesomysis) intermedia (Czerniavsky, 1882)"
 90161,4D4BQ,"Paramysis lacustris (Czerniavsky, 1882)",scientificName_replaced_by_backbone_name,4D4BQ,"Paramysis (Serrapalpisis) lacustris (Czerniavsky, 1882)"
-90165,5K8TJ,Pastinaca sativa subsp. sativa,scientificName_replaced_by_backbone_name,5K8TJ,Pastinaca sativa subsp. sativa L.
 90167,76FDM,"Pemphigus borealis Tullgren, 1909",scientificName_replaced_by_backbone_name,76FDM,"Pemphigus (Pemphigus) borealis Tullgren, 1909"
 90168,76FDQ,"Pemphigus bursarius (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,76FDQ,"Pemphigus (Pemphigus) bursarius (Linnaeus, 1758)"
 90169,76FFF,"Pemphigus populinigrae (Schrank, 1801)",scientificName_replaced_by_backbone_name,76FFF,"Pemphigus (Pemphigus) populinigrae (Schrank, 1801)"
 90170,8PGSX,Pemphigus spyrothecae,scientificName_replaced_by_backbone_name,8PGSX,"Pemphigus (Pemphigus) spyrothecae Passerini, 1860"
-90173,4F9PM,Persica vulgaris,no_matching_distribution,4F9PM,Persica vulgaris Mill.
+90173,4F9PM,Persica vulgaris,no_matching_distribution,4N94F,Prunus persica (L.) Stokes
 90174,4FCYP,Petasites albus Gaertn.,scientificName_replaced_by_backbone_name,4FCYP,Petasites albus (L.) Gaertn.
 90175,4FCZK,"Petasites hybridus (L.) P.Gaertn., B.Meyer & Scherb.",scientificName_replaced_by_backbone_name,4FCZK,"Petasites hybridus (L.) G.Gaertn., B.Mey. & Scherb."
 90176,776HP,Petrorhagia saxifraga Link,scientificName_replaced_by_backbone_name,776HP,Petrorhagia saxifraga (L.) Link
-90178,VJTGQ,Petunia hybrida (Hook.fil.) Vilmorin,no_matching_distribution,VJTGQ,Petunia × hybrida (Hook.) Vilm.
+90178,VJTGQ,Petunia hybrida (Hook.fil.) Vilmorin,no_matching_distribution,84KDF,Petunia × atkinsiana D.Don ex Loudon
 90182,4FXPG,Phedimus aizoon (L.) 't Hart,no_matching_distribution,4FXPG,Phedimus aizoon (L.) 't Hart
 90183,4FXPN,Phedimus hybridus (L.) 't Hart,no_matching_distribution,4FXPN,Phedimus hybridus (L.) 't Hart
 90187,4G9ZN,"Philonthus rectangulus Sharp, 1874",scientificName_replaced_by_backbone_name,4G9ZN,"Philonthus (Philonthus) rectangulus Sharp, 1874"
 90190,6VD7C,"Phorodon humuli (Schrank, 1801)",scientificName_replaced_by_backbone_name,6VD7C,"Phorodon (Phorodon) humuli (Schrank, 1801)"
-90191,4HFCQ,Physalis alkekengi L.,no_matching_distribution,4HFCQ,Physalis alkekengi L.
-90192,4HFGB,Physalis ixocarpa Brot. ex Hornem.,no_matching_distribution,4HFGB,Physalis ixocarpa Brot. ex Hornem.
+90191,4HFCQ,Physalis alkekengi L.,no_matching_distribution,BSSV,Alkekengi officinarum Moench
+90192,4HFGB,Physalis ixocarpa Brot. ex Hornem.,no_matching_distribution,7KMMW,Physalis philadelphica subsp. ixocarpa (Brot. ex Hornem.) Sobr.-Vesp. & Sanz-Elorza
 90195,6VJF5,"Phytophthora ramorum Werres, De Cock & Man",scientificName_replaced_by_backbone_name,6VJF5,"Phytophthora ramorum Werres, De Cock & Man in 't Veld"
 90200,77JWC,Pilosella aurantiaca (L.) F.W.Schultz & Sch.Bip.,no_matching_distribution,77JWC,Pilosella aurantiaca (L.) F.W.Schultz & Sch.Bip.
 90202,77LJV,"Pineus cembrae (Cholodkovsky, 1888)",scientificName_replaced_by_backbone_name,77LJV,"Pineus (Pineus) cembrae (Cholodkovsky, 1888)"
 90203,4HYBG,"Pineus orientalis (Dreyfus, 1888)",scientificName_replaced_by_backbone_name,4HYBG,"Pineus (Pineus) orientalis (Dreyfus, 1888)"
-90207,77MMF,Pisum sativum L.,merged_with_accepted,77MMF,Pisum sativum L.
-90208,5KGQF,Pisum sativum subsp. arvense (L.) Asch. & Graebn.,no_matching_distribution,5KGQF,Pisum sativum subsp. arvense (L.) Asch. & Graebn.
+90207,77MMF,Pisum sativum L.,merged_with_accepted,3SKYG,Lathyrus oleraceus Lam.
+90208,5KGQF,Pisum sativum subsp. arvense (L.) Asch. & Graebn.,no_matching_distribution,3SKYG,Lathyrus oleraceus Lam.
 90210,4JLPT,Plantago maxima Jacq.,scientificName_replaced_by_backbone_name,4JLPT,Plantago maxima Juss. ex Jacq.
 90211,4KHKB,"Plodia interpunctella (Hubner, 1813)",scientificName_replaced_by_backbone_name,4KHKB,"Plodia interpunctella (Hübner, 1813)"
-90212,7WKDH,Podophyllum hexandrum Royle,merged_with_accepted,7WKDH,Podophyllum hexandrum Royle
+90212,7WKDH,Podophyllum hexandrum Royle,merged_with_accepted,7WXXB,Sinopodophyllum hexandrum (Royle) T.S.Ying
 90213,63NFC,Polygonum alpinum,no_matching_distribution,63NFC,Polygonum L.
-90217,4L9X2,Polygonum rurivagum,no_matching_distribution,4L9X2,Polygonum rurivagum Jord. ex Boreau
-90218,785XS,Polygonum weyrichii,no_matching_distribution,785XS,Polygonum weyrichii F.Schmidt
+90217,4L9X2,Polygonum rurivagum,no_matching_distribution,5KKSB,Polygonum aviculare subsp. rurivagum (Boreau) Berher
+90218,785XS,Polygonum weyrichii,no_matching_distribution,3RBYK,Koenigia weyrichii (F.Schmidt) T.M.Schust. & Reveal
 90222,63PVP,Populus berolinensis C.Koch,scientificName_replaced_by_backbone_name,63PVP,Populus L.
 90223,4LVK9,Populus canadensis Moench,scientificName_replaced_by_backbone_name,4LVK9,Populus × canadensis Moench
 90224,4LVSD,Populus canescens Sm.,scientificName_replaced_by_backbone_name,4LVSD,Populus × canescens (Aiton) Sm.
 90225,4LVKV,Populus deltoides,scientificName_replaced_by_backbone_name,4LVKV,Populus deltoides W.Bartram ex Marshall
 90230,4LVR5,Populus trichocarpa Torr. & Gray ex Hooker,no_matching_distribution,4LVR5,Populus trichocarpa Torr. & A.Gray ex Hook.
-90231,4LVR9,Populus tristis Fisch. ex Dippel,merged_with_accepted,4LVR9,Populus tristis Fisch.
-90232,CXH2T,Portulaca oleracea subsp. oleracea,merged_with_accepted,CXH2T,Portulaca oleracea subsp. oleracea
-90233,5KM25,Portulaca oleracea subsp. sativa (Haw.) Schübler & Martens,no_matching_distribution,5KM25,Portulaca oleracea subsp. sativa (Haw.) Schübl. & G.Martens
+90231,4LVR9,Populus tristis Fisch. ex Dippel,merged_with_accepted,4LVR5,Populus trichocarpa Torr. & A.Gray ex Hook.
+90232,CXH2T,Portulaca oleracea subsp. oleracea,merged_with_accepted,4M2DF,Portulaca oleracea L.
+90233,5KM25,Portulaca oleracea subsp. sativa (Haw.) Schübler & Martens,no_matching_distribution,4M2FJ,Portulaca sativa Haw.
 90234,S3TKT,"Potamopyrgus antipodarum (Gray, 1843)",scientificName_replaced_by_backbone_name,S3TKT,"Potamopyrgus antipodarum (J. E. Gray, 1843)"
 90237,4M4PW,"Potamothrix moldaviensis (Vejdovský & Mrázek, 1903)",scientificName_replaced_by_backbone_name,4M4PW,"Potamothrix moldaviensis Vejdovský & Mrázek, 1903"
-90238,4M537,Potentilla bifurca,no_matching_distribution,4M537,Potentilla bifurca L.
-90239,4M558,Potentilla canescens Besser,no_matching_distribution,4M558,Potentilla canescens Besser
-90240,4M5DV,Potentilla goldbachii (Rupr.) Rupr.,no_matching_distribution,4M5DV,Potentilla goldbachii (Rupr.) Rupr.
-90242,4M5YG,Potentilla rupestris,merged_with_accepted,4M5YG,Potentilla rupestris L.
-90244,CMNWC,Prenolepis longicornis,no_matching_distribution,CMNWC,"Prenolepis longicornis (Latreille, 1802)"
+90238,4M537,Potentilla bifurca,no_matching_distribution,4X5SV,Sibbaldianthe bifurca (L.) Kurtto & T.Erikss.
+90239,4M558,Potentilla canescens Besser,no_matching_distribution,4M5GS,Potentilla inclinata Vill.
+90240,4M5DV,Potentilla goldbachii (Rupr.) Rupr.,no_matching_distribution,BQBHM,Potentilla thuringiaca subsp. goldbachii (Rupr.) Th.Wolf
+90242,4M5YG,Potentilla rupestris,merged_with_accepted,6DMWS,Drymocallis rupestris (L.) Soják
+90244,CMNWC,Prenolepis longicornis,no_matching_distribution,4DGDP,"Paratrechina longicornis (Latreille, 1802)"
 90246,4MDKW,Primula vulgaris,no_matching_distribution,4MDKW,Primula vulgaris Huds.
 90251,RWNWS,Prorocentrum minimum (Pavill.) J.Schiller,no_matching_distribution,RWNWS,"Prorocentrum minimum (Pavillard) Schiller, 1933"
 90252,4N8BK,Prunella grandiflora (L.) Turra,scientificName_replaced_by_backbone_name,4N8BK,Prunella grandiflora (L.) Scholler
-90254,94FY6,Prunus cerasifera var. divaricata (Ledeb.) L.H.Bailey,no_matching_distribution,94FY6,Prunus cerasifera var. divaricata (Ledeb.) L.H.Bailey
+90254,94FY6,Prunus cerasifera var. divaricata (Ledeb.) L.H.Bailey,no_matching_distribution,4N8QW,Prunus cerasifera Ehrh.
 90255,4N8QS,Prunus cerasus L.,no_matching_distribution,4N8QS,Prunus cerasus L.
-90256,5KPHQ,Prunus domestica subsp. domestica,scientificName_replaced_by_backbone_name,5KPHQ,Prunus domestica subsp. domestica L.
 90260,4N99L,Prunus tenella Batsch,no_matching_distribution,4N99L,Prunus tenella Batsch
 90264,78KVZ,Pterocarya fraxinifolia (Poir.) K.Koch,no_matching_distribution,78KVZ,Pterocarya fraxinifolia (Poir.) Spach
-90273,7938M,"Rana ridibunda Pallas, 1771",no_matching_distribution,7938M,"Rana ridibunda Pallas, 1771"
+90273,7938M,"Rana ridibunda Pallas, 1771",no_matching_distribution,76CHR,"Pelophylax ridibundus (Pallas, 1771)"
 90274,4RF6D,"Rangia cuneata (G.B.Sowerby I, 1832)",scientificName_replaced_by_backbone_name,4RF6D,"Rangia cuneata (G. B. Sowerby I, 1832)"
-90276,4RHTQ,Ranunculus stevenii Andrz.,no_matching_distribution,4RHTQ,Ranunculus stevenii Andrz.
+90276,4RHTQ,Ranunculus stevenii Andrz.,no_matching_distribution,7KQTQ,Ranunculus acris subsp. acris
 90278,4RKX9,Rapistrum perenne All.,scientificName_replaced_by_backbone_name,4RKX9,Rapistrum perenne (L.) All.
-90294,9DLLJ,Robinia luxurians Rydb.,merged_with_accepted,9DLLJ,Robinia luxurians (Dieck) Silva Tar. & C.K.Schneid.
+90294,9DLLJ,Robinia luxurians Rydb.,merged_with_accepted,4T7YK,Robinia neomexicana A.Gray
 90300,78WCZ,Rosa glabrifolia Rupr.,scientificName_replaced_by_backbone_name,78WCZ,Rosa glabrifolia C.A.Mey. ex Rupr.
 90303,63S6D,Rosa pimpinellifolia,no_matching_distribution,63S6D,Rosa L.
 90304,63S6D,Rosa pomifera,no_matching_distribution,63S6D,Rosa L.
-90306,799ZY,Rosa virginiana J.Herrmann,merged_with_accepted,799ZY,Rosa virginiana Herrm.
+90306,799ZY,Rosa virginiana J.Herrmann,merged_with_accepted,5KY2N,Rosa virginiana subsp. virginiana
 90309,6X9QQ,Rudbeckia fulgida Ait.,scientificName_replaced_by_backbone_name,6X9QQ,Rudbeckia fulgida Aiton
-90316,4TWSX,"Sacchiphantes viridis (Ratzeburg, 1843)",no_matching_distribution,4TWSX,"Sacchiphantes viridis (Ratzeburg, 1843)"
+90316,4TWSX,"Sacchiphantes viridis (Ratzeburg, 1843)",no_matching_distribution,9XKM,"Adelges (Sacchiphantes) viridis (Ratzeburg, 1843)"
 90317,79G6R,Salsola collina Pall.,no_matching_distribution,79G6R,Salsola collina Pall.
-90318,5KZHS,Salsola kali subsp. ruthenica,no_matching_distribution,5KZHS,Salsola kali subsp. ruthenica (Iljin) Soó
+90318,5KZHS,Salsola kali subsp. ruthenica,no_matching_distribution,6XFM9,Salsola tragus L.
 90323,6XGGM,Salvia sylvestris L.,scientificName_replaced_by_backbone_name,6XGGM,Salvia × sylvestris L.
-90328,7L2KK,Sanguisorba minor subsp. muricata,no_matching_distribution,7L2KK,Sanguisorba minor subsp. muricata (Spach) Briq.
+90328,7L2KK,Sanguisorba minor subsp. muricata,no_matching_distribution,5KMFP,Poterium sanguisorba subsp. polygamum (Waldst. & Kit.) Asch. & Graebn.
 90329,CZ3QD,Sanguisorba minor subsp. minor,no_matching_distribution,CZ3QD,Sanguisorba minor subsp. minor
 90331,6XP6H,Sasa kurilensis Makino & Shibata,scientificName_replaced_by_backbone_name,6XP6H,Sasa kurilensis (Rupr.) Makino & Shibata
-90336,6XZ8P,Scorzonera hispanica L.,merged_with_accepted,6XZ8P,Scorzonera hispanica L.
+90336,6XZ8P,Scorzonera hispanica L.,merged_with_accepted,5KQVM,Pseudopodospermum hispanicum subsp. hispanicum
 90341,7F44,Sedum hybridum,scientificName_replaced_by_backbone_name,7F44,Sedum L.
-90342,4W9FQ,Sedum kamtschaticum Fisch. & Mey.,no_matching_distribution,4W9FQ,Sedum kamtschaticum Fisch.
+90342,4W9FQ,Sedum kamtschaticum Fisch. & Mey.,no_matching_distribution,4FXPP,Phedimus kamtschaticus (Fisch.) 't Hart
 90344,7F44,Sedum rupestre All. ex Reut.,no_matching_distribution,7F44,Sedum L.
-90345,4W9YS,Sedum spurium Bieb.,no_matching_distribution,4W9YS,Sedum spurium M.Bieb.
-90346,93M2Y,Sedum telephium subsp. fabaria,no_matching_distribution,93M2Y,Sedum telephium subsp. fabaria Kirschl.
+90345,4W9YS,Sedum spurium Bieb.,no_matching_distribution,7ZCQW,Phedimus spurius subsp. spurius
+90346,93M2Y,Sedum telephium subsp. fabaria,no_matching_distribution,3NGSW,Hylotelephium vulgare (Haw.) Holub
 90349,6YGYY,Senecio sarracenicus L.,no_matching_distribution,6YGYY,Senecio sarracenicus L.
 90350,4WNPH,Senecio vernalis,scientificName_replaced_by_backbone_name,4WNPH,Senecio vernalis Waldst. & Kit.
-90352,4X2DB,Setaria glauca,no_matching_distribution,4X2DB,Setaria glauca (L.) P.Beauv.
+90352,4X2DB,Setaria glauca,no_matching_distribution,69GLS,Cenchrus americanus (L.) Morrone
 90353,6YKG8,Setaria italica P.Beauv.,scientificName_replaced_by_backbone_name,6YKG8,Setaria italica (L.) P.Beauv.
-90356,4X6CX,Sibiraea altaiensis (Laxm.) Schneider,no_matching_distribution,4X6CX,Sibiraea altaiensis (Laxm.) C.K.Schneid.
+90356,4X6CX,Sibiraea altaiensis (Laxm.) Schneider,no_matching_distribution,4X6D4,Sibiraea laevigata (L.) Maxim.
 90360,6YPNF,Silybum marianum Gaertn.,scientificName_replaced_by_backbone_name,6YPNF,Silybum marianum (L.) Gaertn.
 90367,6YT2Y,"Sitophilus granarius (C.Linnaeus, 1758)",scientificName_replaced_by_backbone_name,6YT2Y,"Sitophilus granarius (Linnaeus, C., 1758)"
 90368,8J73K,"Sitophilus oryzae Schoenherr, 1838",scientificName_replaced_by_backbone_name,8J73K,"Sitophilus oryzae Hustache, A., 1930"
 90369,8J73M,"Sitophilus zeamais Motschulsky, 1855",scientificName_replaced_by_backbone_name,8J73M,"Sitophilus zeamais Motschulsky, V. de, 1855"
-90375,5L7YF,Solidago gigantea subsp. serotina,no_matching_distribution,5L7YF,Solidago gigantea subsp. serotina (Kuntze) McNeill
+90375,5L7YF,Solidago gigantea subsp. serotina,no_matching_distribution,6Z4X2,Solidago gigantea Aiton
 90377,7JR7,Sorbus hybrida Maly,scientificName_replaced_by_backbone_name,7JR7,Sorbus L.
 90382,4Z6JR,Spiraea henryi Hemsl. ex Forb. & Hemsl.,scientificName_replaced_by_backbone_name,4Z6JR,Spiraea henryi Hemsl.
-90383,93LVZ,Spiraea latifolia Borkh.,merged_with_accepted,93LVZ,Spiraea latifolia (Aiton) Borkh.
+90383,93LVZ,Spiraea latifolia Borkh.,merged_with_accepted,B8B87,Spiraea alba var. latifolia (Aiton) Dippel
 90384,VJSZZ,Spiraea media F.Schmidt,scientificName_replaced_by_backbone_name,VJSZZ,Spiraea media Schmidt
-90385,4Z6LR,Spiraea menziesii Hook.,no_matching_distribution,4Z6LR,Spiraea menziesii Hook.
-90387,T4NM2,Spiraea xbillardii Hérincq,merged_with_accepted,T4NM2,Spiraea xbillardii Hérincq
+90385,4Z6LR,Spiraea menziesii Hook.,no_matching_distribution,5L9MP,Spiraea douglasii subsp. menziesii (Hook.) Calder & Taylor
+90387,T4NM2,Spiraea xbillardii Hérincq,merged_with_accepted,93MQ9,Spiraea × billardii Hérincq
 90388,4ZFBH,Stachys annua L.,scientificName_replaced_by_backbone_name,4ZFBH,Stachys annua (L.) L.
 90391,9KWBH,"Strongyloides stercoralis (Bavay, 1876)",scientificName_replaced_by_backbone_name,9KWBH,"Strongyloides stercoralis (Bavay, 1876) Stiles & Hassall, 1902"
 90392,53CJV,Suaeda altissima Pall.,scientificName_replaced_by_backbone_name,53CJV,Suaeda altissima (L.) Pall.
-90393,53CKC,Suaeda baccifera,merged_with_accepted,53CKC,Suaeda baccifera Pall.
+90393,53CKC,Suaeda baccifera,merged_with_accepted,53CJP,Suaeda acuminata (C.A.Mey.) Moq.
 90394,53CKZ,Suaeda corniculata Bunge,scientificName_replaced_by_backbone_name,53CKZ,Suaeda corniculata (C.A.Mey.) Bunge
 90395,53CPM,Suaeda salsa Pall.,no_matching_distribution,53CPM,Suaeda salsa (L.) Pall.
-90396,53F2M,"Suillus asiaticus (Singer) Kretzer & T.D.Bruns, 1996",no_matching_distribution,53F2M,Suillus asiaticus (Singer) Kretzer & T.D. Bruns
+90396,53F2M,"Suillus asiaticus (Singer) Kretzer & T.D.Bruns, 1996",no_matching_distribution,MC5B,Boletinus asiaticus Singer
 90397,7B4SW,Suillus cavipes (Opat.) A.H.Sm. & Thiers,scientificName_replaced_by_backbone_name,7B4SW,Suillus cavipes (Klotzsch) A.H. Sm. & Thiers
 90401,99TB4,Symphoricarpos albus (L.) C.Koch,scientificName_replaced_by_backbone_name,99TB4,Symphoricarpos albus (L.) K.Koch
 90403,7B6K2,Symphyotrichum salignum (Willd.) G.L.Nesom,scientificName_replaced_by_backbone_name,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom
 90405,8X5YV,Syringa josikaea J.Jacq. ex Rchb.,scientificName_replaced_by_backbone_name,8X5YV,Syringa josikaea Jacq. ex Rchb.fil.
 90407,54C9Z,"Tachycines asynamorus Adelung, 1902",scientificName_replaced_by_backbone_name,54C9Z,"Tachycines (Tachycines) asynamorus Adelung, 1902"
-90410,54GXX,Taeniatherum crinitum,no_matching_distribution,54GXX,Taeniatherum crinitum (Schreb.) Nevski
-90411,7BHRH,Tagetes patula L.,no_matching_distribution,7BHRH,Tagetes patula L.
+90410,54GXX,Taeniatherum crinitum,no_matching_distribution,54GXW,Taeniatherum caput-medusae (L.) Nevski
+90411,7BHRH,Tagetes patula L.,no_matching_distribution,54JQL,Tagetes erecta L.
 90413,7BJ6P,Tanacetum parthenium Sch.Bip.,scientificName_replaced_by_backbone_name,7BJ6P,Tanacetum parthenium (L.) Sch.Bip.
-90414,TDVY4,"Tegenaria atrica C.L.Koch, 1843",no_matching_distribution,TDVY4,"Tegenaria atrica C. L. Koch, 1843"
-90415,TDWCY,Tegenaria gigantea,no_matching_distribution,TDWCY,"Tegenaria gigantea Chamberlain & Ivie, 1935"
+90414,TDVY4,"Tegenaria atrica C.L.Koch, 1843",no_matching_distribution,6GCBJ,"Eratigena atrica (C. L. Koch, 1843)"
+90415,TDWCY,Tegenaria gigantea,no_matching_distribution,6GCBD,"Eratigena duellica (Simon, 1875)"
 90416,555RG,Telekia speciosa Baumg.,scientificName_replaced_by_backbone_name,555RG,Telekia speciosa (Schreb.) Baumg.
 90424,565TH,"Thecabius affinis (Kaltenbach, 1843)",scientificName_replaced_by_backbone_name,565TH,"Thecabius (Thecabius) affinis (Kaltenbach, 1843)"
-90425,VKGDV,"Thecturota marchii (Dodero, 1922)",merged_with_accepted,VKGDV,"Thecturota marchii (Dodero, 1922)"
-90427,BJQ27,Thesium arvense Horvátovszky,no_matching_distribution,BJQ27,Thesium arvense Horv.
-90429,56J23,Thlaspi caerulescens J.Presl & C.Presl,no_matching_distribution,56J23,Thlaspi caerulescens J.Presl & C.Presl
-90430,87CXF,Thlaspi perfoliatum L.,no_matching_distribution,87CXF,Thlaspi perfoliatum L.
-90437,84L3F,Tilia × vulgaris,merged_with_accepted,84L3F,Tilia × vulgaris Hill
+90425,VKGDV,"Thecturota marchii (Dodero, 1922)",merged_with_accepted,7C77C,"Thecturota tenuissima Casey, 1893"
+90427,BJQ27,Thesium arvense Horvátovszky,no_matching_distribution,56F9B,Thesium alpinum L.
+90429,56J23,Thlaspi caerulescens J.Presl & C.Presl,no_matching_distribution,7KG9L,Noccaea caerulescens subsp. caerulescens
+90430,87CXF,Thlaspi perfoliatum L.,no_matching_distribution,438H4,Microthlaspi perfoliatum (L.) F.K.Mey.
+90437,84L3F,Tilia × vulgaris,merged_with_accepted,93LXC,Tilia × europaea L.
 90440,C8JV7,"Trachemys scripta (Thunberg in Schoepff, 1792)",scientificName_replaced_by_backbone_name,C8JV7,"Trachemys scripta (Thunberg, 1792)"
 90444,TLNGN,"Tribolium destructor Uyttenboogaart, 1934",scientificName_replaced_by_backbone_name,TLNGN,"Tribolium destructor Uyttenboogaart, 1933"
 90446,TG9WR,"Trichodes apiarius (Linnaeus, 1758)",no_matching_distribution,TG9WR,"Trichodes apiarius (Linnaeus, 1758)"
 90451,58R59,Trigonella caerulea Ser.,scientificName_replaced_by_backbone_name,58R59,Trigonella caerulea (L.) Ser.
-90453,58R89,Trigonella monspeliaca,no_matching_distribution,58R89,Trigonella monspeliaca L.
-90454,58WTH,Trioza alacris Flor,no_matching_distribution,58WTH,Trioza alacris Flor
+90453,58R89,Trigonella monspeliaca,no_matching_distribution,3YNMH,Medicago monspeliaca (L.) Trautv.
+90454,58WTH,Trioza alacris Flor,no_matching_distribution,3SMQZ,"Lauritrioza alacris (Flor, 1861)"
 90456,5LMBH,Triticum aestivum subsp. spelta (L.) Thell.,no_matching_distribution,5LMBH,Triticum aestivum subsp. spelta (L.) Thell.
-90465,7F85Y,Vaccaria hispanica (Miller) Rauschert,merged_with_accepted,7F85Y,Vaccaria hispanica (Mill.) Rauschert
+90465,7F85Y,Vaccaria hispanica (Miller) Rauschert,merged_with_accepted,3HY44,Gypsophila vaccaria (L.) Sm.
 90466,BTTSN,"Valipora campylancristrota (Wedl, 1855)",scientificName_replaced_by_backbone_name,BTTSN,"Valipora campylancristrota (Wedl, 1855) Baer & Bona, 1960"
 90467,7X76F,"Varroa jacobsoni Oudemans, 1904",no_matching_distribution,7X76F,"Varroa jacobsoni Oudemans, 1904"
 90474,5B777,Veronica persica hort. ex Poir.,scientificName_replaced_by_backbone_name,5B777,Veronica persica Poir.
 90475,5B786,Veronica polita Fries,scientificName_replaced_by_backbone_name,5B786,Veronica polita Fr.
-90477,7L73L,Vicia angustifolia subsp. segetalis,no_matching_distribution,7L73L,Vicia angustifolia subsp. segetalis (Thuill.) Arcang.
+90477,7L73L,Vicia angustifolia subsp. segetalis,no_matching_distribution,5LRD7,Vicia sativa subsp. nigra Ehrh.
 90481,5BCNM,Vicia ervilia Willd.,scientificName_replaced_by_backbone_name,5BCNM,Vicia ervilia (L.) Willd.
-90490,5LRSY,Viola tricolor subsp. subalpina Gaudin,no_matching_distribution,5LRSY,Viola tricolor subsp. subalpina Gaudin
+90490,5LRSY,Viola tricolor subsp. subalpina Gaudin,no_matching_distribution,BQHVX,Viola tricolor subsp. saxatilis (F.W.Schmidt) Arcang.
 90491,7G44D,Viola wittrockiana Gams ex Nauenb. & Buttler,scientificName_replaced_by_backbone_name,7G44D,Viola × wittrockiana Gams
-90492,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,merged_with_accepted,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter
-90498,TW5H4,Zizania latifolia Turcz. ex Stapf,merged_with_accepted,TW5H4,Zizania latifolia (Griseb.) Stapf
-,5XLB6,Cerasus mahaleb,no_matching_distribution,5XLB6,Cerasus mahaleb (L.) Mill.
+90492,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,merged_with_accepted,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.
+90498,TW5H4,Zizania latifolia Turcz. ex Stapf,merged_with_accepted,8X9SZ,Zizania latifolia (Griseb.) Hance ex F.Muell.
+,5XLB6,Cerasus mahaleb,no_matching_distribution,77ZQW,Prunus mahaleb L.
 ,3MS5,Chenopodium capitatum Wats.,no_matching_distribution,3MS5,Chenopodium L.
 ,77ZQW,Prunus mahaleb L.,no_matching_distribution,77ZQW,Prunus mahaleb L.

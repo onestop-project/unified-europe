@@ -10,7 +10,7 @@ CH37,90507,Amaranthus hypochondriacus L.,accepted,CH37,Amaranthus hypochondriacu
 5TZQZ,90508,Ambrosia artemisiifolia L.,accepted,5TZQZ,Ambrosia artemisiifolia L.,species
 GMVT,90509,"Arion vulgaris Moquin-Tandon, 1855",accepted,GMVT,"Arion vulgaris Moquin-Tandon, 1855",species
 67SN2,90510,Artemisia verlotiorum Lamotte,accepted,67SN2,Artemisia verlotiorum Lamotte,species
-HQCQ,90511,Aster lanceolatus Willd.,synonym,HQCQ,Aster × lanceolatus Willd.,species
+HQCQ,90511,Aster lanceolatus Willd.,synonym,53Q87,Symphyotrichum lanceolatum (Willd.) G.L.Nesom,species
 LKQK,90515,Bergenia crassifolia Fritsch,accepted,LKQK,Bergenia crassifolia (L.) Fritsch,species
 NCVZ,90516,Bromus catharticus Vahl,accepted,NCVZ,Bromus catharticus Vahl,species
 NN2L,90517,Buddleja davidii Franch.,accepted,NN2L,Buddleja davidii Franch.,species
@@ -23,7 +23,7 @@ RCKN,90524,Carex vulpinoidea Michx.,accepted,RCKN,Carex vulpinoidea Michx.,speci
 RH96,90525,Carthamus tinctorius L.,accepted,RH96,Carthamus tinctorius L.,species
 SY4M,90526,Cerinthe minor L.,accepted,SY4M,Cerinthe minor L.,species
 VT9Z,90527,Clathrus archeri (Berk.) Dring,accepted,VT9Z,Clathrus archeri (Berk.) Dring,species
-MRW8R,90528,Columba livia f. domestica,synonym,MRW8R,"Columba livia f. domestica Gmelin, 1789",form
+MRW8R,90528,Columba livia f. domestica,synonym,MRW8S,"Columba livia var. domestica J.F.Gmelin, 1789",variety
 YXYX,90531,Cotoneaster horizontalis Decne.,accepted,YXYX,Cotoneaster horizontalis Decne.,species
 32ZQB,90532,"Cygnus olor (Gmelin, 1789)",accepted,32ZQB,"Cygnus olor (J. F. Gmelin, 1789)",species
 33C6P,90533,Cyperus esculentus Liebm,accepted,33C6P,Cyperus esculentus L.,species
@@ -58,7 +58,7 @@ PNVYQ,90550,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridis
 48XVS,90572,Oenothera glazioviana Micheli,accepted,48XVS,Oenothera glazioviana Micheli,species
 49JFF,90573,"Oncorhynchus mykiss (Walbaum, 1792)",accepted,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
 49JSC,90574,"Ondatra zibethicus (Linnaeus, 1766)",accepted,49JSC,"Ondatra zibethicus (Linnaeus, 1766)",species
-7NJ5B,90575,Oxalis fontana Bunge,synonym,7NJ5B,Oxalis fontana Bunge,species
+7NJ5B,90575,Oxalis fontana Bunge,synonym,7NJ5M,Oxalis stricta L.,species
 4CD8S,90576,Panicum capillare L.,accepted,4CD8S,Panicum capillare L.,species
 4CJK3,90577,Papaver somniferum L.,accepted,4CJK3,Papaver somniferum L.,species
 4DTTQ,90578,Parthenocissus quinquefolia (L.) Planch.,accepted,4DTTQ,Parthenocissus quinquefolia (L.) Planch.,species
@@ -66,7 +66,7 @@ PNVYQ,90550,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridis
 76CHR,90580,"Pelophylax ridibundus (Pallas, 1771)",accepted,76CHR,"Pelophylax ridibundus (Pallas, 1771)",species
 4FJZW,90581,Phacelia tanacetifolia Benth.,accepted,4FJZW,Phacelia tanacetifolia Benth.,species
 4FWMN,90582,"Phasianus colchicus Linnaeus, 1758",accepted,4FWMN,"Phasianus colchicus Linnaeus, 1758",species
-4HFCQ,90583,Physalis alkekengi L.,ambiguous synonym,4HFCQ,Physalis alkekengi L.,species
+4HFCQ,90583,Physalis alkekengi L.,ambiguous synonym,BSSV,Alkekengi officinarum Moench,species
 4J2HY,90584,Pinus strobus L.,accepted,4J2HY,Pinus strobus L.,species
 4JN38,90585,Platanus hispanica Ten.,accepted,4JN38,Platanus × hispanica Mill. ex Münchh.,species
 4KPJ3,90586,"Podarcis muralis (Laurenti, 1768)",accepted,4KPJ3,"Podarcis muralis (Laurenti, 1768)",species
@@ -98,21 +98,21 @@ PNVYQ,90550,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridis
 5B6R7,90614,Veronica filiformis Sm.,accepted,5B6R7,Veronica filiformis Sm.,species
 5B773,90615,Veronica peregrina L.,accepted,5B773,Veronica peregrina L.,species
 5B777,90616,Veronica persica hort. ex Poir.,accepted,5B777,Veronica persica Poir.,species
-HQL9,,Aster novae-angliae L.,synonym,HQL9,Aster novae-angliae L.,species
-5W735,,Aster novi-belgii L.,synonym,5W735,Aster novi-belgii L.,species
-HR4Q,,Aster tradescantii L.,synonym,HR4Q,Aster tradescantii L.,species
-R4V2,,Cardaria draba (L.) Desv.,synonym,R4V2,Cardaria draba (L.) Desv.,species
-Y24W,,Conyza canadensis (L.) Cronq.,synonym,Y24W,Conyza canadensis (L.) Cronquist,species
-YHCQ,,Coronopus didymus (L.) Sm.,synonym,YHCQ,Coronopus didymus (L.) Sm.,species
-6FT78,,Epilobium adenocaulon Hausskn.,synonym,6FT78,Epilobium adenocaulon Hausskn.,species
-3B998,,Erophila praecox (Steven) DC.,synonym,3B998,Erophila praecox (Steven) DC.,species
-3DTQX,,Fallopia aubertii (Louis Henry) J.Holub,synonym,3DTQX,Fallopia aubertii (L.Henry) Holub,species
-3DTRD,,Fallopia japonica (Houtt.) Ronse Decraene,synonym,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.,species
-3F553,,Galinsoga ciliata (Rafin.) S.F.Blake,synonym,3F553,Galinsoga ciliata (Raf.) S.F.Blake,species
-3K622,,Helianthus rigidus (Cass.) Desf.,synonym,3K622,Helianthus rigidus (Cass.) Desf.,species
-3VZ97,,Lonicera henryi Hemsl.,synonym,3VZ97,Lonicera henryi Hemsl.,species
-VJSJ7,,Polygonum polystachyum Meisn.,synonym,VJSJ7,Polygonum polystachyum Wall. ex Meisn.,species
-4W9YS,,Sedum spurium Bieb.,synonym,4W9YS,Sedum spurium M.Bieb.,species
-5H68J,,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,synonym,5H68J,Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz,subspecies
-5H68K,,Erigeron annuus subsp. strigosus (Muehl. ex Willd.) Wagenitz,synonym,5H68K,Erigeron annuus subsp. strigosus (Muhl. ex Willd.) Wagenitz,subspecies
+HQL9,,Aster novae-angliae L.,synonym,53Q8K,Symphyotrichum novae-angliae (L.) G.L.Nesom,species
+5W735,,Aster novi-belgii L.,synonym,53Q8L,Symphyotrichum novi-belgii (L.) G.L.Nesom,species
+HR4Q,,Aster tradescantii L.,synonym,7B6JJ,Symphyotrichum tradescantii (L.) G.L.Nesom,species
+R4V2,,Cardaria draba (L.) Desv.,synonym,6P8ZF,Lepidium draba L.,species
+Y24W,,Conyza canadensis (L.) Cronq.,synonym,6GNBD,Erigeron canadensis L.,species
+YHCQ,,Coronopus didymus (L.) Sm.,synonym,6P8ZL,Lepidium didymum L.,species
+6FT78,,Epilobium adenocaulon Hausskn.,synonym,5H4YF,Epilobium ciliatum subsp. ciliatum,subspecies
+3B998,,Erophila praecox (Steven) DC.,synonym,C72TC,Draba verna var. praecox (Steven) M.Bieb.,variety
+3DTQX,,Fallopia aubertii (Louis Henry) J.Holub,synonym,3DTQY,Fallopia baldschuanica (Regel) Holub,species
+3DTRD,,Fallopia japonica (Houtt.) Ronse Decraene,synonym,793ZB,Reynoutria japonica Houtt.,species
+3F553,,Galinsoga ciliata (Rafin.) S.F.Blake,synonym,3F55T,Galinsoga quadriradiata Ruiz & Pav.,species
+3K622,,Helianthus rigidus (Cass.) Desf.,synonym,5HM59,Helianthus pauciflorus subsp. pauciflorus,subspecies
+3VZ97,,Lonicera henryi Hemsl.,synonym,3VZ35,Lonicera acuminata Wall.,species
+VJSJ7,,Polygonum polystachyum Meisn.,synonym,3RBY6,Koenigia polystachya (Wall. ex Meisn.) T.M.Schust. & Reveal,species
+4W9YS,,Sedum spurium Bieb.,synonym,7ZCQW,Phedimus spurius subsp. spurius,subspecies
+5H68J,,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,synonym,6GNJG,Erigeron annuus (L.) Pers.,species
+5H68K,,Erigeron annuus subsp. strigosus (Muehl. ex Willd.) Wagenitz,synonym,6GQ7J,Erigeron strigosus Muhl. ex Willd.,species
 6GNJG,,Erigeron annuus var. annuus,accepted,6GNJG,Erigeron annuus (L.) Pers.,species

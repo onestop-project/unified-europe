@@ -1,20 +1,20 @@
 taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1019,89W76,"Aedes albopictus (Skuse, 1894)",scientificName_replaced_by_backbone_name,89W76,"Aedes (Stegomyia) albopictus (Skuse, 1894)"
-1040,CYHL,"Ampelopsis brevipedunculata Koehne, 1893",merged_with_accepted,CYHL,Ampelopsis brevipedunculata (Maxim.) Trautv.
-1043,LSPL8,Arctotis × hybrida anon.,scientificName_replaced_by_backbone_name,LSPL8,Arctotis hybrida Anon.
-1049,MTMP6,Bassia scoparia (L.) A.J.Scott,merged_with_accepted,MTMP6,Bassia scoparia (L.) A.J.Scott
+1040,CYHL,"Ampelopsis brevipedunculata Koehne, 1893",merged_with_accepted,5M6YX,Ampelopsis glandulosa var. brevipedunculata (Maxim.) Momiy.
+1043,LSPL8,Arctotis × hybrida anon.,merged_with_accepted,6B7N7,Cosmos bipinnatus Cav.
+1049,MTMP6,Bassia scoparia (L.) A.J.Scott,merged_with_accepted,KVF9,Bassia scoparia (L.) Voss
 1050,7NQM3,Begonia grandeflora Jacq.,scientificName_replaced_by_backbone_name,7NQM3,Begonia L.
 1083,VM3KS,Cedrus atlantica (Endl.) Manetti ex Carriere,scientificName_replaced_by_backbone_name,VM3KS,Cedrus atlantica (Endl.) G.Manetti ex Carrière
 1084,VK8VH,Cedrus deodara (Lamb.) G.Don,scientificName_replaced_by_backbone_name,VK8VH,Cedrus deodara (Roxb. ex D.Don) G.Don
 1085,S24H,Cedrus libani A.Rich.,scientificName_replaced_by_backbone_name,S24H,Cedrus libani (L.) A.Rich.
-1113,MQRGF,Clematis songarica Bunge,merged_with_accepted,MQRGF,Clematis songarica Siev. ex Steud.
-1121,6B294,"Coregonus maraenoides Berg, 1916",merged_with_accepted,6B294,"Coregonus maraenoides Berg, 1916"
+1113,MQRGF,Clematis songarica Bunge,merged_with_accepted,VY2C,Clematis glauca Willd.
+1121,6B294,"Coregonus maraenoides Berg, 1916",merged_with_accepted,KV4JH,"Coregonus maraenoides Polyakov, 1874"
 1134,ZY5W,Cryptomeria japonica (Thunb. ex L.f.) D.Don,scientificName_replaced_by_backbone_name,ZY5W,Cryptomeria japonica (Thunb. ex L.) D.Don
-1136,32FVX,Cupressus arizonica Greene,merged_with_accepted,32FVX,Cupressus arizonica Greene
-1137,N9GHW,Cupressus lusitanica Mill.,merged_with_accepted,N9GHW,Cupressus lusitanica Mill.
-1142,NJTGP,Dahlia × cultorum Thorsrud & Reisaeter,merged_with_accepted,NJTGP,"Dahlia × cultorum Thorsrud & Reisaeter, n.nud."
+1136,32FVX,Cupressus arizonica Greene,merged_with_accepted,3L5CT,Hesperocyparis arizonica (Greene) Bartel
+1137,N9GHW,Cupressus lusitanica Mill.,merged_with_accepted,3L5D3,Hesperocyparis lusitanica (Mill.) Bartel
+1142,NJTGP,Dahlia × cultorum Thorsrud & Reisaeter,merged_with_accepted,33YJF,Dahlia × pinnata Cav.
 1147,6CWZ5,Diospyros kaki L.f.,scientificName_replaced_by_backbone_name,6CWZ5,Diospyros kaki L.fil.
-1164,6JDTJ,Fontanesia phillyreoides Labill.,merged_with_accepted,6JDTJ,Fontanesia phillyreoides Labill.
+1164,6JDTJ,Fontanesia phillyreoides Labill.,merged_with_accepted,8WVL2,Fontanesia philliraeoides Labill.
 1211,6NGHR,Juniperus excelsa M.-Bieb.,scientificName_replaced_by_backbone_name,6NGHR,Juniperus excelsa M.Bieb.
 1213,8VYMP,Kniphofia × hybrida Otto Mann,scientificName_replaced_by_backbone_name,8VYMP,Kniphofia Moench
 1215,6NYWF,Larix decidua Mill.,scientificName_replaced_by_backbone_name,6NYWF,Larix decidua (L.) Mill.
@@ -22,19 +22,18 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 1255,3XQWT,Malus mandshurica (Maxim.) Kom.,scientificName_replaced_by_backbone_name,3XQWT,Malus mandshurica (Maxim.) Kom. ex Skvortzov
 1260,3YNJ2,Medicago arabica (L.) Huds.,filtered_on_establishmentMeans,3YNJ2,Medicago arabica (L.) Huds.
 1262,42D4S,Metasequoia glyptostroboides H.H.Hu & W.C.Cheng,scientificName_replaced_by_backbone_name,42D4S,Metasequoia glyptostroboides Hu & W.C.Cheng
-1263,VK859,Mimulus × hybridus Wettst.,merged_with_accepted,VK859,Mimulus × hybridus Voss
+1263,VK859,Mimulus × hybridus Wettst.,merged_with_accepted,6GRYT,Erythranthe × hybrida (Siebert & Voss) Silverside
 1270,7NHYD,Oenothera grandiflora L'Her.,scientificName_replaced_by_backbone_name,7NHYD,Oenothera grandiflora L'Hér.
-1289,RXR6R,Penstemon hybridus Voss,merged_with_accepted,RXR6R,Penstemon hybridus Voss
+1289,RXR6R,Penstemon hybridus Voss,merged_with_accepted,76KWD,Penstemon hartwegii Benth.
 1305,4HQ47,Picea omorika (Pancic) Purk.,scientificName_replaced_by_backbone_name,4HQ47,Picea omorika (Pančić) Purk.
-1324,4L9R8,"Polygonum orientale R.Br., 1810",merged_with_accepted,4L9R8,Polygonum orientale L.
-1326,RXD4K,"Populus bolleana Carrière, 1881",merged_with_accepted,RXD4K,Populus bolleana Carrière
-1343,4QKT3,Puschkinia peshmenii Rix & B.Mathew,merged_with_accepted,4QKT3,Puschkinia peshmenii Rix & B.Mathew
-1368,6XGHH,Salvia splendens Sellow ex Nees,scientificName_replaced_by_backbone_name,6XGHH,Salvia splendens Ker Gawl.
+1324,4L9R8,"Polygonum orientale R.Br., 1810",merged_with_accepted,4F9VK,Persicaria orientalis (L.) Spach
+1326,RXD4K,"Populus bolleana Carrière, 1881",merged_with_accepted,4LVJ5,Populus alba L.
+1343,4QKT3,Puschkinia peshmenii Rix & B.Mathew,merged_with_accepted,VQ53K,Puschkinia scilloides subsp. peshmenii (Rix & B.Mathew) Yıldırım & Gemici
 1374,4WSQK,Sequoiadendron giganteum (Lindl.) J.T.Buchholz,scientificName_replaced_by_backbone_name,4WSQK,Sequoiadendron giganteum (Lindl.) J.Buchholz
-1401,7BB4L,Syringa × chinensis Willd.,merged_with_accepted,7BB4L,Syringa × chinensis Willd.
+1401,7BB4L,Syringa × chinensis Willd.,merged_with_accepted,5LDHF,Syringa oblata subsp. oblata
 1402,7BB4Z,Syringa × henryi C.K.Schneid.,scientificName_replaced_by_backbone_name,7BB4Z,Syringa × henryi C. K. Schneid.
 1403,8X5YV,Syringa josikaea J.Jacq. ex Rchb.,scientificName_replaced_by_backbone_name,8X5YV,Syringa josikaea Jacq. ex Rchb.fil.
-1421,93LXJ,Ulmus scabra Du Roi,merged_with_accepted,93LXJ,Ulmus scabra Mill.
+1421,93LXJ,Ulmus scabra Du Roi,merged_with_accepted,7DFJZ,Ulmus glabra Huds.
 1439,TYN6D,"Xanthogaleruca luteola (O.F.Müller, 1766)",scientificName_replaced_by_backbone_name,TYN6D,"Xanthogaleruca luteola (Müller, 1766)"
 ,94GW,Acer pictum Thunb.,no_matching_distribution,94GW,Acer pictum Thunb.
 ,94L9,Acer tataricum L.,no_matching_distribution,94L9,Acer tataricum L.
@@ -50,7 +49,7 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 ,S49W,Celosia argentea L.,no_matching_distribution,S49W,Celosia argentea L.
 ,S49W,Celosia argentea L.,no_matching_distribution,S49W,Celosia argentea L.
 ,VHPB,Cirsium arvense (L.) Scop.,no_matching_distribution,VHPB,Cirsium arvense (L.) Scop.
-,VMMG,Citrus trifoliata L.,no_matching_distribution,VMMG,Citrus trifoliata L.
+,VMMG,Citrus trifoliata L.,no_matching_distribution,77VZZ,Poncirus trifoliata (L.) Raf.
 ,5YZ5L,Clematis sibirica (L.) Mill.,no_matching_distribution,5YZ5L,Clematis sibirica (L.) Mill.
 ,VYJ6,Clematis viticella L.,no_matching_distribution,VYJ6,Clematis viticella L.
 ,YWZQ,Cota triumfetti (L.) Gay,no_matching_distribution,YWZQ,Cota triumfetti (L.) Gay
@@ -77,18 +76,18 @@ taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 ,4JN38,Platanus × hispanica Mill. ex Münchh.,no_matching_distribution,4JN38,Platanus × hispanica Mill. ex Münchh.
 ,VM7PL,Potentilla indica (Andrews) Th.Wolf,no_matching_distribution,VM7PL,Potentilla indica (Andrews) Th.Wolf
 ,4N8P4,Prunus avium (L.) L.,no_matching_distribution,4N8P4,Prunus avium (L.) L.
-,6VZYV,Prunus glandulifolia Rupr.,no_matching_distribution,6VZYV,Prunus glandulifolia Rupr.
+,6VZYV,Prunus glandulifolia Rupr.,no_matching_distribution,4N8YR,Prunus maackii Rupr.
 ,4N8YZ,Prunus mandshurica (Maxim.) Koehne,no_matching_distribution,4N8YZ,Prunus mandshurica (Maxim.) Koehne
 ,77ZRD,Prunus pensylvanica L.fil.,no_matching_distribution,77ZRD,Prunus pensylvanica L.fil.
 ,4S2DN,Rhamnus virgata Roxb.,no_matching_distribution,4S2DN,Rhamnus virgata Roxb.
-,6Y48V,Scandosorbus × intermedia (Ehrh.) Sennikov,no_matching_distribution,6Y48V,Scandosorbus × intermedia (Ehrh.) Sennikov
+,6Y48V,Scandosorbus × intermedia (Ehrh.) Sennikov,no_matching_distribution,V56MN,"Hedlundia intermedia (Ehrh.) Mosyakin, Fedor. & McNeill"
 ,4XC6F,Silene flos-cuculi (L.) Greuter & Burdet,no_matching_distribution,4XC6F,Silene flos-cuculi (L.) Greuter & Burdet
 ,4YB93,Sorbus aucuparia L.,no_matching_distribution,4YB93,Sorbus aucuparia L.
 ,542F5,Syringa komarowii C.K.Schneid.,no_matching_distribution,542F5,Syringa komarowii C.K.Schneid.
 ,542G3,Syringa reticulata (Blume) H.Hara,no_matching_distribution,542G3,Syringa reticulata (Blume) H.Hara
 ,542GQ,Syringa tomentella Bureau & Franch.,no_matching_distribution,542GQ,Syringa tomentella Bureau & Franch.
 ,542GX,Syringa villosa Vahl,no_matching_distribution,542GX,Syringa villosa Vahl
-,5B2Q6,Verbena × hybrida Groenland & Rümpler,no_matching_distribution,5B2Q6,Verbena × hybrida Voss ex Groenland & Rümpler
+,5B2Q6,Verbena × hybrida Groenland & Rümpler,no_matching_distribution,6KGWQ,Glandularia × hybrida (Groenland & Rümpler) G.L.Nesom & Pruski
 ,5B9DJ,Vesalea floribunda M.Martens & Galeotti,no_matching_distribution,5B9DJ,Vesalea floribunda M.Martens & Galeotti
 ,5D5LY,Zinnia elegans Jacq.,no_matching_distribution,5D5LY,Zinnia elegans Jacq.
 ,6XHYD,Sambucus canadensis ssp. L.,no_matching_distribution,6XHYD,Sambucus canadensis L.

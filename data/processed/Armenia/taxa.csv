@@ -33,14 +33,14 @@ taxonID,taxonKey,scientificName,taxonRank
 1037,CX4J,Amorpha fruticosa L.,species
 1038,CX56,Amorpha paniculata Torr. & A.Gray,species
 1039,66DB8,Ampelopsis aconitifolia Bunge,species
-1040,CYHL,Ampelopsis brevipedunculata (Maxim.) Trautv.,species
+1040,5M6YX,Ampelopsis glandulosa var. brevipedunculata (Maxim.) Momiy.,variety
 1041,DZZN,"Anguilla anguilla (Linnaeus, 1758)",species
 1042,F2W4,Antirrhinum majus L.,species
-1043,LSPL8,Arctotis hybrida Anon.,species
+1043,6B7N7,Cosmos bipinnatus Cav.,species
 1044,5W35J,Argyranthemum frutescens (L.) Sch.Bip.,species
 1045,GMVT,"Arion vulgaris Moquin-Tandon, 1855",species
 1047,H3L8,Arundo donax L.,species
-1049,MTMP6,Bassia scoparia (L.) A.J.Scott,species
+1049,KVF9,Bassia scoparia (L.) Voss,species
 1050,7NQM3,Begonia L.,genus
 1051,87Z2L,Begonia pendula Ridl.,species
 1052,5WH44,Bellis perennis L.,species
@@ -95,14 +95,14 @@ taxonID,taxonKey,scientificName,taxonRank
 1109,VY6L,Clematis ligusticifolia Nutt. ex Torr. & A.Gray,species
 1110,VY8L,Clematis montana Buch.-Ham. ex DC.,species
 1111,VYDX,Clematis serratifolia Rehder,species
-1113,MQRGF,Clematis songarica Siev. ex Steud.,species
+1113,VY2C,Clematis glauca Willd.,species
 1114,VYFJ,Clematis tangutica (Maxim.) Korsh.,species
 1115,VYFW,Clematis terniflora DC.,species
 1116,VYHW,Clematis viorna L.,species
 1117,VYHY,Clematis virginiana L.,species
 1118,VYJ3,Clematis vitalba L.,species
 1120,XD5N,Colutea arborescens L.,species
-1121,6B294,"Coregonus maraenoides Berg, 1916",species
+1121,KV4JH,"Coregonus maraenoides Polyakov, 1874",species
 1122,YGMF,Cornus sanguinea L.,species
 1123,YGMJ,Cornus sericea L.,species
 1126,YXYX,Cotoneaster horizontalis Decne.,species
@@ -114,13 +114,13 @@ taxonID,taxonKey,scientificName,taxonRank
 1133,Z8DC,Crataegus rhipidophylla Gand.,species
 1134,ZY5W,Cryptomeria japonica (Thunb. ex L.) D.Don,species
 1135,326B3,"Ctenopharyngodon idella (Valenciennes, 1844)",species
-1136,32FVX,Cupressus arizonica Greene,species
-1137,N9GHW,Cupressus lusitanica Mill.,species
+1136,3L5CT,Hesperocyparis arizonica (Greene) Bartel,species
+1137,3L5D3,Hesperocyparis lusitanica (Mill.) Bartel,species
 1138,32FXZ,Cupressus sempervirens L.,species
 1139,32LNF,Cuscuta campestris Yunck.,species
 1140,6C4GJ,Cyclachaena xanthiifolia (Nutt.) Fresen.,species
 1141,339VM,Cynoglossum creticum Mill.,species
-1142,NJTGP,"Dahlia × cultorum Thorsrud & Reisaeter, n.nud.",species
+1142,33YJF,Dahlia × pinnata Cav.,species
 1143,355NS,Deutzia gracilis Siebold & Zucc.,species
 1144,6CPLC,Deutzia scabra Thunb.,species
 1145,6CPY4,Dianthus barbatus L.,species
@@ -137,7 +137,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1158,3CGXQ,Euonymus japonicus Thunb.,species
 1162,6JB9X,Flueggea suffruticosa (Pall.) Baill.,species
 1163,6JBPX,Foeniculum vulgare Mill.,species
-1164,6JDTJ,Fontanesia phillyreoides Labill.,species
+1164,8WVL2,Fontanesia philliraeoides Labill.,species
 1165,6JH8G,Forestiera pubescens Nutt.,species
 1166,6JJ2R,Forsythia suspensa (Thunb.) Vahl,species
 1167,6JKTR,"Frankliniella occidentalis (Pergande, 1895)",species
@@ -226,7 +226,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1259,7374F,Matthiola incana (L.) W.T.Aiton,species
 1261,3ZDZL,Melia azedarach L.,species
 1262,42D4S,Metasequoia glyptostroboides Hu & W.C.Cheng,species
-1263,VK859,Mimulus × hybridus Voss,species
+1263,6GRYT,Erythranthe × hybrida (Siebert & Voss) Silverside,species
 1264,43LGW,Mirabilis jalapa L.,species
 1265,743PJ,"Mylopharyngodon piceus (Richardson, 1846)",species
 1266,6RRQT,"Myocastor coypus (Molina, 1782)",species
@@ -249,7 +249,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1286,6TZF2,Pelargonium zonale (L.) L'Hér.,species
 1287,76LH5,Penstemon barbatus (Cav.) Roth,species
 1288,76LFS,Penstemon campanulatus (Cav.) Willd.,species
-1289,RXR6R,Penstemon hybridus Voss,species
+1289,76KWD,Penstemon hartwegii Benth.,species
 1290,76KQZ,Penstemon rupicola (Piper) Howell,species
 1291,6V3PB,"Perca fluviatilis Linnaeus, 1758",species
 1292,76TV9,Perilla frutescens (L.) Britton,species
@@ -282,9 +282,9 @@ taxonID,taxonKey,scientificName,taxonRank
 1320,77MJ8,Pistacia vera L.,species
 1322,4JN3N,Platanus occidentalis L.,species
 1323,4JPPV,Platycladus orientalis (L.) Franco,species
-1324,4L9R8,Polygonum orientale L.,species
+1324,4F9VK,Persicaria orientalis (L.) Spach,species
 1325,4LVJS,Populus balsamifera L.,species
-1326,RXD4K,Populus bolleana Carrière,species
+1326,4LVJ5,Populus alba L.,species
 1327,4LVKV,Populus deltoides W.Bartram ex Marshall,species
 1328,4LVQG,Populus simonii Carrière,species
 1329,6W7KX,Portulaca grandiflora Hook.,species
@@ -296,7 +296,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1340,4N99T,Prunus tomentosa Thunb.,species
 1341,4P9F3,"Pseudorasbora parva (Temminck & Schlegel, 1846)",species
 1342,4P9F3,"Pseudorasbora parva (Temminck & Schlegel, 1846)",species
-1343,4QKT3,Puschkinia peshmenii Rix & B.Mathew,species
+1343,VQ53K,Puschkinia scilloides subsp. peshmenii (Rix & B.Mathew) Yıldırım & Gemici,subspecies
 1344,4QPXW,Pyracantha angustifolia (Franch.) C.K.Schneid.,species
 1345,4R52B,Quercus glauca Thunb.,species
 1346,793PC,Quercus ilex L.,species
@@ -320,7 +320,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1365,6XCM7,Salix babylonica L.,species
 1366,6XCM7,Salix babylonica L.,species
 1367,79CZL,"Salmo trutta Linnaeus, 1758",species
-1368,6XGHH,Salvia splendens Ker Gawl.,species
+1368,VLVGR,Salvia splendens Sellow ex Nees,species
 1370,6XHMB,"Sander lucioperca (Linnaeus, 1758)",species
 1372,4V8HZ,Schisandra chinensis (Turcz.) Baill.,species
 1373,4WSQG,Sequoia sempervirens (D.Don) Endl.,species
@@ -349,7 +349,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1398,53PNG,Symphoricarpos orbiculatus Moench,species
 1399,53Q8K,Symphyotrichum novae-angliae (L.) G.L.Nesom,species
 1400,53Q8L,Symphyotrichum novi-belgii (L.) G.L.Nesom,species
-1401,7BB4L,Syringa × chinensis Willd.,species
+1401,5LDHF,Syringa oblata subsp. oblata,subspecies
 1402,7BB4Z,Syringa × henryi C. K. Schneid.,species
 1403,8X5YV,Syringa josikaea Jacq. ex Rchb.fil.,species
 1404,542F5,Syringa komarowii C.K.Schneid.,species
@@ -365,7 +365,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1418,58CDZ,"Trichoferus campestris (Faldermann, 1835)",species
 1419,58YHN,Tripleurospermum rosellum (Boiss. & Orph.) Hayek,species
 1420,7CVJH,Tropaeolum majus L.,species
-1421,93LXJ,Ulmus scabra Mill.,species
+1421,7DFJZ,Ulmus glabra Huds.,species
 1423,5B6FV,Veronica armena Boiss. & A.Huet,species
 1425,5BFGF,Vinca major L.,species
 1426,5BFGJ,Vinca minor L.,species

@@ -10,11 +10,11 @@ FBFY,42915,Aphanomyces astaci Schikora,accepted,FBFY,Aphanomyces astaci Schikora
 H3L8,42916,Arundo donax L.,accepted,H3L8,Arundo donax L.,species
 VJSTZ,42917,Broussonetia papyrifera Vent.,accepted,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.,species
 NN2L,42918,Buddleja davidii Franch.,accepted,NN2L,Buddleja davidii Franch.,species
-TL92,42919,Chamaesyce maculata (L.) Small,synonym,TL92,Chamaesyce maculata (L.) Small,species
+TL92,42919,Chamaesyce maculata (L.) Small,synonym,3CPMM,Euphorbia maculata L.,species
 3MS5,42920,Chenopodium L.,accepted,3MS5,Chenopodium L.,genus
 XFFY,42921,Commelina communis L.,accepted,XFFY,Commelina communis L.,species
-Y24D,42922,Conyza bonariensis (L.) Cronq.,synonym,Y24D,Conyza bonariensis (L.) Cronquist,species
-Y24W,42923,Conyza canadensis (L.) Cronq.,synonym,Y24W,Conyza canadensis (L.) Cronquist,species
+Y24D,42922,Conyza bonariensis (L.) Cronq.,synonym,6GNL6,Erigeron bonariensis L.,species
+Y24W,42923,Conyza canadensis (L.) Cronq.,synonym,6GNBD,Erigeron canadensis L.,species
 Z7LY,42924,Crassula tillaea Lest.-Garl.,accepted,Z7LY,Crassula tillaea Lest.-Garl.,species
 ZT4H,42925,Cryphonectria parasitica (Murrill) M.E.Barr,accepted,ZT4H,Cryphonectria parasitica (Murrill) M.E. Barr,species
 33HRJ,42926,"Cyprinus carpio Linnaeus, 1758",accepted,33HRJ,"Cyprinus carpio Linnaeus, 1758",species
@@ -22,9 +22,9 @@ ZT4H,42925,Cryphonectria parasitica (Murrill) M.E.Barr,accepted,ZT4H,Cryphonectr
 6DSM2,42928,Dysphania ambrosioides (L.) Mosyakin & Clemants,accepted,6DSM2,Dysphania ambrosioides (L.) Mosyakin & Clemants,species
 398JK,42929,Eleusine indica (L.) Gaertn.,accepted,398JK,Eleusine indica (L.) Gaertn.,species
 39C7P,42930,Elodea canadensis Michx.,accepted,39C7P,Elodea canadensis Michx.,species
-5H68J,42931,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,synonym,5H68J,Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz,subspecies
+5H68J,42931,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,synonym,6GNJG,Erigeron annuus (L.) Pers.,species
 6GNJG,42932,Erigeron annuus var. annuus,accepted,6GNJG,Erigeron annuus (L.) Pers.,species
-3DTRD,42933,Fallopia japonica (Houtt.) Ronse Decraene,synonym,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.,species
+3DTRD,42933,Fallopia japonica (Houtt.) Ronse Decraene,synonym,793ZB,Reynoutria japonica Houtt.,species
 6JKTR,42934,"Frankliniella occidentalis (Pergande, 1895)",accepted,6JKTR,"Frankliniella occidentalis (Pergande, 1895)",species
 3F55R,42935,Galinsoga parviflora Cav.,accepted,3F55R,Galinsoga parviflora Cav.,species
 3F55T,42936,Galinsoga quadriradiata Cav.,accepted,3F55T,Galinsoga quadriradiata Ruiz & Pav.,species
@@ -41,7 +41,7 @@ PNVYQ,42939,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridis
 72G3X,42947,Lindernia dubia Pennell,accepted,72G3X,Lindernia dubia (L.) Pennell,species
 72LQZ,42948,Lobularia maritima (L.) Desv.,accepted,72LQZ,Lobularia maritima (L.) Desv.,species
 6R26H,42949,"Lumbricus rubellus Hoffmeister, 1843",accepted,6R26H,"Lumbricus rubellus Hoffmeister, 1843",species
-QH2W7,42950,Malcolmia africana (L.) R.Br.,synonym,QH2W7,Malcolmia africana (L.) R. Br.,species
+QH2W7,42950,Malcolmia africana (L.) R.Br.,synonym,5327W,Strigosella africana (L.) Botsch.,species
 736RP,42951,Matricaria discoidea DC.,accepted,736RP,Matricaria discoidea DC.,species
 44NK3,42952,"Mus musculus Linnaeus, 1758",accepted,44NK3,"Mus (Mus) musculus Linnaeus, 1758",species
 6RRQT,42953,"Myocastor coypus (Molina, 1782)",accepted,6RRQT,"Myocastor coypus (Molina, 1782)",species
@@ -50,7 +50,7 @@ QH2W7,42950,Malcolmia africana (L.) R.Br.,synonym,QH2W7,Malcolmia africana (L.) 
 4B9VF,42956,"Ovis aries Linnaeus, 1758",accepted,4B9VF,"Ovis aries Linnaeus, 1758",species
 4DW5G,42957,Paspalum distichum L.,accepted,4DW5G,Paspalum distichum L.,species
 777GZ,42958,Phalaris canariensis L.,accepted,777GZ,Phalaris canariensis L.,species
-77GF7,42959,"Physa acuta Draparnaud, 1805",synonym,77GF7,"Physa acuta Draparnaud, 1805",species
+77GF7,42959,"Physa acuta Draparnaud, 1805",synonym,4HGZ8,"Physella acuta (Draparnaud, 1805)",species
 7PCRP,42960,"Planorbella Haldeman, 1843",accepted,7PCRP,"Planorbella Haldeman, 1843",genus
 4RM67,42961,"Rattus norvegicus (Berkenhout, 1769)",accepted,4RM67,"Rattus norvegicus (Berkenhout, 1769)",species
 4RM6W,42962,"Rattus rattus (Linnaeus, 1758)",accepted,4RM6W,"Rattus rattus (Linnaeus, 1758)",species

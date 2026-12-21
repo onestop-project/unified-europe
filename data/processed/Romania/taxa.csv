@@ -57,7 +57,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86557,6843B,"Arcuatula senhousia (W. H. Benson, 1842)",species
 86558,GJJ9,"Argyresthia thuiella (Packard, 1871)",species
 86559,7NPPK,"Arion A. Férussac, 1819",genus
-86560,7NF9W,Aristolochia macrophylla Lam.,species
+86560,7NGXR,Isotrema macrophyllum (Lam.) C.F.Reed,species
 86561,VJT6M,"Armoracia rusticana G.Gaertn., B.Mey. & Scherb.",species
 86562,GVZ9,Artemisia abrotanum L.,species
 86563,GW2V,Artemisia annua L.,species
@@ -67,13 +67,13 @@ taxonID,taxonKey,scientificName,taxonRank
 86567,62CHR,Artemisia L.,genus
 86568,H6QS,Asclepias syriaca L.,species
 86569,HCSQ,Asperula orientalis Boiss. & Hohen.,species
-86574,99GDX,Aster × salignus Willd.,species
-86575,HR98,Aster × versicolor Willd.,species
+86574,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom,species
+86575,7B6K8,Symphyotrichum × versicolor (Willd.) G.L.Nesom,species
 86576,688F5,Atriplex hortensis L.,species
 86577,JLJJ,Atriplex micrantha Ledeb.,species
 86578,67YM7,Azolla filiculoides Lam.,species
-86579,MMQBK,"Balanus improvisus Darwin, 1854",species
-86580,MMQNL,"Balanus perforatus Bruguière, 1789",species
+86579,LCHLX,"Amphibalanus improvisus (Darwin, 1854)",species
+86580,RCDCN,"Perforatus perforatus (Bruguière, 1789)",species
 86583,68GMF,Bellardia trixago (L.) All.,species
 86584,5WJTR,"Beroe ovata Bruguière, 1789",species
 86585,LS4K,Bidens bipinnata L.,species
@@ -87,7 +87,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86594,5WRC3,"Branta canadensis (Linnaeus, 1758)",species
 86595,N7ZK,Brassica juncea (L.) Czern.,species
 86596,N82B,Brassica napus L.,species
-86597,M53VZ,Brassica nigra (L.) W.D.J.Koch,species
+86597,C8744,Rhamphospermum nigrum (L.) Al-Shehbaz,species
 86598,N83Q,Brassica rapa L.,species
 86599,ND5R,Bromus madritensis L.,species
 86601,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.,species
@@ -101,14 +101,14 @@ taxonID,taxonKey,scientificName,taxonRank
 86609,PJQ2,Calibrachoa parviflora (Juss.) D'Arcy,species
 86610,PQYN,"Callinectes sapidus Rathbun, 1896",species
 86611,PTRG,Callistephus chinensis (L.) Nees,species
-86612,7SC9P,"Clausocalanus arcuicornis (Dana, 1849-1852)",species
+86612,7ZGXH,"Clausocalanus arcuicornis arcuicornis (Dana, 1849-1852)",subspecies
 86613,CFJXC,"Calocalanus pavo (Dana, 1849-1852)",species
 86614,5WVDL,"Calocalanus pavoninus Farran, 1936",species
 86615,PX2G,"Calocalanus plumulosus (Claus, 1863)",species
 86616,PX2R,"Calocalanus tenuis Farran, 1926",species
 86617,Q9DM,Camelina sativa (L.) Crantz,species
 86618,698MR,"Cameraria ohridella Deschka & Dimić, 1986",species
-86619,699XG,Campsis radicans (L.) Seem.,species
+86619,B3FXV,Campsis radicans (L.) Bureau,species
 86620,QM84,Cannabis sativa L.,species
 86621,QT42,Capsella rubella Reut.,species
 86622,QZWK,Caragana arborescens Lam.,species
@@ -137,7 +137,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86650,VYJ6,Clematis viticella L.,species
 86651,XD5N,Colutea arborescens L.,species
 86652,XFFY,Commelina communis L.,species
-86653,XV6K,Consolida ajacis (L.) Schur,species
+86653,34HZZ,Delphinium ajacis L.,species
 86655,5ZZF6,"Corambe obscura (A. E. Verrill, 1870)",species
 86656,5ZYZK,"Corbicula fluminea (O. F. Müller, 1774)",species
 86657,YD7R,"Coregonus albula (Linnaeus, 1758)",species
@@ -159,10 +159,10 @@ taxonID,taxonKey,scientificName,taxonRank
 86673,32LYW,Cuscuta suaveolens Ser.,species
 86674,6C4GJ,Cyclachaena xanthiifolia (Nutt.) Fresen.,species
 86675,32SMF,Cyclamen purpurascens Mill.,species
-86676,MYXHM,"Cydalima perspectalis (Walker, 1859)",species
+86676,ZXL8,"Cryptographis perspectalis Walker, 1859",species
 86677,32ZLZ,Cydonia oblonga Mill.,species
 86678,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",species
-86679,B3GJW,Cynara scolymus L.,species
+86679,9BBBS,Cynara cardunculus var. hortensis (Mill.) Brot.,variety
 86680,33C6P,Cyperus esculentus L.,species
 86681,33CZD,Cyperus odoratus L.,species
 86683,33MNJ,Cyrtomium falcatum (L.fil.) C.Presl,species
@@ -172,7 +172,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86688,VJTH3,Datura wrightii Regel,species
 86689,358C6,"Diadumene lineata (Verrill, 1869)",species
 86690,6CPY4,Dianthus barbatus L.,species
-86691,6CR69,"Diaspidiotus perniciosus (Comstock, 1881)",species
+86691,MVRBL,"Comstockaspis perniciosa (Comstock, 1881)",species
 86692,36NPQ,Diplotaxis erucoides (L.) DC.,species
 86693,36NXS,Diplotaxis viminea (L.) DC.,species
 86694,36PZC,"Dipolydora quadrilobata (Jacobi, 1883)",species
@@ -192,7 +192,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86710,39C7P,Elodea canadensis Michx.,species
 86711,39C89,Elodea nuttallii (Planch.) H.St.John,species
 86712,39CZ2,Elsholtzia ciliata (Thunb.) Hyl.,species
-86713,39DPC,Elymus athericus (Link) Kerguélen,species
+86713,8X86V,Thinopyrum acutum (DC.) Banfi,species
 86714,39MWV,"Encarsia formosa Gahan, 1924",species
 86716,6GB7B,Eranthis hyemalis (L.) Salisb.,species
 86717,6GCW8,Erechtites hieraciifolius (L.) Raf. ex DC.,species
@@ -223,7 +223,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86742,6HVJJ,Ficus carica L.,species
 86743,6J2M8,Fimbristylis bisumbellata (Forssk.) Bubani,species
 86744,6JBPX,Foeniculum vulgare Mill.,species
-86745,933X5,Fragaria ananassa Duchesne,species
+86745,6JK32,Fragaria × ananassa (Weston) Rozier,species
 86746,6JN3T,Fraxinus americana L.,species
 86747,6JMHT,Fraxinus pennsylvanica Marshall,species
 86748,6K7NT,Gaillardia pulchella Foug.,species
@@ -231,7 +231,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86750,3F55R,Galinsoga parviflora Cav.,species
 86751,3F55T,Galinsoga quadriradiata Ruiz & Pav.,species
 86752,3F7VR,"Gambusia holbrooki Girard, 1859",species
-86753,7V2QN,"Garveia franciscana (Torrey, 1902)",species
+86753,7RTN6,"Calyptospadix cerulea Clarke, 1882",species
 86754,3FV6Y,Geranium sibiricum L.,species
 86755,3G3B3,Ginkgo biloba L.,species
 86756,6KH48,Gleditsia triacanthos L.,species
@@ -249,9 +249,9 @@ taxonID,taxonKey,scientificName,taxonRank
 86768,3KKXG,Hemerocallis lilioasphodelus L.,species
 86769,L26KD,"Hemigrapsus sanguineus (De Haan, 1835)",species
 86770,3KXGJ,Heracleum sosnowskyi Manden.,species
-86771,3LJZP,Hibiscus moscheutos L.,species
+86771,V9V5B,Muenchhusia moscheutos subsp. moscheutos,subspecies
 86772,3LKBM,Hibiscus syriacus L.,species
-86773,3MNWP,Hordeum distichon L.,species
+86773,5HZ7X,Hordeum vulgare subsp. distichon (L.) Körn.,subspecies
 86774,3MNYC,Hordeum jubatum L.,species
 86775,3MNZ5,Hordeum marinum Huds.,species
 86777,3NGSC,Hylotelephium spectabile (Boreau) H.Ohba,species
@@ -303,7 +303,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86824,3WKGV,Lycium barbarum L.,species
 86825,3WZNV,Macleaya cordata (Willd.) R.Br.,species
 86826,3WZQK,Maclura pomifera (Raf. ex Sarg.) C.K.Schneid.,species
-86827,8RBSP,"Macropsis (Macropsis) eleagni Emeljanov, 1964",species
+86827,8JVXM,"Macropsis (Macropsis) elaeagni Emeljanov, 1964",species
 86828,3XGCW,"Magallana gigas (Thunberg, 1793)",species
 86831,6R4X7,Malva moschata L.,species
 86832,7LWPT,Malva sylvestris var. mauritiana (L.) Boiss.,variety
@@ -321,7 +321,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86845,72ZHW,Mentha spicata L.,species
 86846,3ZSDQ,Mentha × villosa Huds.,species
 86847,3ZZXB,"Mesocalanus tenuicornis (Dana, 1849-1852)",species
-86848,6RBGS,Mespilus germanica L.,species
+86848,KZY7R,Crataegus germanica (L.) K.Koch ex Kuntze,species
 86849,73DYH,"Metcalfa pruinosa (Say, 1830)",species
 86850,436DK,"Microsetella rosea (Dana, 1847)",species
 86851,43LGW,Mirabilis jalapa L.,species
@@ -329,20 +329,20 @@ taxonID,taxonKey,scientificName,taxonRank
 86853,6RMT2,"Mnemiopsis leidyi A. Agassiz, 1865",species
 86854,43VGP,"Molgula manhattensis (De Kay, 1843)",species
 86855,73NHM,"Monema flavescens Walker, 1855",species
-86856,4468D,Monochoria korsakowii Regel & Maack,species
+86856,8X3TX,Pontederia korsakowii (Regel & Maack) M.Pell. & C.N.Horn,species
 86857,4488W,"Monomorium pharaonis (Linnaeus, 1758)",species
 86858,44FPX,Morus alba L.,species
 86859,44FTD,Morus nigra L.,species
 86860,44RHY,"Mya arenaria Linnaeus, 1758",species
 86861,743PJ,"Mylopharyngodon piceus (Richardson, 1846)",species
 86862,6RRQT,"Myocastor coypus (Molina, 1782)",species
-86864,CBFN7,"Myzocallis walshii (Monell, 1879)",species
+86864,C7NBK,"Lineomyzocallis walshii (Monell, 1879)",species
 86865,6RSNC,Narcissus poeticus L.,species
 86866,465R5,Nelumbo nucifera Gaertn.,species
-86867,QZGHH,"Nematus tibialis Newman, 1837",species
+86867,PB8PK,"Euura tibialis (Newman, 1837)",species
 86868,CG4VZ,"Neocalanus gracilis (Dana, 1849-1852)",species
 86869,46D9R,"Neoclytus acuminatus (Fabricius, 1775)",species
-86870,46WF6,"Neovison vison (Schreber, 1777)",species
+86870,R6M2J,"Neogale vison (Schreber, 1777)",species
 86871,749S3,Nicandra physalodes (L.) Gaertn.,species
 86872,47CZN,Nicotiana alata Link & Otto,species
 86873,749V4,Nigella damascena L.,species
@@ -359,11 +359,11 @@ taxonID,taxonKey,scientificName,taxonRank
 86884,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
 86885,49JSC,"Ondatra zibethicus (Linnaeus, 1766)",species
 86886,49ZVG,Ophiostoma novo-ulmi Brasier,species
-86887,7W5YK,"Orconectes limosus (Rafinesque, 1817)",species
+86887,7TVRJ,"Faxonius limosus (Rafinesque, 1817)",species
 86888,74ZBP,"Oryctolagus cuniculus (Linnaeus, 1758)",species
 86889,75F72,Oxalis corniculata L.,species
 86890,75F8P,Oxalis dillenii Jacq.,species
-86891,7NJ5B,Oxalis fontana Bunge,species
+86891,7NJ5M,Oxalis stricta L.,species
 86892,RCMPV,"Ozognathus cornutus (LeConte, 1859)",species
 86893,7W7FR,"Pacifastacus leniusculus (Dana, 1852)",species
 86894,9GR49,"Palaemon macrodactylus M. J. Rathbun, 1902",species
@@ -373,13 +373,13 @@ taxonID,taxonKey,scientificName,taxonRank
 86898,4CF6J,Panicum schinzii Hack.,species
 86899,4CJK3,Papaver somniferum L.,species
 86900,4CN2L,"Parabramis pekinensis (Basilewsky, 1855)",species
-86901,7W82V,"Paracalanus aculeatus Giesbrecht, 1888",species
+86901,7ZHCF,"Paracalanus aculeatus aculeatus Giesbrecht, 1888",subspecies
 86902,6TNVH,"Paracalanus nanus Sars G.O., 1925",species
 86903,4D8DS,Parapholis incurva (L.) C.E.Hubb.,species
 86904,76477,"Parectopa robiniella Clemens, 1863",species
 86905,4DTTQ,Parthenocissus quinquefolia (L.) Planch.,species
 86906,6TSTD,Parthenocissus tricuspidata (Siebold & Zucc.) Planch.,species
-86907,VJVC2,Parthenocissus vitacea (Knerr) Hitchc.,species
+86907,4DTTH,Parthenocissus inserta (A.Kern.) Fritsch,species
 86908,4DTVJ,"Parthenolecanium fletcheri (Cockerell, 1893)",species
 86909,4DW5G,Paspalum distichum L.,species
 86910,6V3SC,"Perccottus glenii Dybowski, 1877",species
@@ -396,7 +396,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86922,4G4NL,Philadelphus pubescens Loisel.,species
 86923,4H89W,"Phyllonorycter issikii (Kumata, 1963)",species
 86924,6VG52,"Phyllonorycter platani (Staudinger, 1870)",species
-86925,RWCGW,"Phyllonorycter robiniella (Clemens, 1860)",species
+86925,8VLG2,"Macrosaccus robiniella (Clemens, 1859)",species
 86926,4HGZ8,"Physella acuta (Draparnaud, 1805)",species
 86927,4HM9C,Phytolacca acinosa Roxb.,species
 86928,4HM9F,Phytolacca americana L.,species
@@ -405,8 +405,8 @@ taxonID,taxonKey,scientificName,taxonRank
 86931,4J237,Pinus banksiana Lamb.,species
 86932,4J2F3,Pinus ponderosa Douglas ex C.Lawson,species
 86933,4J2HY,Pinus strobus L.,species
-86934,4JGG8,"Plagiolepis obscuriscapa Santschi, 1923",species
-86935,KVPF9,"Planiliza haematocheila (Temminck & Schlegel, 1845)",species
+86934,6VMQV,"Plagiolepis pygmaea (Latreille, 1798)",species
+86935,4JJZC,"Planiliza haematocheilus (Temminck & Schlegel, 1845)",species
 86936,4JLWG,Plantago sempervirens Crantz,species
 86937,RVSX4,"Podisus maculiventris (Say, 1832)",species
 86938,4KSF6,"Poecilia reticulata Peters, 1859",species
@@ -423,7 +423,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86951,4N8NW,Prunus armeniaca L.,species
 86952,4N8QW,Prunus cerasifera Ehrh.,species
 86954,4N8SY,Prunus domestica L.,species
-86955,4N8T5,Prunus dulcis (Mill.) D.A.Webb,species
+86955,VJSW5,Prunus amygdalus Batsch,species
 86956,4N94F,Prunus persica (L.) Stokes,species
 86957,4N97Q,Prunus serotina Ehrh.,species
 86958,4NLRX,"Pseudaulacaspis pentagona (Targioni Tozzetti, 1886)",species
@@ -460,7 +460,7 @@ taxonID,taxonKey,scientificName,taxonRank
 86990,4TMCT,Rudbeckia triloba L.,species
 86991,4TPRJ,Rumex longifolius DC.,species
 86992,4TT2S,Ruta graveolens L.,species
-86993,TYY6X,Saccharum ravennae (L.) L.,species
+86993,58Y9F,Tripidium ravennae (L.) H.Scholz,species
 86994,4TYH8,Sagina maritima Don,species
 86995,4TYQH,Sagittaria lancifolia L.,species
 86996,4TYQL,Sagittaria latifolia Willd.,species
@@ -471,7 +471,7 @@ taxonID,taxonKey,scientificName,taxonRank
 87003,6XG35,"Salvelinus fontinalis (Mitchill, 1814)",species
 87004,6XH6L,Salvia reflexa Hornem.,species
 87005,6XGTK,Salvia sclarea L.,species
-87006,6XGHH,Salvia splendens Ker Gawl.,species
+87006,VLVGR,Salvia splendens Sellow ex Nees,species
 87007,6XGLP,Salvia verbenaca L.,species
 87008,6XQFN,Satureja hortensis L.,species
 87009,6XQQZ,Saxifraga cymbalaria L.,species
@@ -486,7 +486,7 @@ taxonID,taxonKey,scientificName,taxonRank
 87019,4WZ5H,Sesbania herbacea (Mill.) McVaugh,species
 87020,4X2CK,Setaria faberi R.A.W.Herrm.,species
 87021,6YKG8,Setaria italica (L.) P.Beauv.,species
-87023,4X5VN,"Sibine stimulea (Clemens, 1860)",species
+87023,99VVS,"Acharia stimulea (Clemens, 1860)",species
 87024,4X7H6,Sicyos angulatus L.,species
 87025,4X8G4,Sida spinosa L.,species
 87026,6YNS3,Sigesbeckia orientalis L.,species

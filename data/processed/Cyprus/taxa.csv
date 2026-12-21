@@ -19,7 +19,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1021,64XCK,Aegilops cylindrica Host,species
 1022,L74T7,"Aeolus melliculus Candèze, 1859",species
 1023,64XR5,Aeonium arboreum (L.) Webb & Berthel.,species
-1024,LC28Y,"Agathis unicolorata Shenefelt, 1970",species
+1024,JWGK,"Austroearinus unicolor (Schrottky, 1902)",species
 1025,662XT,Agave americana L.,species
 1026,65QMF,Agave sisalana Perrine,species
 1027,5TRT9,"Ageniaspis citricola Logvinovskaya, 1983",species
@@ -89,7 +89,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1103,5W9DR,Austrocylindropuntia subulata (Muehlenpf.) Backeb.,species
 1104,K2QJ,Avena sativa L.,species
 1105,KVC5,Bassia indica (Wight) A.J.Scott,species
-1107,BSH34,Bassia scoparia (L.) Beck,species
+1107,KVF9,Bassia scoparia (L.) Voss,species
 1109,68FJV,Bauhinia variegata L.,species
 1110,LGV8,"Bemisia tabaci (Gennadius, 1889)",species
 1111,68JBS,Bidens pilosa L.,species
@@ -160,8 +160,8 @@ taxonID,taxonKey,scientificName,taxonRank
 1194,3MS5,Chenopodium L.,genus
 1195,3MS5,Chenopodium L.,genus
 1196,TXDF,Chenopodium giganteum D.Don,species
-1197,TXN8,Chenopodium urbicum L.,species
-1198,TXN8,Chenopodium urbicum L.,species
+1197,4BCJQ,"Oxybasis urbica (L.) S.Fuentes, Uotila & Borsch",species
+1198,4BCJQ,"Oxybasis urbica (L.) S.Fuentes, Uotila & Borsch",species
 1199,5Y2TQ,"Chilo partellus Swinhoe, 1885",species
 1200,MXMJC,"Chilocorus circumdatus (Gyllenhall in Schönherr, 1808)",species
 1201,MXMLG,"Chilocorus hauseri Weise, 1895",species
@@ -182,7 +182,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1221,XGRT,"Comperiella bifasciata Howard, 1906",species
 1222,XRF9,"Conomurex persicus (Swainson, 1821)",species
 1224,XVD9,"Contarinia citri Barnes, 1944",species
-1225,Y2K8,Conyza sumatrensis (Retz.) E.Walker,species
+1225,6GQ7L,Erigeron sumatrensis Retz.,species
 1226,6B2TC,Corchorus olitorius L.,species
 1227,YBL2,Cordia myxa L.,species
 1229,YQ55,Corylus avellana L.,species
@@ -233,7 +233,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1293,6GNBD,Erigeron canadensis L.,species
 1294,6GQ7L,Erigeron sumatrensis Retz.,species
 1295,8P7MY,"Eriosoma lanigerum (Hausmann, 1802)",species
-1296,3B9TC,Eruca sativa Mill.,species
+1296,5H6V6,Eruca vesicaria subsp. sativa (Mill.) Thell.,subspecies
 1297,NP8LK,"Erugosquilla massavensis (Kossmann, 1880)",species
 1298,3BBH8,Erysimum × cheiri (L.) Crantz,species
 1299,9CSK7,Erythrostemon gilliesii (Hook.) Klotzsch,species
@@ -250,7 +250,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1313,3CPYR,Euphorbia nutans Lag.,species
 1314,3CQCF,Euphorbia prostrata Aiton,species
 1315,3CQQN,Euphorbia serpens Kunth,species
-1318,3CXGD,"Eupristina verticillata Waterston, 1921",species
+1318,75R9C,"Parapristina verticillata (Waterston, 1921)",species
 1319,3DBP9,"Eusyllis kupfferi Langerhans, 1879",species
 1320,3DBP9,"Eusyllis kupfferi Langerhans, 1879",species
 1321,3DSL4,Faidherbia albida (Delile) A.Chev.,species
@@ -290,7 +290,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1361,3KZZM,"Hermetia illucens (Linnaeus, 1758)",species
 1363,6LTLD,Heterotheca subaxillaris (Lam.) Britton & Rusby,species
 1366,3LY4N,"Himantura uarnak (Gmelin, 1789)",species
-1367,3LZLK,"Hippocampus fuscus Rüppell, 1838",species
+1367,3LZMR,"Hippocampus kuda Bleeker, 1852",species
 1370,6MJMD,"Hydroides elegans (Haswell, 1883) [nomen protectum]",species
 1372,6MR5M,"Hypophthalmichthys molitrix (Valenciennes, 1844)",species
 1373,PSP4Q,"Icerya purchasi Maskell, 1879",species
@@ -320,7 +320,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1402,6P8HS,Leonotis nepetifolia (L.) R.Br.,species
 1403,6P8ZL,Lepidium didymum L.,species
 1407,3TG2F,"Lepomis gibbosus (Linnaeus, 1758)",species
-1408,3TM4Y,Leptochloa mucronata (Michx.) Kunth,species
+1408,5GWQR,Dinebra panicea subsp. mucronata (Michx.) P.M.Peterson & N.Snow,subspecies
 1409,3TMVT,"Leptocybe invasa Fisher & La Salle, 2004",species
 1410,6PGH9,"Leptoglossus occidentalis Heidemann, 1910",species
 1411,3TR4V,"Leptomastix dactylopii Howard, 1885",species
@@ -364,7 +364,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1463,42C33,"Metaphycus helvolus (Compere, 1926)",species
 1464,42C54,"Metaphycus lounsburyi (Howard, 1898)",species
 1465,42DTQ,"Metasychis gotoi (Izuka, 1902)",species
-1466,QXZJY,"Metaxia bacillum (Issel, 1869)",species
+1466,8YP9Z,"†Teleostoma bacillum (Lamarck, 1804)",species
 1467,42Q9W,"Micranisa degastris Chen, 1999",species
 1468,4353G,"Micropterus salmoides (Lacepède, 1802)",species
 1470,43LGW,Mirabilis jalapa L.,species
@@ -390,7 +390,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1492,4532H,"Myiopsitta monachus (Boddaert, 1783)",species
 1493,4592Z,Myriophyllum spicatum L.,species
 1494,945LQ,"Mythimna (Pseudaletia) unipuncta (Haworth, 1809)",species
-1496,KS9SY,Najas marina,species aggregate
+1496,45L25,Najas marina L.,species
 1497,45N6D,"Nanopsocus oceanicus Pearman, 1928",species
 1498,QWS24,"Necrobia rufipes (Fabricius, 1781)",species
 1499,46829,"Nemipterus randalli Russell, 1986",species
@@ -399,7 +399,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1504,47WQN,"Notomastus aberans Day, 1957",species
 1505,47WRQ,"Notomastus mossambicus (Thomassin, 1970)",species
 1506,47WRQ,"Notomastus mossambicus (Thomassin, 1970)",species
-1507,RCWHN,"Novius cardinalis Mulsant, 1850",species
+1507,S983C,"Rodolia cardinalis (Mulsant, 1850)",species
 1508,6SCXZ,"Numida meleagris (Linnaeus, 1758)",species
 1509,486M2,"Nymphicus hollandicus (Kerr, 1792)",species
 1510,74H6C,"Odontofroggatia galili Wiebes, 1980",species
@@ -413,7 +413,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1518,74NG9,"Ophelimus maskelli (Ashmead, 1900)",species
 1520,6SMZQ,"Ophiactis savignyi (Müller & Troschel, 1842)",species
 1521,6T3SD,"Opogona sacchari (Bojer, 1856)",species
-1522,74RJT,Opuntia anahuacensis Griffiths,species
+1522,6SRQ7,Opuntia stricta (Haw.) Haw.,species
 1523,7W5VT,Opuntia dejecta Salm-Dyck,species
 1524,6T3JY,Opuntia dillenii (Ker Gawl.) Haw.,species
 1525,6T3LT,Opuntia ficus-indica (L.) Mill.,species
@@ -581,7 +581,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1725,S983C,"Rodolia cardinalis (Mulsant, 1850)",species
 1726,4TJ4K,Rubia tinctorum L.,species
 1729,4TNKD,Ruellia simplex C.Wright,species
-1730,KS8T5,Rumex acetosella,species aggregate
+1730,4TPGK,Rumex acetosella L.,species
 1731,4TTHT,"Rutilus rutilus (Linnaeus, 1758)",species
 1732,4TWRY,Saccharum spontaneum L.,species
 1733,VR22T,"Saissetia oleae (Olivier, 1791)",species
@@ -610,7 +610,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1757,4WJKF,Senecio angulatus L.fil.,species
 1759,4WYTB,Sesamum indicum L.,species
 1760,4X28M,Setaria adhaerens (Forssk.) Chiov.,species
-1761,SSZ6B,"Shelfordella lateralis (Walker, 1868)",species
+1761,RFV5P,"Periplaneta lateralis Walker, 1868",species
 1762,6YMVB,"Siganus luridus (Rüppell, 1829)",species
 1763,6YN5N,"Siganus rivulatus Forsskål & Niebuhr, 1775",species
 1764,6YNWF,"Sigmamiliolinella australis (Parr, 1932)",species
@@ -630,7 +630,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1784,4YF5V,Spartium junceum L.,species
 1785,4Z28T,"Sphodromantis viridis Forskål, 1775",species
 1786,4Z2GH,"Sphoeroides pachygaster (Müller & Troschel, 1848)",species
-1787,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",species
+1787,4Z2MX,"Sphyraena pinguis Günther, 1874",species
 1788,4Z2MS,"Sphyraena obtusata Cuvier, 1829",species
 1789,4Z2MX,"Sphyraena pinguis Günther, 1874",species
 1790,4Z7T3,"Spirobranchus tetraceros (Schmarda, 1861)",species
@@ -708,7 +708,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1870,58WVZ,"Trioza brevigenae Mathur, 1973",species
 1871,58YGZ,Tripleurospermum inodorum (L.) Sch.-Bip,species
 1872,5944Q,Triticum aestivum L.,species
-1873,5948P,Triticum durum Desf.,species
+1873,7L6T7,Triticum turgidum subsp. durum (Desf.) Husn.,subspecies
 1874,594JL,Triticum turgidum L.,species
 1875,7CVNQ,"Trochus erithreus Brocchi, 1821",species
 1877,VHMTX,"Trogoderma granarium Everts, 1898",species
@@ -727,7 +727,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1896,5BSG3,"Vulpes vulpes (Linnaeus, 1758)",species
 1897,5BTYN,"Walkerella microcarpae Bouček, 1993",species
 1898,5BV3M,Washingtonia filifera (T.Moore & Mast.) H.Wendl. ex de Bary,species
-1899,5BV46,Washingtonia robusta H.Wendl.,species
+1899,5S4QM,Washingtonia filifera var. robusta (H.Wendl.) Parish,variety
 1900,5BV4H,"Wasmannia auropunctata (Roger, 1863)",species
 1901,5C2KB,Withania somnifera (L.) Dunal,species
 1902,VJR5H,Womersleyella setacea (Hollenberg) R.E.Norris,species

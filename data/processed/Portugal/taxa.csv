@@ -82,7 +82,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37346,LCHL9,"Amphibalanus eburneus (Gould, 1841)",species
 37347,66L6R,Anaphalis contorta (D.Don) Hook.fil.,species
 37348,66KW2,Anaphalis margaritacea (L.) Benth.,species
-37350,8G39F,"Anguillicoloides crassus (Kuwahara, Niimi & Itagaki, 1974) Moravec & Taraschewski, 1988",species
+37350,8FT42,"Anguillicola crassus Kuwahara, Niimi & Itagaki, 1974",species
 37351,LK2J4,"Anotrichium furcellatum (J.Agardh) Baldock, 1976",species
 37353,679VM,Anredera cordifolia (Ten.) Steenis,species
 37354,F2W4,Antirrhinum majus L.,species
@@ -100,7 +100,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37368,6843B,"Arcuatula senhousia (W. H. Benson, 1842)",species
 37369,GGC9,Argemone mexicana L.,species
 37370,684P7,Aristolochia sempervirens L.,species
-37371,GVVZ,"Artemia franciscana Kellogg, 1906",species
+37371,GVW7,"Artemia monica Verrill, 1869",species
 37373,67SN2,Artemisia verlotiorum Lamotte,species
 37374,H3L8,Arundo donax L.,species
 37375,H5WL,"Ascidia interrupta Heller, 1878",species
@@ -136,7 +136,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37406,68JBS,Bidens pilosa L.,species
 37407,68L5Z,Billardiera heterophylla (Lindl.) L.W.Cayzer & Crisp,species
 37408,LYSK,"Blackfordia virginica Mayer, 1910",species
-37409,B97GK,Blechnum capense Burm.fil.,species
+37409,4CMFP,Parablechnum capense (Burm.fil.) Gasper & Salino,species
 37410,M3VQ,Blechnum occidentale L.,species
 37411,M7SD,Blyxa japonica (Miq.) Maxim. ex Asch. & Gürke,species
 37412,MBD8L,Bonnemaisonia hamifera Har.,species
@@ -157,16 +157,16 @@ taxonID,taxonKey,scientificName,taxonRank
 37427,NN2L,Buddleja davidii Franch.,species
 37428,NN3P,Buddleja globosa Hope,species
 37430,NPRJ,"Bugula neritina (Linnaeus, 1758)",species
-37433,5WSYV,Caesalpinia spinosa (Molina) Kuntze,species
+37433,54TKP,Tara spinosa (Molina) Britton & Rose,species
 37434,PJDZ,Calendula officinalis L.,species
 37435,PQYN,"Callinectes sapidus Rathbun, 1896",species
 37436,PT5C,Callirhoe involucrata (Nutt. ex Torr. & A.Gray) A.Gray,species
 37437,PTRG,Callistephus chinensis (L.) Nees,species
 37438,697P2,Callitriche cribrosa Schotsman,species
 37439,5WVCR,Calocedrus decurrens (Torr.) Florin,species
-37440,VJTGG,Calystegia silvatica (Kit.) Griseb.,species
+37440,V9S3X,Convolvulus silvaticus subsp. silvaticus,subspecies
 37441,Q9CS,Camelina alyssum (Mill.) Thell.,species
-37442,699XG,Campsis radicans (L.) Seem.,species
+37442,B3FXV,Campsis radicans (L.) Bureau,species
 37443,QHN7,Campylopus introflexus (Hedw.) Brid.,species
 37444,68XTV,Canna indica L.,species
 37445,QM84,Cannabis sativa L.,species
@@ -197,7 +197,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37471,S3T3,"Celleporaria brunnea (Hincks, 1884)",species
 37472,S3TV,"Celleporaria inaudita Tilbrook, Hayward & Gordon, 2001",species
 37473,S7GJ,Centaurea solstitialis L.,species
-37474,VL8NQ,Ceramium cingulatum Weber Bosse,species
+37474,MPHKQ,"Ceramium cimbricum H.E.Petersen, 1924",species
 37475,SSR7,Cercis siliquastrum L.,species
 37476,T5T8,Cestrum parqui (Lam.) L'Hér.,species
 37477,TDQL,"Chaetopleura angulata (L. Spengler, 1797)",species
@@ -209,7 +209,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37483,5YKRV,"Chrysemys picta (Schneider, 1783)",species
 37484,V7JJ,Cicer arietinum L.,species
 37485,V84S,Cichorium calvum Sch.Bip. ex Asch.,species
-37486,5YVHF,Cinnamomum camphora (L.) J.Presl,species
+37486,QCJN,Camphora officinarum Boerh. ex Fabr.,species
 37487,VFCZ,"Ciona intestinalis (Linnaeus, 1767)",species
 37488,VMHN,Citrullus lanatus (Thunb.) Matsum. & Nakai,species
 37489,VV7H,"Clavelina dellavallei (Zirpolo, 1925)",species
@@ -222,11 +222,11 @@ taxonID,taxonKey,scientificName,taxonRank
 37497,MRFGL,Colpomenia peregrina Sauv.,species
 37498,5ZPZY,"Columbina passerina (Linnaeus, 1758)",species
 37499,XFFY,Commelina communis L.,species
-37500,XV6K,Consolida ajacis (L.) Schur,species
-37501,XV7V,Consolida orientalis (Gay) Schrödinger,species
-37502,XV87,Consolida regalis Gray,species
+37500,34HZZ,Delphinium ajacis L.,species
+37501,34HZZ,Delphinium ajacis L.,species
+37502,5GTXB,Delphinium consolida subsp. consolida,subspecies
 37503,XZ5L,Convolvulus farinosus L.,species
-37504,B3X85,Conyza × mixta Foucaud & Neyraut,species
+37504,B42VN,Erigeron × pseudocrispus Pierrot,species
 37505,B3G43,Conyza,genus
 37506,5ZYZK,"Corbicula fluminea (O. F. Müller, 1774)",species
 37507,5ZYZK,"Corbicula fluminea (O. F. Müller, 1774)",species
@@ -237,7 +237,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37512,YDWG,Coreopsis tinctoria Nutt.,species
 37513,6B3DT,Coriandrum sativum L.,species
 37514,6B3G7,Coriaria myrtifolia L.,species
-37515,6B3G6,Coriaria nepalensis Wall.,species
+37515,9XVM3,Coriaria napalensis Wall.,species
 37516,YGHJ,Cornus capitata Wall.,species
 37517,6B4FT,Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.,species
 37518,VL8LG,Corynomorpha prismatica (J.Agardh) J.Agardh,species
@@ -252,7 +252,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37528,KZY66,Crassula aquatica (L.) Schönland,species
 37529,Z75B,Crassula campestris (Eckl. & Zeyh.) Endl. ex Walp.,species
 37530,6BBLP,Crassula multicava Lem.,species
-37531,Z7FT,Crassula peduncularis (Sm.) Meigen,species
+37531,6BBCD,Crassula peduncularis (Sm.) Cambess.,species
 37532,Z7LY,Crassula tillaea Lest.-Garl.,species
 37533,6BG2G,Crepis commutata (Spreng.) Greuter,species
 37534,ZKPM,Crocosmia × crocosmiiflora (Lemoine) N.E.Br.,species
@@ -263,9 +263,9 @@ taxonID,taxonKey,scientificName,taxonRank
 37539,6BPPB,Cucurbita moschata (Duchesne) Duchesne ex Poir.,species
 37540,329ZP,Cucurbita pepo L.,species
 37541,32DMH,Cullen americanum (L.) Rydb.,species
-37542,32FVX,Cupressus arizonica Greene,species
-37543,N9GHW,Cupressus lusitanica Mill.,species
-37544,C6VTF,Cupressus macrocarpa Hartw.,species
+37542,3L5CT,Hesperocyparis arizonica (Greene) Bartel,species
+37543,3L5D3,Hesperocyparis lusitanica (Mill.) Bartel,species
+37544,3L5D5,Hesperocyparis macrocarpa (Hartw.) Bartel,species
 37545,32FXZ,Cupressus sempervirens L.,species
 37547,32LQR,Cuscuta epilinum Weihe,species
 37548,32LYW,Cuscuta suaveolens Ser.,species
@@ -280,7 +280,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37559,33MNJ,Cyrtomium falcatum (L.fil.) C.Presl,species
 37560,9CKHH,Cytisus Desf.,genus
 37561,33V45,"Dactylogyrus anchoratus (Dujardin, 1845) Wagener, 1857",species
-37562,NNGX3,Dasya sessilis Yamada,species
+37562,MZC3Q,"Dasysiphonia sessilis (Yamada) M.M.Cassidy, C.W.Schneider & G.W.Saunders",species
 37563,34B67,Datura innoxia Mill.,species
 37564,34B7C,Datura stramonium L.,species
 37565,34FHY,Delairea odorata Lem.,species
@@ -310,10 +310,10 @@ taxonID,taxonKey,scientificName,taxonRank
 37591,38M74,Echium arenarium Guss.,species
 37592,38MDK,Echium parviflorum Moench,species
 37593,38NB2,Eclipta prostrata (L.) L.,species
-37594,6DXH3,Egeria densa Planch.,species
+37594,39C7S,Elodea densa (Planch.) Casp.,species
 37595,38V2Q,Ehrharta calycina Sm.,species
 37596,38V3B,Ehrharta erecta Lam.,species
-37597,38V65,Eichhornia crassipes (Mart.) Solms,species
+37597,4LTW6,Pontederia crassipes Mart.,species
 37598,38X9R,Elaeagnus angustifolia L.,species
 37599,3978M,Eleocharis bonariensis Nees,species
 37600,6F2KP,Eleocharis flavescens (Poir.) Urb.,species
@@ -405,18 +405,16 @@ taxonID,taxonKey,scientificName,taxonRank
 37693,3G59K,Glandularia canadensis (L.) Small,species
 37694,6KGR2,Glebionis segetum (L.) Fourr.,species
 37695,6KH48,Gleditsia triacanthos L.,species
-37701,3GKQB,Gnaphalium simplicicaule Willd. ex Spreng.,species
+37701,3F8RC,Gamochaeta simplicicaulis (Willd. ex Spreng.) Cabrera,species
 37703,3GP9F,"Gobio lozanoi Doadrio & Madeira, 2004",species
 37704,3GSRX,Gomphocarpus fruticosus (L.) W.T.Aiton,species
 37705,6KQ43,Gomphocarpus physocarpus E.Mey.,species
 37706,3GWWV,"Gonionemus vertens A. Agassiz, 1862",species
-37707,PFMFK,"Gracilaria vermiculophylla (Ohmi) Papenfuss, 1967",species
+37707,LBK7M,"Agarophyton vermiculophyllum (Ohmi) Gurgel, J.N.Norris & Fredericq, 2018",species
 37708,PG5TF,Grallatoria reptans M.Howe,species
 37709,6KT7C,"Graptemys pseudogeographica (Gray, 1831)",species
 37710,3HB85,Graptopetalum paraguayense (N.E.Br.) E.Walther,species
 37711,PK9P6,Grateloupia filicina (Lamouroux) C. Agardh,species
-37712,PK9W8,"Grateloupia imbricata Holmes, 1896",species
-37713,PK9XW,"Grateloupia lanceolata (Okamura Kawaguchi, 1997)",species
 37714,PKBBZ,Grateloupia turuturu Yamada,species
 37715,3HCXT,Grevillea robusta A.Cunn. ex R.Br.,species
 37716,3HMCZ,Gunnera tinctoria (Molina) Mirb.,species
@@ -427,7 +425,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37721,6L9CX,"Gyrodactylus salaris Malmberg, 1957",species
 37722,6KY9H,Hakea salicifolia (Vent.) B.L.Burtt,species
 37723,PFJCV,Halimeda incrassata (Ellis) Lamour.,species
-37724,CQFH7,Hebe Comm. ex Juss.,genus
+37724,63VMN,Veronica L.,genus
 37725,3JZP2,Hedychium coronarium J.Koenig,species
 37726,3JZPN,Hedychium gardnerianum Sheph. ex Ker Gawl.,species
 37727,3K5TS,Helianthus annuus L.,species
@@ -439,12 +437,12 @@ taxonID,taxonKey,scientificName,taxonRank
 37733,3L7CG,Heteranthera reniformis Ruiz & Pav.,species
 37734,3L7CH,Heteranthera rotundifolia (Kunth) Griseb.,species
 37735,3LGQ4,"Hexaplex trunculus (Linnaeus, 1758)",species
-37736,3LKCV,Hibiscus trionum L.,species
+37736,58W7X,Trionum annuum Medik.,species
 37737,3LZ7R,Hippeastrum puniceum (Lam.) Voss,species
 37738,3M2F8,Hippophae rhamnoides L.,species
 37739,3M3DP,Hippuris vulgaris L.,species
 37740,3MNVH,Hordeum bulbosum L.,species
-37741,3MNWP,Hordeum distichon L.,species
+37741,5HZ7X,Hordeum vulgare subsp. distichon (L.) Körn.,subspecies
 37742,6MDJP,Hordeum vulgare L.,species
 37743,3N4D6,Hydrangea macrophylla (Thunb.) Ser.,species
 37744,3N6G9,Hydrocotyle bonariensis Comm. ex Lam.,species
@@ -460,7 +458,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37754,6N96S,Ipomoea indica (Burm.) Merr.,species
 37755,6MWFS,Ipomoea purpurea (L.) Roth,species
 37756,3PWWY,Ipomoea sagittata Poir.,species
-37757,3PZGP,Iris albicans Lange,species
+37757,PL5YX,Iris florentina L.,species
 37758,3PZQ9,Iris × germanica L.,species
 37759,3Q262,Iris susiana L.,species
 37760,3Q27C,Iris tuberosa L.,species
@@ -479,10 +477,10 @@ taxonID,taxonKey,scientificName,taxonRank
 37774,3QYN8,Kalanchoe pinnata (Lam.) Pers.,species
 37775,3R6JN,Kerria japonica (L.) DC.,species
 37776,6NKPH,"Kirchenpaueria halecioides (Alder, 1859)",species
-37777,8VYNK,Kyllinga Rottb.,genus
+37777,8VWNX,Cyperus L.,genus
 37778,3RL8J,Laburnum anagyroides Medik.,species
 37779,3RTC5,Lactuca sativa L.,species
-37780,854VW,"Laeospira berkeleyana (Rioja, 1942)",species
+37780,4HTDW,"Pileolaria berkeleyana (Rioja, 1942)",species
 37781,3RVTM,Lagarosiphon major (Ridl.) Moss,species
 37782,62VQ8,Lagunaria (DC.) Rchb.,genus
 37785,6NVPC,Lampranthus multiradiatus (Jacq.) N.E.Br.,species
@@ -495,16 +493,16 @@ taxonID,taxonKey,scientificName,taxonRank
 37793,VL8MY,Laurencia dendroidea J. Agardh,species
 37794,VL8MY,Laurencia dendroidea J. Agardh,species
 37795,VL8MY,Laurencia dendroidea J. Agardh,species
-37798,3SXFG,Legousia pentagonia (L.) Thell.,species
+37798,8YDRF,Legousia speculum-veneris subsp. pentagonia (L.) Wahlsteen,subspecies
 37799,3SXFN,Legousia speculum-veneris (L.) Chaix,species
 37800,3T4SH,Lemna minuta Kunth,species
-37801,6P8RY,Lens culinaris Medik.,species
+37801,5BCRM,Vicia lens (L.) Coss. & Germ.,species
 37802,6P8ZL,Lepidium didymum L.,species
 37803,6PBBR,Lepidium sativum L.,species
 37804,6PB3R,Lepidium virginicum L.,species
 37805,3TG2F,"Lepomis gibbosus (Linnaeus, 1758)",species
-37806,9LQQV,Leptophascum leptophyllum (Müll. Hal.) J. Guerra & M.J. Cano,species
-37807,7VPLV,"Lernaea cyprinacea Linnaeus, 1758",species
+37806,VK4HS,Chenia leptophylla (Müll. Hal.) R.H. Zander,species
+37807,7ZH7D,"Lernaea cyprinacea cyprinacea Linnaeus, 1758",subspecies
 37808,724CH,Leucaena leucocephala (Lam.) de Wit,species
 37809,6PXBK,"Ligia oceanica (Linnaeus, 1767)",species
 37810,6PZ2T,Ligustrum lucidum W.T.Aiton,species
@@ -516,11 +514,11 @@ taxonID,taxonKey,scientificName,taxonRank
 37817,72CM4,"Limnoria quadripunctata Holthuis, 1949",species
 37818,6QDX9,Limoniastrum monopetalum (L.) Boiss.,species
 37819,72G3X,Lindernia dubia (L.) Pennell,species
-37820,6QFSY,Lindernia procumbens (Krock.) Philcox,species
+37820,6QG4Y,Lindernia procumbens (Krock.) Borbás,species
 37821,3VBQX,Lippia alba (Mill.) N.E.Br. ex Britton & Wilson,species
 37822,6QJRL,Liquidambar styraciflua L.,species
 37823,3VCGS,Liriodendron tulipifera L.,species
-37824,3VHPT,"Lithobates catesbeianus (Shaw, 1802)",species
+37824,LN27W,"Aquarana catesbeiana (Shaw, 1802)",species
 37825,3VRNM,Lobelia erinus L.,species
 37826,3VS5L,Lobelia pinifolia L.,species
 37827,Q3HV6,"Lomentaria hakodatensis Yendo, 1920",species
@@ -562,7 +560,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37868,3ZTFD,"Mercenaria mercenaria (Linnaeus, 1758)",species
 37869,3ZTJ8,Mercurialis annua L.,species
 37870,3ZYGR,Mesembryanthemum crystallinum L.,species
-37871,6RBGS,Mespilus germanica L.,species
+37871,KZY7R,Crataegus germanica (L.) K.Koch ex Kuntze,species
 37872,42JVL,Metrosideros excelsa Sol. ex Gaertn.,species
 37873,42JYP,Metrosideros robusta A.Cunn.,species
 37874,6RFRH,"Microcosmus squamiger Michaelsen, 1927",species
@@ -592,17 +590,17 @@ taxonID,taxonKey,scientificName,taxonRank
 37899,458YG,Myriophyllum aquaticum (Vell.) Verdc.,species
 37900,73T5L,"Mytilus edulis Linnaeus, 1758",species
 37901,468K3,Nemophila maculata Benth. ex Lindl.,species
-37902,QJGSG,"Neosiphonia harveyi (J.W.Bailey) M.-S.Kim, H.-G.Choi, Guiry & G.W.Saunders, 2001",species
-37903,VL8MQ,Neosiphonia sphaerocarpa (Børgesen) M.-S.Kim & I.K.Lee,species
-37904,46WF6,"Neovison vison (Schreber, 1777)",species
-37905,46WF6,"Neovison vison (Schreber, 1777)",species
+37902,RRQT6,Polysiphonia harveyi Bailey,species
+37903,VJR4K,Melanothamnus sphaerocarpus (Børgesen) Díaz-Tapia & Maggs,species
+37904,R6M2J,"Neogale vison (Schreber, 1777)",species
+37905,R6M2J,"Neogale vison (Schreber, 1777)",species
 37906,4722B,Nephrolepis cordifolia (L.) C.Presl,species
 37907,4722Q,Nephrolepis exaltata (L.) Schott,species
 37908,749S3,Nicandra physalodes (L.) Gaertn.,species
 37909,47D3V,Nicotiana glauca Graham,species
 37910,47D6X,Nicotiana rustica L.,species
 37911,47D7F,Nicotiana tabacum L.,species
-37912,47T26,Nothofagus obliqua (Mirb.) Oerst.,species
+37912,3W4TY,Lophozonia obliqua (Mirb.) Heenan & Smissen,species
 37913,47TTN,Nothoscordum gracile (Aiton) Stearn,species
 37914,4859P,"Nyctereutes procyonoides (Gray, 1834)",species
 37916,48XPC,Oenothera affinis Cambess.,species
@@ -610,7 +608,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37918,6SK2H,Oenothera × fallax Renner,species
 37919,48XVS,Oenothera glazioviana Micheli,species
 37920,48XXH,Oenothera indecora Cambess.,species
-37921,CYCYR,Oenothera indecora subsp. indecora,subspecies
+37921,48XXH,Oenothera indecora Cambess.,species
 37922,48XYV,Oenothera longiflora L.,species
 37923,48Y65,Oenothera rosea Aiton,species
 37924,48Y89,Oenothera stricta Link,species
@@ -638,11 +636,11 @@ taxonID,taxonKey,scientificName,taxonRank
 37947,4BMPH,"Oxyura jamaicensis (J. F. Gmelin, 1789)",species
 37948,7W7FR,"Pacifastacus leniusculus (Dana, 1852)",species
 37949,9GR49,"Palaemon macrodactylus M. J. Rathbun, 1902",species
-37950,VM4ZK,Panicum bulbosum Kunth,species
+37950,5D92T,Zuloagaea bulbosa (Kunth) Bess,species
 37951,4CD8S,Panicum capillare L.,species
 37952,4CDHS,Panicum dichotomiflorum Michx.,species
 37953,6TMS7,Panicum miliaceum L.,species
-37954,D22MK,Papaver somniferum subsp. somniferum L.,subspecies
+37954,D22MK,Papaver somniferum subsp. somniferum,subspecies
 37955,RBQ58,Papenfussiella kuromo (Yendo) Inagaki,species
 37956,4CP6R,"Paracerceis sculpta (Holmes, 1904)",species
 37957,4CYRR,"Paraleucilla magna Klautau, Monteiro & Borojevic, 2004",species
@@ -667,7 +665,7 @@ taxonID,taxonKey,scientificName,taxonRank
 37979,6TZMH,Pelargonium ranunculophyllum (Eckl. & Zeyh.) Baker,species
 37980,76CHM,"Pelophylax perezi (López-Seoane, 1885)",species
 37981,76CHM,"Pelophylax perezi (López-Seoane, 1885)",species
-37985,76LBW,Pennisetum villosum Fresen.,species
+37985,S5H5,Cenchrus longisetus M.C.Johnst.,species
 37986,6V3PB,"Perca fluviatilis Linnaeus, 1758",species
 37987,773T8,"Percnon gibbesi (H. Milne Edwards, 1853)",species
 37988,RCDCN,"Perforatus perforatus (Bruguière, 1789)",species
@@ -676,9 +674,9 @@ taxonID,taxonKey,scientificName,taxonRank
 37992,775FB,Persicaria minor (Huds.) Opiz,species
 37993,4F9VK,Persicaria orientalis (L.) Spach,species
 37994,4F9VV,Persicaria pensylvanica (L.) M.Gómez,species
-37995,RLZHN,Petalonia binghamiae (J.Agardh) K.L.Vinogradova,species
+37995,N9WLX,"Endarachne binghamiae J. Agardh, 1896",species
 37996,4FD29,Petasites pyrenaicus (L.) G.López,species
-37997,76WCQ,Petroselinum crispum (Mill.) A.W.Hill,species
+37997,5KBFC,Petroselinum crispum subsp. crispum,subspecies
 37998,84KDF,Petunia × atkinsiana D.Don ex Loudon,species
 37999,4FJZW,Phacelia tanacetifolia Benth.,species
 38000,777GZ,Phalaris canariensis L.,species
@@ -697,19 +695,19 @@ taxonID,taxonKey,scientificName,taxonRank
 38014,4HPZF,Picea abies (L.) H.Karst.,species
 38015,4HQ4Z,Picea sitchensis (Bong.) Carrière,species
 38016,4HWV3,Pimpinella anisum L.,species
-38017,7HRPL,"Pinctada imbricata radiata (Leach, 1814)",subspecies
+38017,8SXG6,"Pinctada radiata (Leach, 1814)",species
 38018,77KTL,Pinus brutia Ten.,species
 38019,4J245,Pinus canariensis C.Sm.,species
 38020,4J27Y,Pinus halepensis Mill.,species
-38021,VCLTT,Pinus halepensis var. halepensis,variety
+38021,4J27Y,Pinus halepensis Mill.,species
 38022,4J2CS,Pinus muricata D.Don,species
 38023,4J2D5,Pinus nigra J.F.Arnold,species
 38024,4J2FP,Pinus radiata D.Don,species
 38025,4J2KB,Pinus uncinata Ramond ex DC.,species
 38026,4J2KS,Pinus wallichiana (Wall. ex D.Don) A.B.Jacks.,species
-38027,77L2L,"Pisa carinimana Miers, 1879",species
+38027,BXSHY,"Afropisa carinimana (Miers, 1879)",species
 38028,4J9VH,Pistia stratiotes L.,species
-38029,5KGQL,Pisum sativum subsp. sativum,subspecies
+38029,3SKYG,Lathyrus oleraceus Lam.,species
 38030,4JC5H,Pittosporum crassifolium Banks & Sol. ex A.Cunn.,species
 38031,4JC6B,Pittosporum eugenioides A.Cunn.,species
 38032,CQVTN,Pittosporum tobira W.T.Aiton,species
@@ -735,7 +733,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38057,86B5X,"Protopolystoma xenopodis (Price, 1943) Bychowsky, 1957",species
 38058,4N8QW,Prunus cerasifera Ehrh.,species
 38060,4N8SY,Prunus domestica L.,species
-38061,4N8T5,Prunus dulcis (Mill.) D.A.Webb,species
+38061,VJSW5,Prunus amygdalus Batsch,species
 38062,4N8Y3,Prunus laurocerasus L.,species
 38063,4N94F,Prunus persica (L.) Stokes,species
 38064,4NM9N,"Pseudemys concinna (Le Conte, 1830)",species
@@ -756,7 +754,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38080,4QHX8,Punica granatum L.,species
 38081,4QM63,"Pycnoclavella taureanensis Brunetti, 1991",species
 38082,4QPXZ,Pyracantha coccinea M.Roem.,species
-38083,4QPYJ,Pyracantha rogersiana (A.B.Jacks.) Coltm.-Rog.,species
+38083,4QPY3,Pyracantha crenulata (D.Don) M.Roem.,species
 38084,4QWMZ,Pyrus communis L.,species
 38085,4QYBQ,"Pyura tessellata (Forbes, 1848)",species
 38086,4R42L,"Quelea quelea (Linnaeus, 1758)",species
@@ -773,7 +771,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38097,4T27V,Ricinus communis L.,species
 38098,4T7YV,Robinia pseudoacacia L.,species
 38099,6WWCX,Rosa gallica L.,species
-38100,4TDJT,Rosa luciae Franch. & Rochebr.,species
+38100,9KPT5,Rosa lucieae Franch. & Rochebr.,species
 38101,4TDNB,Rosa moschata Herrm.,species
 38102,4TDNJ,Rosa multiflora Thunb.,species
 38103,4TDPZ,Rosa × odorata (Andrews) Sweet,species
@@ -793,7 +791,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38117,4TTHT,"Rutilus rutilus (Linnaeus, 1758)",species
 38118,4TWRY,Saccharum spontaneum L.,species
 38119,6WYJ2,"Saccostrea cuccullata (Born, 1778)",species
-38120,9YH3Y,Salix × alopecuroides Tausch,species
+38120,6XDHW,Salix × speciosa Host,species
 38121,6XCM7,Salix babylonica L.,species
 38122,79CBC,Salix × canescens Willd.,species
 38123,79DWJ,Salix × rubens Schrank,species
@@ -805,7 +803,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38130,79GLB,Salvinia × molesta D.S.Mitch.,species
 38131,6XHMB,"Sander lucioperca (Linnaeus, 1758)",species
 38132,6XJTW,Santolina chamaecyparissus L.,species
-38133,SQQZV,Sargassum muticum (Yendo) Fensholt,species
+38133,SQQZW,Sargassum muticum Yendo,species
 38134,5L283,Satureja montana subsp. montana,subspecies
 38135,6XR9D,Saxifraga stolonifera Curtis,species
 38136,ST7KH,Scageliopsis patens E.M.Wollaston,species
@@ -817,8 +815,8 @@ taxonID,taxonKey,scientificName,taxonRank
 38142,4VNCY,"Sciurus (Sciurus) carolinensis Gmelin, 1788",species
 38143,4VXK8,Scorzoneroides muelleri (Sch.Bip.) Greuter & Talavera,species
 38145,4W83N,Secale cereale L.,species
-38146,4W8NJ,Securigera securidaca (L.) Degen & Dörfl.,species
-38147,4W8NL,Securigera varia (L.) Lassen,species
+38146,6B4Q4,Coronilla securidaca L.,species
+38147,6B4B7,Coronilla varia L.,species
 38148,4W96W,Sedum dendroideum Moc. & Sessé ex DC.,species
 38149,4W9RT,Sedum praealtum A.DC.,species
 38150,4WBXR,Selaginella kraussiana (Kunze) A.Braun,species
@@ -842,7 +840,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38169,6Z2GK,Silene pendula L.,species
 38170,6YPTG,"Silurus glanis Linnaeus, 1758",species
 38171,4XRSY,Sisymbrium altissimum L.,species
-38172,4XS5J,Sisymbrium polyceratium L.,species
+38172,C7RV4,Neotorularia polyceratia (L.) V.I.Dorof.,species
 38173,4XZGL,Solanum americanum Mill.,species
 38174,4XZX5,Solanum chenopodioides Lam.,species
 38175,4XZYM,Solanum citrullifolium A.Br.,species
@@ -857,12 +855,12 @@ taxonID,taxonKey,scientificName,taxonRank
 38184,6YTJR,Solanum pseudocapsicum L.,species
 38186,4Y4K6,Solanum tuberosum L.,species
 38187,4Y4R8,Solanum wendlandii Hook.fil.,species
-38188,4Y5GK,Soleirolia soleirolii (Req.) Dandy,species
+38188,4DMCN,Parietaria soleirolii (Req.) Spreng.,species
 38189,6Z4X2,Solidago gigantea Aiton,species
 38190,4Y7HH,Solidago rugosa Mill.,species
 38191,4Y7VW,Soliva sessilis Ruiz & Pav.,species
 38192,4Y7VX,Soliva stolonifera (Brot.) Loudon,species
-38193,4YBC2,Sorbus domestica L.,species
+38193,6B58W,Cormus domestica (L.) Spach,species
 38194,4YC6L,Sorghum bicolor (L.) Moench,species
 38195,6YVQ5,Sorghum halepense (L.) Pers.,species
 38196,6Z7K5,Sparaxis bulbifera (L.) Ker Gawl.,species
@@ -885,7 +883,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38217,53C85,Styrax officinalis L.,species
 38219,99TB4,Symphoricarpos albus (L.) K.Koch,species
 38221,53Q87,Symphyotrichum lanceolatum (Willd.) G.L.Nesom,species
-38222,8SBDC,Symphyotrichum subulatum var. squamatum (Spreng.) S.D.Sundb.,variety
+38222,8S8WY,Symphyotrichum squamatum (Spreng.) G.L.Nesom,species
 38223,53QG6,Symphytum officinale L.,species
 38224,53R5D,"Symplegma brakenhielmi (Michaelsen, 1904)",species
 38225,542H2,Syringa vulgaris L.,species
@@ -898,7 +896,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38232,5526G,Taxodium distichum (L.) Rich.,species
 38233,5553T,"Teira dugesii (Milne-Edwards, 1829)",species
 38234,7BR7L,"Tenellia adspersa (von Nordmann, 1845)",species
-38235,T5FKD,Tetragonia tetragonioides (Pall.) Kuntze,species
+38235,7C2YJ,Tetragonia tetragonoides (Pall.) Kuntze,species
 38236,7C5Q5,Teucrium dunense Sennen,species
 38237,56NTV,Thuja plicata Donn ex D.Don,species
 38238,56WPP,Tilia cordata Mill.,species
@@ -906,14 +904,14 @@ taxonID,taxonKey,scientificName,taxonRank
 38240,56WVQ,Tilia tomentosa Moench,species
 38241,56ZV2,Tinantia erecta (Jacq.) Fenzl,species
 38242,56ZWM,"Tinca tinca (Linnaeus, 1758)",species
-38243,B6LGZ,"Tonicia atrata (G. B. Sowerby II, 1839)",species
+38243,7CGLS,"Tonicia chilensis (Frembly, 1827)",species
 38244,7CHS8,"Tonna pennata (Mörch, 1853)",species
 38245,C8JV7,"Trachemys scripta (Thunberg, 1792)",species
 38246,7CLSL,Tradescantia fluminensis Vell.,species
-38247,5LKYQ,Tragopogon porrifolius subsp. porrifolius L.,subspecies
+38247,5LKYQ,Tragopogon porrifolius subsp. porrifolius,subspecies
 38248,586SF,"Tricellaria inopinata d'Hondt & Occhipinti Ambrogi, 1985",species
 38249,58B2W,"Trichocorixa verticalis (Fieber, 1851)",species
-38250,9DT3R,Trifolium alexandrinum subsp. serotinum (Zohary & Lerner) P.Silva,subspecies
+38250,58PMX,Trifolium alexandrinum L.,species
 38251,58PVM,Trifolium hybridum L.,species
 38252,58PVS,Trifolium incarnatum L.,species
 38253,58Q4Z,Trifolium resupinatum L.,species
@@ -932,7 +930,7 @@ taxonID,taxonKey,scientificName,taxonRank
 38268,7FDLJ,"Vallicula multiformis Rankin, 1956",species
 38269,7G2CX,Verbascum levanticum I.K.Ferguson,species
 38270,5B2K7,Verbena bonariensis L.,species
-38271,5B2QG,Verbena incompta P.W.Michael,species
+38271,5B2KB,Verbena brasiliensis Vell.,species
 38272,5B2RT,Verbena litoralis Kunth,species
 38273,5B2WG,Verbena rigida Spreng.,species
 38274,5B773,Veronica peregrina L.,species
@@ -954,8 +952,8 @@ taxonID,taxonKey,scientificName,taxonRank
 38292,5BVBQ,Watsonia meriana (L.) Mill.,species
 38293,5BYPS,Wigandia urens (Ruiz & Pav.) Kunth,species
 38294,9DQYB,Wisteria sinensis (Sims) DC.,species
-38295,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,subspecies
-38296,CX2NW,Xanthium orientale subsp. orientale,subspecies
+38295,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.,variety
+38296,CX2NH,Xanthium strumarium subsp. strumarium,subspecies
 38297,5C4YT,Xanthium spinosum L.,species
 38298,5CBC9,"Xenopus laevis (Daudin, 1802)",species
 38299,7FVXT,Xeranthemum squarrosum Boiss.,species

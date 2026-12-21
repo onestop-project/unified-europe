@@ -9,14 +9,14 @@ CGZ8,101006,Amaranthus caudatus L.,accepted,CGZ8,Amaranthus caudatus L.,species
 CGZM,101007,Amaranthus crispus (Lesp. & Thév.) N.Terracc.,accepted,CGZM,Amaranthus crispus (Lesp. & Thévenau) N.Terracc.,species
 CGZV,101008,Amaranthus deflexus L.,accepted,CGZV,Amaranthus deflexus L.,species
 CH35,101009,Amaranthus hybridus L.,accepted,CH35,Amaranthus hybridus L.,species
-L75PM,101010,Amaranthus patulus Bertol.,synonym,L75PM,Amaranthus patulus Bertol.,species
+L75PM,101010,Amaranthus patulus Bertol.,synonym,CH35,Amaranthus hybridus L.,species
 CH63,101011,Amaranthus retroflexus L.,accepted,CH63,Amaranthus retroflexus L.,species
 5TZQZ,101012,Ambrosia artemisiifolia L.,accepted,5TZQZ,Ambrosia artemisiifolia L.,species
 CPQF,101013,Ambrosia tenuifolia Spreng.,accepted,CPQF,Ambrosia tenuifolia Spreng.,species
 CPQH,101014,Ambrosia trifida L.,accepted,CPQH,Ambrosia trifida L.,species
 CQKD,101015,"Ameiurus melas (Rafinesque, 1820)",accepted,CQKD,"Ameiurus melas (Rafinesque, 1820)",species
 CQKG,101016,"Ameiurus nebulosus (Lesueur, 1819)",accepted,CQKG,"Ameiurus nebulosus (Lesueur, 1819)",species
-CT7D,101017,Ammannia verticillata Boiss.,ambiguous synonym,CT7D,Ammannia verticillata Boiss.,species
+CT7D,101017,Ammannia verticillata Boiss.,ambiguous synonym,CSZF,Ammannia baccifera L.,species
 CX4J,101018,Amorpha fruticosa L.,accepted,CX4J,Amorpha fruticosa L.,species
 DLWK,101019,Anchusa azurea Mill.,accepted,DLWK,Anchusa azurea Mill.,species
 7NPPK,101020,"Arion lusitanicus J.Mabille, 1868",accepted,7NPPK,"Arion A. Férussac, 1819",genus
@@ -26,7 +26,7 @@ H6QS,101023,Asclepias syriaca L.,accepted,H6QS,Asclepias syriaca L.,species
 67YLV,101024,Azolla caroliniana Willd.,accepted,67YLV,Azolla caroliniana Willd.,species
 67YM7,101025,Azolla filiculoides Lam.,accepted,67YM7,Azolla filiculoides Lam.,species
 K6K8,101026,"Babka gymnotrachelus (Kessler, 1857)",accepted,K6K8,"Babka gymnotrachelus (Kessler, 1857)",species
-MTMP6,101027,Bassia scoparia (L.) A.J.Scott,synonym,MTMP6,Bassia scoparia (L.) A.J.Scott,species
+MTMP6,101027,Bassia scoparia (L.) A.J.Scott,synonym,KVF9,Bassia scoparia (L.) Voss,species
 LS6G,101028,Bidens connata Muhl. ex Willd.,accepted,LS6G,Bidens connata Muhl. ex Willd.,species
 LS97,101029,Bidens frondosa L.,accepted,LS97,Bidens frondosa L.,species
 LSKW,101030,Bidens subalternans DC.,accepted,LSKW,Bidens subalternans DC.,species
@@ -37,35 +37,35 @@ VJSTZ,101033,Broussonetia papyrifera Vent.,accepted,VJSTZ,Broussonetia papyrifer
 P482,101035,Cabomba caroliniana A.Gray,accepted,P482,Cabomba caroliniana A.Gray,species
 698MR,101036,"Cameraria ohridella Deschka & Dimic, 1986",accepted,698MR,"Cameraria ohridella Deschka & Dimić, 1986",species
 R32T,101037,"Carassius gibelio (Bloch, 1782)",accepted,R32T,"Carassius gibelio (Bloch, 1782)",species
-CYRPG,101038,Celtis occidentalis var. occidentalis,synonym,CYRPG,Celtis occidentalis var. occidentalis,variety
-S5GJ,101039,Cenchrus incertus M.A.Curtis,synonym,S5GJ,Cenchrus incertus M.A.Curtis,species
+CYRPG,101038,Celtis occidentalis var. occidentalis,synonym,S4SV,Celtis occidentalis L.,species
+S5GJ,101039,Cenchrus incertus M.A.Curtis,synonym,S5KZ,Cenchrus spinifex Cav.,species
 S68Z,101040,Centaurea calcitrapa L.,accepted,S68Z,Centaurea calcitrapa L.,species
 S6FY,101041,Centaurea diffusa Lam.,accepted,S6FY,Centaurea diffusa Lam.,species
 S7GJ,101042,Centaurea solstitialis L.,accepted,S7GJ,Centaurea solstitialis L.,species
 SMYV,101043,Ceratocystis platani (J.M.Walter) Engelbr. & T.C.Harr.,accepted,SMYV,Ceratocystis platani (J.M. Walter) Engelbr. & T.C. Harr.,species
 TFBF,101044,"Chaitophorus populifolii (Essig, 1912)",accepted,TFBF,"Chaitophorus populifolii (Essig, 1912)",species
 5XQWG,101045,"Chelicorophium curvispinum (G.O.Sars, 1895)",accepted,5XQWG,"Chelicorophium curvispinum (G.O. Sars, 1895)",species
-VCL25,101046,Chenopodium ambrosioides var. ambrosioides,synonym,VCL25,Chenopodium ambrosioides var. ambrosioides,variety
-8R7GL,101047,Chenopodium aristatum L.,synonym,8R7GL,Chenopodium aristatum L.,species
-TXGN,101048,Chenopodium multifidum L.,synonym,TXGN,Chenopodium multifidum L.,species
+VCL25,101046,Chenopodium ambrosioides var. ambrosioides,synonym,6DSM2,Dysphania ambrosioides (L.) Mosyakin & Clemants,species
+8R7GL,101047,Chenopodium aristatum L.,synonym,8RBN3,Teloxys aristata (L.) Moq.,species
+TXGN,101048,Chenopodium multifidum L.,synonym,6DSP3,Dysphania multifida (L.) Mosyakin & Clemants,species
 DRMVM,101049,Chenopodium strictum subsp. strictum,accepted,DRMVM,Chenopodium strictum subsp. strictum,subspecies
 5YD8L,101050,Chorispora tenella DC.,accepted,5YD8L,Chorispora tenella (Pall.) DC.,species
 XFFY,101051,Commelina communis L.,accepted,XFFY,Commelina communis L.,species
-XV6K,101052,Consolida ajacis (L.) Schur,synonym,XV6K,Consolida ajacis (L.) Schur,species
-XV7V,101053,Consolida orientalis (J.Gay) R.Schrödinger,synonym,XV7V,Consolida orientalis (Gay) Schrödinger,species
-XV87,101054,Consolida regalis S.F.Gray,synonym,XV87,Consolida regalis Gray,species
-Y24W,101055,Conyza canadensis (L.) Cronq.,synonym,Y24W,Conyza canadensis (L.) Cronquist,species
+XV6K,101052,Consolida ajacis (L.) Schur,synonym,34HZZ,Delphinium ajacis L.,species
+XV7V,101053,Consolida orientalis (J.Gay) R.Schrödinger,synonym,34HZZ,Delphinium ajacis L.,species
+XV87,101054,Consolida regalis S.F.Gray,synonym,5GTXB,Delphinium consolida subsp. consolida,subspecies
+Y24W,101055,Conyza canadensis (L.) Cronq.,synonym,6GNBD,Erigeron canadensis L.,species
 5ZYZX,101056,"Corbicula fluminalis (O.F.Müller, 1774)",accepted,5ZYZX,"Corbicula fluminalis (O. F. Müller, 1774)",species
 5ZYZK,101057,"Corbicula fluminea (O.F.Müller, 1774)",accepted,5ZYZK,"Corbicula fluminea (O. F. Müller, 1774)",species
 YDB5,101058,"Coregonus peled (Gmelin, 1789)",accepted,YDB5,"Coregonus peled (Gmelin, 1789)",species
 YG75,101059,"Cornu aspersum (O.F.Müller, 1774)",accepted,YG75,"Cornu aspersum (O. F. Müller, 1774)",species
-YHCQ,101060,Coronopus didymus (L.) Sm.,synonym,YHCQ,Coronopus didymus (L.) Sm.,species
-C6QK6,101061,Coronopus procumbens Gilib.,synonym,C6QK6,"Coronopus procumbens Gilib. ex Ces., Pass. & Gibelli",species
+YHCQ,101060,Coronopus didymus (L.) Sm.,synonym,6P8ZL,Lepidium didymum L.,species
+C6QK6,101061,Coronopus procumbens Gilib.,synonym,6P8YQ,Lepidium coronopus (L.) Al-Shehbaz,species
 7NTPV,101062,Craspedacusta sowerbyi Lancaster,accepted,7NTPV,"Craspedacusta Lankester, 1880",genus
 326B3,101063,"Ctenopharyngodon idella (Valenciennes, 1844)",accepted,326B3,"Ctenopharyngodon idella (Valenciennes, 1844)",species
 32LNF,101064,Cuscuta campestris Yunck.,accepted,32LNF,Cuscuta campestris Yunck.,species
-32LZP,101065,Cuscuta trifolii Bab. & Gibson,synonym,32LZP,Cuscuta trifolii Bab.,species
-VJW7N,101066,Cylindrospermopsis raciborskii (Wolosz.) Seena. & Subbar.,synonym,VJW7N,Cylindrospermopsis raciborskii (Woloszynska) Seenayya & Subba Raju,species
+32LZP,101065,Cuscuta trifolii Bab. & Gibson,synonym,5NDQ4,Cuscuta epithymum var. trifolii (Bab.) Trab.,variety
+VJW7N,101066,Cylindrospermopsis raciborskii (Wolosz.) Seena. & Subbar.,synonym,CPH6K,"Raphidiopsis raciborskii (Woloszynska) Aguilera, Berrendero Gómez, Kastovský, Echenique & Salerno",species
 VJTMB,101067,"Cymbalaria muralis G.Gaertn., B.Mey. & Schreb.",accepted,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",species
 6C72Q,101068,Cynodon dactylon (L.) Pers.,accepted,6C72Q,Cynodon dactylon (L.) Pers.,species
 33DKT,101069,Cyperus strigosus L.,accepted,33DKT,Cyperus strigosus L.,species
@@ -78,7 +78,7 @@ VLSG4,101070,Cytisus grandiflorus DC.,accepted,VLSG4,Cytisus grandiflorus DC.,sp
 363DQ,101076,Digitaria ciliaris (Retz.) Koeler,accepted,363DQ,Digitaria ciliaris (Retz.) Koeler,species
 364SQ,101077,"Dikerogammarus villosus (Sowinsky, 1894)",accepted,364SQ,"Dikerogammarus villosus (Sowinsky, 1894)",species
 37M79,101078,"Dreissena polymorpha (Pallas, 1771)",accepted,37M79,"Dreissena polymorpha (Pallas, 1771)",species
-37Z6M,101079,Duchesnea indica (Andr.) Focke,synonym,37Z6M,Duchesnea indica (Andrews) Focke,species
+37Z6M,101079,Duchesnea indica (Andr.) Focke,synonym,VM7PL,Potentilla indica (Andrews) Th.Wolf,species
 6DSM2,101080,Dysphania ambrosioides (L.) Mosyakin & Clemants,accepted,6DSM2,Dysphania ambrosioides (L.) Mosyakin & Clemants,species
 38GZJ,101081,Echinochloa crus-galli (L.) P.Beauv.,accepted,38GZJ,Echinochloa crus-galli (L.) P.Beauv.,species
 38H3B,101082,Echinochloa oryzoides (Ard.) Fritsch,accepted,38H3B,Echinochloa oryzoides (Ard.) Fritsch,species
@@ -95,13 +95,13 @@ VLSG4,101070,Cytisus grandiflorus DC.,accepted,VLSG4,Cytisus grandiflorus DC.,sp
 3CPMM,101093,Euphorbia maculata L.,accepted,3CPMM,Euphorbia maculata L.,species
 3CPP5,101094,Euphorbia marginata Pursh,accepted,3CPP5,Euphorbia marginata Pursh,species
 3CPYR,101095,Euphorbia nutans Lag.,accepted,3CPYR,Euphorbia nutans Lag.,species
-3DTRD,101096,Fallopia japonica (Houtt.) Ronse Decraene,synonym,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.,species
-3DTRL,101097,Fallopia sachalinensis (Friedrich Schmidt Petrop.) Ronse Decraene,synonym,3DTRL,Fallopia sachalinensis (F.Schmidt) Ronse Decr.,species
+3DTRD,101096,Fallopia japonica (Houtt.) Ronse Decraene,synonym,793ZB,Reynoutria japonica Houtt.,species
+3DTRL,101097,Fallopia sachalinensis (Friedrich Schmidt Petrop.) Ronse Decraene,synonym,6WRZD,Reynoutria sachalinensis (F.Schmidt) Nakai,species
 6JKTR,101098,"Frankliniella occidentalis (Pergande, 1895)",accepted,6JKTR,"Frankliniella occidentalis (Pergande, 1895)",species
 6JN3T,101099,Fraxinus americana L.,accepted,6JN3T,Fraxinus americana L.,species
 6JMHT,101100,Fraxinus pennsylvanica Marshall,accepted,6JMHT,Fraxinus pennsylvanica Marshall,species
 6K7NT,101101,Gaillardia pulchella Foug.,accepted,6K7NT,Gaillardia pulchella Foug.,species
-3F553,101102,Galinsoga ciliata (Rafin.) S.F.Blake,synonym,3F553,Galinsoga ciliata (Raf.) S.F.Blake,species
+3F553,101102,Galinsoga ciliata (Rafin.) S.F.Blake,synonym,3F55T,Galinsoga quadriradiata Ruiz & Pav.,species
 3F55R,101103,Galinsoga parviflora Cav.,accepted,3F55R,Galinsoga parviflora Cav.,species
 6KH48,101104,Gleditsia triacanthos L.,accepted,6KH48,Gleditsia triacanthos L.,species
 PNVYQ,101105,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridis (Pallas, 1773)",species
@@ -120,13 +120,13 @@ PNVYQ,101105,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridi
 3PJSV,101118,Impatiens glandulifera Royle,accepted,3PJSV,Impatiens glandulifera Royle,species
 3PK9K,101119,Impatiens parviflora DC.,accepted,3PK9K,Impatiens parviflora DC.,species
 3Q3HY,101120,Isatis tinctoria L.,accepted,3Q3HY,Isatis tinctoria L.,species
-3QF3V,101121,Iva xanthifolia Nutt.,synonym,3QF3V,Iva xanthiifolia Nutt.,species
+3QF3V,101121,Iva xanthifolia Nutt.,synonym,6C4GJ,Cyclachaena xanthiifolia (Nutt.) Fresen.,species
 6NFM9,101122,Juglans nigra L.,accepted,6NFM9,Juglans nigra L.,species
 6NGWJ,101123,Juncus tenuis Willd.,accepted,6NGWJ,Juncus tenuis Willd.,species
 6NJLF,101124,"Katamysis warpachowskyi G.O.Sars, 1893",accepted,6NJLF,"Katamysis warpachowskyi G.O. Sars, 1893",species
 3RBVV,101125,Koelreuteria paniculata Laxm.,accepted,3RBVV,Koelreuteria paniculata Laxm.,species
 3S9TF,101126,Lappula marginata Gürke,accepted,3S9TF,Lappula marginata (M.Bieb.) Gürke,species
-3SXH5,101127,"Lehmannia valentiana (A.Férussac, 1822)",synonym,3SXH5,"Lehmannia valentiana (A. Férussac, 1822)",species
+3SXH5,101127,"Lehmannia valentiana (A.Férussac, 1822)",synonym,CL6W,"Ambigolimax valentianus (A. Férussac, 1822)",species
 6PB3R,101128,Lepidium virginicum L.,accepted,6PB3R,Lepidium virginicum L.,species
 3TG2F,101129,"Lepomis gibbosus (Linnaeus, 1758)",accepted,3TG2F,"Lepomis gibbosus (Linnaeus, 1758)",species
 3VKPP,101130,"Lithoglyphus naticoides (C.Pfeiffer, 1828)",accepted,3VKPP,"Lithoglyphus naticoides (C. Pfeiffer, 1828)",species
@@ -135,33 +135,33 @@ PNVYQ,101105,"Harmonia axyridis (Pallas, 1773)",accepted,PNVYQ,"Harmonia axyridi
 3WFL5,101133,Lupinus polyphyllus Lindl.,accepted,3WFL5,Lupinus polyphyllus Lindl.,species
 3WKGV,101134,Lycium barbarum L.,accepted,3WKGV,Lycium barbarum L.,species
 6QR56,101135,"Lysiphlebus testaceipes (Cresson, 1880)",accepted,6QR56,"Lysiphlebus testaceipes (Cresson, 1880)",species
-3WZQ3,101136,Maclura aurantiaca Raf.,synonym,3WZQ3,Maclura aurantiaca Nutt.,species
+3WZQ3,101136,Maclura aurantiaca Raf.,synonym,3WZQK,Maclura pomifera (Raf. ex Sarg.) C.K.Schneid.,species
 736RP,101137,Matricaria discoidea DC.,accepted,736RP,Matricaria discoidea DC.,species
 4353G,101138,"Micropterus salmoides (Lacepède, 1802)",accepted,4353G,"Micropterus salmoides (Lacepède, 1802)",species
 44NK3,101139,"Mus musculus Linnaeus, 1758",accepted,44NK3,"Mus (Mus) musculus Linnaeus, 1758",species
 6RRQT,101140,"Myocastor coypus (Molina, 1782)",accepted,6RRQT,"Myocastor coypus (Molina, 1782)",species
-CBFN7,101141,"Myzocallis walshii (Monell, 1879)",synonym,CBFN7,"Myzocallis walshii (Monell, 1879)",species
+CBFN7,101141,"Myzocallis walshii (Monell, 1879)",synonym,C7NBK,"Lineomyzocallis walshii (Monell, 1879)",species
 46HS5,101142,"Neogobius fluviatilis (Pallas, 1814)",accepted,46HS5,"Neogobius fluviatilis (Pallas, 1814)",species
 6RW9X,101143,"Neogobius melanostomus (Pallas, 1814)",accepted,6RW9X,"Neogobius melanostomus (Pallas, 1814)",species
-46WF6,101144,"Neovison vison (Schreber, 1777)",synonym,46WF6,"Neovison vison (Schreber, 1777)",species
+46WF6,101144,"Neovison vison (Schreber, 1777)",synonym,R6M2J,"Neogale vison (Schreber, 1777)",species
 749S3,101145,Nicandra physalodes (L.) Gaertn.,accepted,749S3,Nicandra physalodes (L.) Gaertn.,species
 4859P,101146,"Nyctereutes procyonoides (Gray, 1834)",accepted,4859P,"Nyctereutes procyonoides (Gray, 1834)",species
 48XQP,101147,Oenothera biennis L.,accepted,48XQP,Oenothera biennis L.,species
-74K32,101148,Oenothera depressa Greene,synonym,74K32,Oenothera depressa Greene,species
+74K32,101148,Oenothera depressa Greene,synonym,5JYZW,Oenothera villosa subsp. villosa,subspecies
 48XVS,101149,Oenothera glazioviana Micheli,accepted,48XVS,Oenothera glazioviana Micheli,species
 VK894,101150,Oenothera oakesiana Robbins ex S.Watson,accepted,VK894,Oenothera oakesiana (A.Gray) J.W.Robbins ex S.Watson,species
 49JFF,101151,"Oncorhynchus mykiss (Walbaum, 1792)",accepted,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
 49JSC,101152,"Ondatra zibethicus (Linnaeus, 1766)",accepted,49JSC,"Ondatra zibethicus (Linnaeus, 1766)",species
 49ZVG,101153,Ophiostoma novo-ulmi Brasier,accepted,49ZVG,Ophiostoma novo-ulmi Brasier,species
 6T3LD,101154,Opuntia humifusa (Raf.) Raf.,accepted,6T3LD,Opuntia humifusa (Raf.) Raf.,species
-7W5YK,101155,"Orconectes limosus (Rafinesque, 1817)",synonym,7W5YK,"Orconectes limosus (Rafinesque, 1817)",species
+7W5YK,101155,"Orconectes limosus (Rafinesque, 1817)",synonym,7TVRJ,"Faxonius limosus (Rafinesque, 1817)",species
 74ZBP,101156,"Oryctolagus cuniculus (Linnaeus, 1758)",accepted,74ZBP,"Oryctolagus cuniculus (Linnaeus, 1758)",species
 75F72,101157,Oxalis corniculata L.,accepted,75F72,Oxalis corniculata L.,species
 7NJ5M,101158,Oxalis stricta L.,accepted,7NJ5M,Oxalis stricta L.,species
 4CD8S,101159,Panicum capillare L.,accepted,4CD8S,Panicum capillare L.,species
 6TMS7,101160,Panicum miliaceum L.,accepted,6TMS7,Panicum miliaceum L.,species
 4DTTQ,101161,Parthenocissus quinquefolia (L.) Planch.,accepted,4DTTQ,Parthenocissus quinquefolia (L.) Planch.,species
-4DWJZ,101162,Paspalum paspalodes (Michx.) Scribn.,synonym,4DWJZ,Paspalum paspalodes (Michx.) Scribn.,species
+4DWJZ,101162,Paspalum paspalodes (Michx.) Scribn.,synonym,4DW5G,Paspalum distichum L.,species
 76DD4,101163,Peltaria alliacea Jacq.,accepted,76DD4,Peltaria alliacea Jacq.,species
 6V3SC,101164,"Perccottus glenii Dybowski, 1877",accepted,6V3SC,"Perccottus glenii Dybowski, 1877",species
 4FJZW,101165,Phacelia tanacetifolia Benth.,accepted,4FJZW,Phacelia tanacetifolia Benth.,species
@@ -202,12 +202,12 @@ CPH6H,101181,Raphidiopsis mediterranea Skuja,accepted,CPH6H,Raphidiopsis mediter
 6YNS3,101201,Sigesbeckia orientalis L.,accepted,6YNS3,Sigesbeckia orientalis L.,species
 6YPNF,101202,Silybum marianum (L.) Gaertn.,accepted,6YPNF,Silybum marianum (L.) Gaertn.,species
 4XJB8,101203,"Sinanodonta woodiana (I.Lea, 1834)",accepted,4XJB8,"Sinanodonta woodiana (I. Lea, 1834)",species
-4Y23R,101204,Solanum cornutum Lam.,synonym,4Y23R,Solanum cornutum Lam.,species
+4Y23R,101204,Solanum cornutum Lam.,synonym,4XZHQ,Solanum angustifolium Houst. ex Mill.,species
 4Y2CJ,101205,Solanum elaeagnifolium Cav.,accepted,4Y2CJ,Solanum elaeagnifolium Cav.,species
 4Y76S,101206,Solidago canadensis L.,accepted,4Y76S,Solidago canadensis L.,species
 6Z4X2,101207,Solidago gigantea Aiton,accepted,6Z4X2,Solidago gigantea Aiton,species
 6YVQ5,101208,Sorghum halepense Pers.,accepted,6YVQ5,Sorghum halepense (L.) Pers.,species
-6YW4H,101209,Sorghum sudanense (Piper) Stapf,synonym,6YW4H,Sorghum × sudanense (Piper) Stapf,species
+6YW4H,101209,Sorghum sudanense (Piper) Stapf,synonym,5L8CH,Sorghum bicolor nothosubsp. drummondii (Nees ex Steud.) de Wet ex Davidse,subspecies
 CPJRK,101210,Sphaerospermopsis aphanizomenoides (Forti) Zapomelová et al.,accepted,CPJRK,"Sphaerospermopsis aphanizomenoides (Forti) Zapomelová, Jezberová, Hrouzek, Hisem, Reháková & Komárková",species
 4ZCL7,101211,Sporobolus indicus (L.) R.Br.,accepted,4ZCL7,Sporobolus indicus (L.) R.Br.,species
 53Q87,101212,Symphyotrichum lanceolatum (Willd.) G.L.Nesom,accepted,53Q87,Symphyotrichum lanceolatum (Willd.) G.L.Nesom,species
@@ -217,7 +217,7 @@ CPJRK,101210,Sphaerospermopsis aphanizomenoides (Forti) Zapomelová et al.,accep
 53WJY,101216,"Syngnathus abaster Risso, 1827",accepted,53WJY,"Syngnathus abaster Risso, 1827",species
 542H2,101217,Syringa vulgaris L.,accepted,542H2,Syringa vulgaris L.,species
 54N6D,101218,Tanacetum balsamita L.,accepted,54N6D,Tanacetum balsamita L.,species
-T5FKD,101219,Tetragonia tetragonioides (Pall.) Kuntze,synonym,T5FKD,Tetragonia tetragonioides (Pall.) Kuntze,species
+T5FKD,101219,Tetragonia tetragonioides (Pall.) Kuntze,synonym,7C2YJ,Tetragonia tetragonoides (Pall.) Kuntze,species
 56C5W,101220,"Theodoxus fluviatilis (Linnaeus, 1758)",accepted,56C5W,"Theodoxus fluviatilis (Linnaeus, 1758)",species
 56HWX,101221,Thladiantha dubia Bunge,accepted,56HWX,Thladiantha dubia Bunge,species
 57WT4,101222,Tragus racemosus (L.) All.,accepted,57WT4,Tragus racemosus (L.) All.,species
@@ -234,7 +234,7 @@ DRQ2J,101223,Tribulus terrestris subsp. terrestris,accepted,DRQ2J,Tribulus terre
 5BCV6,101233,Vicia peregrina L.,accepted,5BCV6,Vicia peregrina L.,species
 5BM2M,101234,Vitis riparia Michx.,accepted,5BM2M,Vitis riparia Michx.,species
 7FTDZ,101235,Vitis rupestris Scheele,accepted,7FTDZ,Vitis rupestris Scheele,species
-5LSQ2,101236,Xanthium orientale subsp. italicum (Moretti) Greuter,synonym,5LSQ2,Xanthium orientale subsp. italicum (Moretti) Greuter,subspecies
+5LSQ2,101236,Xanthium orientale subsp. italicum (Moretti) Greuter,synonym,B6MGS,Xanthium orientale var. italicum (Moretti) M.Hassl.,variety
 5C4YT,101237,Xanthium spinosum L.,accepted,5C4YT,Xanthium spinosum L.,species
 5CT6S,101238,Yucca filamentosa L.,accepted,5CT6S,Yucca filamentosa L.,species
-4L9R8,,Polygonum orientale hort.,synonym,4L9R8,Polygonum orientale L.,species
+4L9R8,,Polygonum orientale hort.,synonym,4F9VK,Persicaria orientalis (L.) Spach,species

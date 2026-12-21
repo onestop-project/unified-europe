@@ -11,7 +11,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1045,8PFGS,"Myzus (Sciamyzus) ascalonicus Doncaster, 1946",species
 1046,45J2X,"Myzus (Myzus) ornatus Laing, 1932",species
 1047,45J2X,"Myzus (Myzus) ornatus Laing, 1932",species
-1048,6WPDW,"Pulvinaria hydrangeae Steinweden, 1946",species
+1048,4QHBK,"Pulvinaria kuwacola Kuwana, 1907",species
 1049,78PCW,"Pulvinaria regalis Canard, 1968",species
 1050,6WV25,"Rhodobium porosum (Sanderson, 1900)",species
 1051,52BVT,"Stephanitis (Stephanitis) rhododendri Horváth, 1905",species
@@ -21,11 +21,11 @@ taxonID,taxonKey,scientificName,taxonRank
 1055,44RHY,"Mya arenaria Linnaeus, 1758",species
 1056,45GDG,"Mytilicola intestinalis Steuer, 1902",species
 1057,45GDJ,"Mytilicola orientalis Mori, 1935",species
-1058,7W5YK,"Orconectes limosus (Rafinesque, 1817)",species
+1058,7TVRJ,"Faxonius limosus (Rafinesque, 1817)",species
 1059,7W7FR,"Pacifastacus leniusculus (Dana, 1852)",species
 1060,7WLRT,"Procambarus clarkii (Girard, 1852)",species
 1061,4SBRY,"Rhithropanopeus harrisii (Gould, 1841)",species
-1062,SQQZV,Sargassum muticum (Yendo) Fensholt,species
+1062,SQQZW,Sargassum muticum Yendo,species
 1063,5387D,"Styela clava Herdman, 1881",species
 1064,LXNTM,"Acanthoscelides obtectus (Say, 1831)",species
 1065,LP98T,"Anthrenocerus australis (Hope, 1843)",species
@@ -59,7 +59,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1094,44JYJ,"Mulinia lateralis (Say, 1822)",species
 1095,CQKD,"Ameiurus melas (Rafinesque, 1820)",species
 1096,67YM7,Azolla filiculoides Lam.,species
-1097,B8WMP,Azolla microphylla Kaulf.,species
+1097,B979G,Azolla cristata Kaulf.,species
 1098,39C89,Elodea nuttallii (Planch.) H.St.John,species
 1099,6MJYZ,Hydrocotyle ranunculoides L.fil.,species
 1100,3T4SH,Lemna minuta Kunth,species
@@ -124,9 +124,9 @@ taxonID,taxonKey,scientificName,taxonRank
 1159,DLZJ,Anchusa ochroleuca M.Bieb.,species
 1160,DX6J,Anemone apennina L.,species
 1161,678KF,"Anoplophora chinensis (Forster, 1771)",species
-1162,KS9SQ,Anthemis tinctoria,species aggregate
+1162,YWZP,Cota tinctoria (L.) J.Gay,species
 1163,5VH25,Anthoxanthum aristatum Boiss.,species
-1164,5VPGF,"Apomyelois ceratoniae (Zeller, 1839)",species
+1164,93Z2T,"Ectomyelois ceratoniae Zeller, 1839",species
 1165,GW56,Artemisia biennis Willd.,species
 1166,H2PT,Arum italicum Mill.,species
 1167,H6QS,Asclepias syriaca L.,species
@@ -156,7 +156,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1191,VJSP2,Claytonia perfoliata Donn. ex Willd.,species
 1192,VWPF,Claytonia sibirica L.,species
 1193,VYJ6,Clematis viticella L.,species
-1194,Y2K8,Conyza sumatrensis (Retz.) E.Walker,species
+1194,6GQ7L,Erigeron sumatrensis Retz.,species
 1195,YFGB,Corispermum intermedium Schweigg.,species
 1196,VK7MT,Corispermum marschallii Steven,species
 1197,YYML,Cotula coronopifolia L.,species
@@ -231,7 +231,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1266,3ZJGV,Melissa officinalis L.,species
 1267,3ZSB4,Mentha suaveolens Ehrh.,species
 1268,42LM8,Mibora minima (L.) Desv.,species
-1269,73HVW,Micropyrum tenellum (L.) Link,species
+1269,6HSMW,Festuca lachenalii (C.C.Gmel.) Spenn.,species
 1270,44PWX,Muscari botryoides (L.) Mill.,species
 1271,45DGC,Myrrhis odorata (L.) Scop.,species
 1272,749S3,Nicandra physalodes (L.) Gaertn.,species
@@ -251,10 +251,10 @@ taxonID,taxonKey,scientificName,taxonRank
 1286,4CF6J,Panicum schinzii Hack.,species
 1287,VJVDB,Pentaglottis sempervirens (L.) Tausch ex L.H.Bailey,species
 1288,4FJZW,Phacelia tanacetifolia Benth.,species
-1289,4GSM2,Photinia × floribunda (Lindl.) K.R.Robertson & J.B.Phipps,species
+1289,GTT7,Aronia × prunifolia (Marshall) Rehder,species
 1290,77DSX,"Phthorimaea operculella (Zeller, 1873)",species
 1291,4HM9F,Phytolacca americana L.,species
-1292,6VJJP,Pilosella praealta (Vill. ex Gochnat) F.W.Schultz & Sch.Bip.,species
+1292,BNVNX,Pilosella piloselloides subsp. praealta (Gochnat) S.Bräut. & Greuter,subspecies
 1293,4J2J5,Pinus sylvestris L.,species
 1294,4JL9Q,Plantago arenaria Waldst. & Kit.,species
 1295,4KHKB,"Plodia interpunctella (Hübner, 1813)",species

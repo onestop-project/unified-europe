@@ -3,11 +3,11 @@ alien_species_cyprus:taxon:002d937e875e8cb87037a6234976409f,9XW7R,"Penaeus semis
 alien_species_cyprus:taxon:002d937e875e8cb87037a6234976409f,9XW7R,"Penaeus semisulcatus De Haan & in De Haan, 1844 [1833]",scientificName_replaced_by_backbone_name,9XW7R,"Penaeus semisulcatus De Haan, 1844"
 alien_species_cyprus:taxon:00fbdaabeb26b66a522a8c88bf80dc70,NDJDK,"Dermestes maculatus De Geer, 1774",filtered_on_establishmentMeans,NDJDK,"Dermestes maculatus DeGeer, 1774"
 alien_species_cyprus:taxon:027044202785eb026e2db53a160b11ba,6S9XM,Nigrospora oryzae (Berk. & Broome) Petch,filtered_on_establishmentMeans,6S9XM,Nigrospora oryzae (Berk. & Broome) Petch
-alien_species_cyprus:taxon:027abdd13b0005431f1f60da85aba3e2,5G6ZJ,"Canis lupus familiaris Linnaeus, 1758",merged_with_accepted,5G6ZJ,"Canis lupus familiaris Linnaeus, 1758"
+alien_species_cyprus:taxon:027abdd13b0005431f1f60da85aba3e2,5G6ZJ,"Canis lupus familiaris Linnaeus, 1758",merged_with_accepted,QLXF,"Canis familiaris Linnaeus, 1758"
 alien_species_cyprus:taxon:02dcb067851feb6e92c50839406cc2ce,4N37H,"Proteinus ovalis Stephens, 1834",filtered_on_establishmentMeans,4N37H,"Proteinus ovalis Stephens, 1834"
 alien_species_cyprus:taxon:0358e321e3acc2710cc396dccc307e56,6LNRZ,"Hemiberlesia rapax (Comstock, 1881)",filtered_on_establishmentMeans,6LNRZ,"Hemiberlesia rapax (Comstock, 1881)"
 alien_species_cyprus:taxon:0358e321e3acc2710cc396dccc307e56,6LNRZ,"Hemiberlesia rapax (Comstock, 1881)",filtered_on_establishmentMeans,6LNRZ,"Hemiberlesia rapax (Comstock, 1881)"
-alien_species_cyprus:taxon:0361b25b2b4fcdebbdd420a08813a926,JLHF,Atriplex leucoclada Boiss.,filtered_on_establishmentMeans,JLHF,Atriplex leucoclada Boiss.
+alien_species_cyprus:taxon:0361b25b2b4fcdebbdd420a08813a926,JLHF,Atriplex leucoclada Boiss.,filtered_on_establishmentMeans,JLRV,Atriplex turcomanica (Moq.) Boiss.
 alien_species_cyprus:taxon:03fefa79b4093b9a46df581d36be1a94,VG3NJ,"Chaetosiphon (Pentatrichopus) fragaefolii Cockerell, 1901",scientificName_replaced_by_backbone_name,VG3NJ,"Chaetosiphon (Pentatrichopus) fragaefolii (Cockerell, 1901)"
 alien_species_cyprus:taxon:03fefa79b4093b9a46df581d36be1a94,VG3NJ,"Chaetosiphon (Pentatrichopus) fragaefolii Cockerell, 1901",scientificName_replaced_by_backbone_name,VG3NJ,"Chaetosiphon (Pentatrichopus) fragaefolii (Cockerell, 1901)"
 alien_species_cyprus:taxon:047204eafbc013d4458d7f8c8ead84df,TS8SP,"Trogoderma versicolor (Creutzer, 1799)",filtered_on_establishmentMeans,TS8SP,"Trogoderma versicolor (Creutzer, 1799)"
@@ -17,8 +17,8 @@ alien_species_cyprus:taxon:05e2135f06e507c66139910215648b24,6P348,Lathyrus ochru
 alien_species_cyprus:taxon:0643fbc84edb3b65d401bb6bd1177681,CGZV,Amaranthus deflexus L.,filtered_on_establishmentMeans,CGZV,Amaranthus deflexus L.
 alien_species_cyprus:taxon:0643fbc84edb3b65d401bb6bd1177681,CGZV,Amaranthus deflexus L.,filtered_on_establishmentMeans,CGZV,Amaranthus deflexus L.
 alien_species_cyprus:taxon:067f5ea8ee682ac1590a4b4e6081160a,69QPH,Chenopodium hircinum Schrad.,filtered_on_establishmentMeans,69QPH,Chenopodium hircinum Schrad.
-alien_species_cyprus:taxon:06d58b56ce1f4d78141972f7f4875ea9,4W8CN,Sechium edule (Jacq.) Sw.,merged_with_accepted,4W8CN,Sechium edule (Jacq.) Sw.
-alien_species_cyprus:taxon:070d42ed16e18f6bfff1f4f10a11d6d0,L5BQC,"Aculops lycopersici (Massee, 1937)",filtered_on_establishmentMeans,L5BQC,"Aculops lycopersici (Massee, 1937)"
+alien_species_cyprus:taxon:06d58b56ce1f4d78141972f7f4875ea9,4W8CN,Sechium edule (Jacq.) Sw.,merged_with_accepted,4X7HV,Sicyos edulis Jacq.
+alien_species_cyprus:taxon:070d42ed16e18f6bfff1f4f10a11d6d0,L5BQC,"Aculops lycopersici (Massee, 1937)",filtered_on_establishmentMeans,L5BQD,"Aculops lycopersici (Tryon, 1917)"
 alien_species_cyprus:taxon:0876f39bf196fb2f4ef1bda5ecf7e076,3CF6M,"Eunice floridana (Pourtalès, 1867)",filtered_on_establishmentMeans,3CF6M,"Eunice floridana (Pourtalès, 1867)"
 alien_species_cyprus:taxon:08c4c242abe6ef1bae8919b613f96a73,PNF4C,"Latridius minutus (Linnaeus, 1767)",filtered_on_establishmentMeans,PNF4C,"Latridius minutus (Linnaeus, 1767)"
 alien_species_cyprus:taxon:08c4c242abe6ef1bae8919b613f96a73,PNF4C,"Latridius minutus (Linnaeus, 1767)",filtered_on_establishmentMeans,PNF4C,"Latridius minutus (Linnaeus, 1767)"
@@ -84,7 +84,7 @@ alien_species_cyprus:taxon:16cf0863da999a95b94166635e430bf7,7BJ6P,Tanacetum part
 alien_species_cyprus:taxon:171bb817a239422429ec1195eb1dc6bc,9CKYH,Hedysarum coronatum Poir.,scientificName_replaced_by_backbone_name,9CKYH,Hedysarum L.
 alien_species_cyprus:taxon:180ca3019284916235d99b40f45def1e,75PKZ,"Paraleyrodes minei Iccarino, 1990",scientificName_replaced_by_backbone_name,75PKZ,"Paraleyrodes minei Iaccarino, 1990"
 alien_species_cyprus:taxon:180ca3019284916235d99b40f45def1e,75PKZ,"Paraleyrodes minei Iccarino, 1990",scientificName_replaced_by_backbone_name,75PKZ,"Paraleyrodes minei Iaccarino, 1990"
-alien_species_cyprus:taxon:1825e251db639f3e4b565f5650171c77,T3NB,Ceropegia pulvinata (Masson) Bruyns,merged_with_accepted,T3NB,Ceropegia pulvinata (Masson) Bruyns
+alien_species_cyprus:taxon:1825e251db639f3e4b565f5650171c77,T3NB,Ceropegia pulvinata (Masson) Bruyns,merged_with_accepted,4ZJ48,Stapelia hirsuta L.
 alien_species_cyprus:taxon:18a85cfac749ab1b9241b36fa6f66ede,TCHRS,"Tarsostenus univittatus (Rossi, 1792)",filtered_on_establishmentMeans,TCHRS,"Tarsostenus univittatus Rossi, 1790"
 alien_species_cyprus:taxon:18f483d185436146ebea7d717df09430,PGXBB,"Gibbium psylloides (Czempinski, 1778)",filtered_on_establishmentMeans,PGXBB,"Gibbium psylloides (Czenpinski, 1778)"
 alien_species_cyprus:taxon:197215ba444512ca75f7813ce99a6891,CGZR,Amaranthus cruentus L.,filtered_on_establishmentMeans,CGZR,Amaranthus cruentus L.
@@ -93,14 +93,14 @@ alien_species_cyprus:taxon:19909f80ef23d57428b1160a73f98a0b,4HGZ8,"Physella acut
 alien_species_cyprus:taxon:19909f80ef23d57428b1160a73f98a0b,4HGZ8,"Physella acuta (Draparnaud, 1805)",filtered_on_establishmentMeans,4HGZ8,"Physella acuta (Draparnaud, 1805)"
 alien_species_cyprus:taxon:19b85f7d8d236a0002c80b20a70a25c2,M9ZTC,Caulerpa racemosa var. lamourouxii (Turner) Weber Bosse,scientificName_replaced_by_backbone_name,M9ZTC,Caulerpa racemosa var. lamourouxii (Turner) W. V. Bosse
 alien_species_cyprus:taxon:19b85f7d8d236a0002c80b20a70a25c2,M9ZTC,Caulerpa racemosa var. lamourouxii (Turner) Weber Bosse,scientificName_replaced_by_backbone_name,M9ZTC,Caulerpa racemosa var. lamourouxii (Turner) W. V. Bosse
-alien_species_cyprus:taxon:19db5abb262d8e2ec941677041a18124,4MW7H,Prosopis pubescens Benth.,merged_with_accepted,4MW7H,Prosopis pubescens Benth.
-alien_species_cyprus:taxon:19db5abb262d8e2ec941677041a18124,4MW7H,Prosopis pubescens Benth.,merged_with_accepted,4MW7H,Prosopis pubescens Benth.
+alien_species_cyprus:taxon:19db5abb262d8e2ec941677041a18124,4MW7H,Prosopis pubescens Benth.,merged_with_accepted,9DN5P,Strombocarpa pubescens (Benth.) A.Gray
+alien_species_cyprus:taxon:19db5abb262d8e2ec941677041a18124,4MW7H,Prosopis pubescens Benth.,merged_with_accepted,9DN5P,Strombocarpa pubescens (Benth.) A.Gray
 alien_species_cyprus:taxon:1a3f98c6a503b8758baf417ee2cf7515,67LMY,"Aphis nerii Fonscolombe, 1841",filtered_on_establishmentMeans,67LMY,"Aphis (Aphis) nerii Boyer de Fonscolombe, 1841"
 alien_species_cyprus:taxon:1a3f98c6a503b8758baf417ee2cf7515,67LMY,"Aphis nerii Fonscolombe, 1841",filtered_on_establishmentMeans,67LMY,"Aphis (Aphis) nerii Boyer de Fonscolombe, 1841"
 alien_species_cyprus:taxon:1b327b2146622865dee8341de3cfb5e9,N2Q8K,"Cryptophilus integer (Heer, 1841)",filtered_on_establishmentMeans,N2Q8K,"Cryptophilus integer (Heer, 1841)"
-alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,39MVF,"Encarsia citrina (Craw, 1891)"
-alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,39MVF,"Encarsia citrina (Craw, 1891)"
-alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,39MVF,"Encarsia citrina (Craw, 1891)"
+alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,LRHCG,"Aspidiotiphagus citrinus (Craw, 1891)"
+alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,LRHCG,"Aspidiotiphagus citrinus (Craw, 1891)"
+alien_species_cyprus:taxon:1b36ca070675604e165277bf399c0fbf,39MVF,"Encarsia citrina (Craw, 1891)",merged_with_accepted,LRHCG,"Aspidiotiphagus citrinus (Craw, 1891)"
 alien_species_cyprus:taxon:1b6d01f3c63ae1b07bb5cc9d235dd00c,TFFSD,"Thermobia domestica (Packard, 1873)",filtered_on_establishmentMeans,TFFSD,"Thermobia domestica (Packard, 1873)"
 alien_species_cyprus:taxon:1b7a148ae18770af0d6d8e6c0f692323,MB27H,Caulerpa taxifolia var. distichophylla (M.Vahl) C.Agardh,scientificName_replaced_by_backbone_name,MB27H,Caulerpa taxifolia (Vahl) C. Ag.
 alien_species_cyprus:taxon:1b7a148ae18770af0d6d8e6c0f692323,MB27H,Caulerpa taxifolia var. distichophylla (M.Vahl) C.Agardh,scientificName_replaced_by_backbone_name,MB27H,Caulerpa taxifolia (Vahl) C. Ag.
@@ -118,21 +118,23 @@ alien_species_cyprus:taxon:1ef5e2ee055c80d4606412ccd4557735,5GS2H,Cyperus altern
 alien_species_cyprus:taxon:1ef5e2ee055c80d4606412ccd4557735,5GS2H,Cyperus alternifolius flabelliformis Kük.,scientificName_replaced_by_backbone_name,5GS2H,Cyperus alternifolius subsp. flabelliformis Kük.
 alien_species_cyprus:taxon:1f56d48ad52d1929bbc6da0296d02a78,3ZB26,"Melanopsis tuberculata Pavlović, 1927",scientificName_replaced_by_backbone_name,3ZB26,"†Melanopsis tuberculata Pavlović, 1927"
 alien_species_cyprus:taxon:1fc177725b343b69e5f32bc86e8dacb3,R47H,"Carcinops pumilio (Erichson, 1834)",filtered_on_establishmentMeans,R47H,"Carcinops (Carcinops) pumilio (Erichson, 1834)"
-alien_species_cyprus:taxon:20c6a3950d01e3fa5ad2490661478fa0,6P8RY,Lens culinaris Medik.,merged_with_accepted,6P8RY,Lens culinaris Medik.
+alien_species_cyprus:taxon:207093cf5804d9481e10a5cb3e7af311,7JX8X,Lapsana communis subsp. communis L.,scientificName_replaced_by_backbone_name,7JX8X,Lapsana communis subsp. communis
+alien_species_cyprus:taxon:207093cf5804d9481e10a5cb3e7af311,7JX8X,Lapsana communis subsp. communis L.,scientificName_replaced_by_backbone_name,7JX8X,Lapsana communis subsp. communis
+alien_species_cyprus:taxon:20c6a3950d01e3fa5ad2490661478fa0,6P8RY,Lens culinaris Medik.,merged_with_accepted,5BCRM,Vicia lens (L.) Coss. & Germ.
 alien_species_cyprus:taxon:20cd469377e9eee43c4e5bc7da7d79b0,7QHBL,"Bursatella leachii Blainville, 1817",filtered_on_establishmentMeans,7QHBL,"Bursatella leachii Blainville, 1817"
 alien_species_cyprus:taxon:20cf7bbf5c718016410f4ca422cb5b09,GM8T,"Aricidea (Aricidea) fragilis Webster, 1879",filtered_on_establishmentMeans,GM8T,"Aricidea (Aricidea) fragilis Webster, 1879"
-alien_species_cyprus:taxon:20f44f18bf6a3d7b36f502a00c3378f6,6RBGS,Mespilus germanica L.,merged_with_accepted,6RBGS,Mespilus germanica L.
+alien_species_cyprus:taxon:20f44f18bf6a3d7b36f502a00c3378f6,6RBGS,Mespilus germanica L.,merged_with_accepted,KZY7R,Crataegus germanica (L.) K.Koch ex Kuntze
 alien_species_cyprus:taxon:212d0b9b803bd40da5b569609ae6b401,52FKK,"Sternochetus mangiferae (Fabricius, 1775)",scientificName_replaced_by_backbone_name,52FKK,"Sternochetus mangiferae (Fabricius, J.C., 1775)"
 alien_species_cyprus:taxon:213e3a0962f0641288fb46a3ba4dfe47,SMBH2,"Ptinus fur (Linnaeus, 1758)",filtered_on_establishmentMeans,SMBH2,"Ptinus fur (Linnaeus, 1758)"
 alien_species_cyprus:taxon:218b7df70020903e4470a1f93c687fd5,7WCLJ,"Phascolion caupo Hendrix, 1975",filtered_on_establishmentMeans,7WCLJ,"Phascolion (Phascolion) caupo Hendrix, 1975"
-alien_species_cyprus:taxon:21eb62fe76d84d02c8c14d7252fae5fd,4N94G,Prunus persica (L.) Batsch,merged_with_accepted,4N94G,Prunus persica (L.) Batsch
+alien_species_cyprus:taxon:21eb62fe76d84d02c8c14d7252fae5fd,4N94G,Prunus persica (L.) Batsch,merged_with_accepted,4N94F,Prunus persica (L.) Stokes
 alien_species_cyprus:taxon:22489b528ee554ff77a2b265703b44c0,5YGJT,"Chromaphis juglandicola Kaltenbach, 1843",scientificName_replaced_by_backbone_name,5YGJT,"Chromaphis juglandicola (Kaltenbach, 1843)"
 alien_species_cyprus:taxon:22489b528ee554ff77a2b265703b44c0,5YGJT,"Chromaphis juglandicola Kaltenbach, 1843",scientificName_replaced_by_backbone_name,5YGJT,"Chromaphis juglandicola (Kaltenbach, 1843)"
 alien_species_cyprus:taxon:228e3550deb353a3cf549e9372770f1a,9G54K,"Edwardsiana tshinari Zachvatkin, 1947",scientificName_replaced_by_backbone_name,9G54K,"Edwardsiana tshinari Zakhvatkin, 1947"
 alien_species_cyprus:taxon:2308622cf723b41a252e498b50ee7694,RFB3,"Carpelimus pusillus (Gravenhorst, 1802)",filtered_on_establishmentMeans,RFB3,"Carpelimus (Carpelimus) pusillus (Gravenhorst, 1802)"
 alien_species_cyprus:taxon:23471239ce73cc500f98da8423355baa,TXJW,Chenopodium probstii Aell.,scientificName_replaced_by_backbone_name,TXJW,Chenopodium probstii Aellen
-alien_species_cyprus:taxon:243b16b97bdafce380208d8c6261b126,552SW,Tecoma capensis (Thunb.) Lindl.,merged_with_accepted,552SW,Tecoma capensis (Thunb.) Lindl.
-alien_species_cyprus:taxon:243b16b97bdafce380208d8c6261b126,552SW,Tecoma capensis (Thunb.) Lindl.,merged_with_accepted,552SW,Tecoma capensis (Thunb.) Lindl.
+alien_species_cyprus:taxon:243b16b97bdafce380208d8c6261b126,552SW,Tecoma capensis (Thunb.) Lindl.,merged_with_accepted,552YH,Tecomaria capensis (Thunb.) Spach
+alien_species_cyprus:taxon:243b16b97bdafce380208d8c6261b126,552SW,Tecoma capensis (Thunb.) Lindl.,merged_with_accepted,552YH,Tecomaria capensis (Thunb.) Spach
 alien_species_cyprus:taxon:248395048cae180fc1f4dbf51e672fb2,38R33,"Ectopsocus briggsi McLachlan, 1899",filtered_on_establishmentMeans,38R33,"Ectopsocus briggsi McLachlan, 1899"
 alien_species_cyprus:taxon:248395048cae180fc1f4dbf51e672fb2,38R33,"Ectopsocus briggsi McLachlan, 1899",filtered_on_establishmentMeans,38R33,"Ectopsocus briggsi McLachlan, 1899"
 alien_species_cyprus:taxon:24c41271e9c18dec1914324a4ef65b17,9Z5SQ,"Ditylenchus destructor Thorne, 1945",filtered_on_establishmentMeans,9Z5SQ,"Ditylenchus destructor Thorne, 1945"
@@ -142,8 +144,8 @@ alien_species_cyprus:taxon:24c41271e9c18dec1914324a4ef65b17,9Z5SQ,"Ditylenchus d
 alien_species_cyprus:taxon:24c41271e9c18dec1914324a4ef65b17,9Z5SQ,"Ditylenchus destructor Thorne, 1945",filtered_on_establishmentMeans,9Z5SQ,"Ditylenchus destructor Thorne, 1945"
 alien_species_cyprus:taxon:24c41271e9c18dec1914324a4ef65b17,9Z5SQ,"Ditylenchus destructor Thorne, 1945",filtered_on_establishmentMeans,9Z5SQ,"Ditylenchus destructor Thorne, 1945"
 alien_species_cyprus:taxon:25792ea4584b5dcbb589efbc5c5cc197,QWS3G,"Necrobia violacea (Linnaeus, 1758)",filtered_on_establishmentMeans,QWS3G,"Necrobia violacea (Linnaeus, 1758)"
-alien_species_cyprus:taxon:25d794b08df9c8e9aaa1a68ae2f6e23a,32FVX,Cupressus arizonica Greene,merged_with_accepted,32FVX,Cupressus arizonica Greene
-alien_species_cyprus:taxon:25d794b08df9c8e9aaa1a68ae2f6e23a,32FVX,Cupressus arizonica Greene,merged_with_accepted,32FVX,Cupressus arizonica Greene
+alien_species_cyprus:taxon:25d794b08df9c8e9aaa1a68ae2f6e23a,32FVX,Cupressus arizonica Greene,merged_with_accepted,3L5CT,Hesperocyparis arizonica (Greene) Bartel
+alien_species_cyprus:taxon:25d794b08df9c8e9aaa1a68ae2f6e23a,32FVX,Cupressus arizonica Greene,merged_with_accepted,3L5CT,Hesperocyparis arizonica (Greene) Bartel
 alien_species_cyprus:taxon:26d77427b9232f37d8c5287ddadb9af5,574DZ,Tipuana tipu (Benth.) Kuntze,filtered_on_establishmentMeans,574DZ,Tipuana tipu (Benth.) Kuntze
 alien_species_cyprus:taxon:26d77427b9232f37d8c5287ddadb9af5,574DZ,Tipuana tipu (Benth.) Kuntze,filtered_on_establishmentMeans,574DZ,Tipuana tipu (Benth.) Kuntze
 alien_species_cyprus:taxon:26dd6e2b4167ea0a44269d1b04414334,75RNX,"Parlatoria ziziphi (Lucas, 1853)",filtered_on_establishmentMeans,75RNX,"Parlatoria ziziphi (Lucas, 1853)"
@@ -154,11 +156,11 @@ alien_species_cyprus:taxon:2897e796510014a794d5065c080ef204,CQVTN,Pittosporum to
 alien_species_cyprus:taxon:2897e796510014a794d5065c080ef204,CQVTN,Pittosporum tobira (Murray) Aiton fil.,scientificName_replaced_by_backbone_name,CQVTN,Pittosporum tobira W.T.Aiton
 alien_species_cyprus:taxon:28a8db4ab68b9e7f980737c6b9367d1e,7R6YG,"Aspidosiphon mexicanus (Murina, 1967)",filtered_on_establishmentMeans,7R6YG,"Aspidosiphon (Akrikos) mexicanus (Murina, 1967)"
 alien_species_cyprus:taxon:28b199f315e02488937b30a3e82cccdc,6WPPH,"Pulex irritans Linnaeus, 1758",filtered_on_establishmentMeans,6WPPH,"Pulex irritans Linnaeus, 1758"
-alien_species_cyprus:taxon:28dec54d1a32adc8a98288baf966bc19,BWD69,"Bovicola ovis (Schrank, 1781)",filtered_on_establishmentMeans,BWD69,"Bovicola ovis (Schrank, 1781)"
-alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCRM,"Phascolosoma scolops (Selenka & de Man in Selenka, de Man & Bülow, 1883)"
-alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCRM,"Phascolosoma scolops (Selenka & de Man in Selenka, de Man & Bülow, 1883)"
-alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCRM,"Phascolosoma scolops (Selenka & de Man in Selenka, de Man & Bülow, 1883)"
-alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCRM,"Phascolosoma scolops (Selenka & de Man in Selenka, de Man & Bülow, 1883)"
+alien_species_cyprus:taxon:28dec54d1a32adc8a98288baf966bc19,BWD69,"Bovicola ovis (Schrank, 1781)",filtered_on_establishmentMeans,CLQY5,"Damalinia ovis (Linnaeus, 1758)"
+alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCMS,"Phascolosoma (Phascolosoma) carneum Leuckart & Rüppell, 1828"
+alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCMS,"Phascolosoma (Phascolosoma) carneum Leuckart & Rüppell, 1828"
+alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCMS,"Phascolosoma (Phascolosoma) carneum Leuckart & Rüppell, 1828"
+alien_species_cyprus:taxon:2919f86e3da72300a0a3f9f2f5ce43e5,7WCRM,"Phascolosoma (Phascolosoma) scolops (Selenka & de Man, 1883)",merged_with_accepted,7WCMS,"Phascolosoma (Phascolosoma) carneum Leuckart & Rüppell, 1828"
 alien_species_cyprus:taxon:29495e97c4dbb6e1d3fbb3d36c1888f8,6V58Q,"Perdix perdix (Linnaeus, 1758)",filtered_on_establishmentMeans,6V58Q,"Perdix perdix (Linnaeus, 1758)"
 alien_species_cyprus:taxon:29a5c4cb33702d4e8ac4452d4568bbb6,3S3T8,Lampranthus roseus (Willd.) Schwant.,scientificName_replaced_by_backbone_name,3S3T8,Lampranthus roseus (Willd.) Schwantes
 alien_species_cyprus:taxon:2b5f89ff399da174ff225e3f47982a20,53Q9R,Symphyotrichum subulatum subsp. squamatum (Spreng.) S.D.Sundberg,scientificName_replaced_by_backbone_name,53Q9R,Symphyotrichum subulatum (Michx.) G.L.Nesom
@@ -168,7 +170,7 @@ alien_species_cyprus:taxon:2c47792fca847135062dacef71510955,RN9G,"Cassiopea andr
 alien_species_cyprus:taxon:2c5328d61de228952ea8e8d0565bba6f,3TCVX,"Lepidosaphes beckii (Newman, 1869)",filtered_on_establishmentMeans,3TCVX,"Lepidosaphes beckii (Newman, 1869)"
 alien_species_cyprus:taxon:2c5328d61de228952ea8e8d0565bba6f,3TCVX,"Lepidosaphes beckii (Newman, 1869)",filtered_on_establishmentMeans,3TCVX,"Lepidosaphes beckii (Newman, 1869)"
 alien_species_cyprus:taxon:2ca2e5c3c94ed7af802e7548b983aea1,H95R,Asemeia apopetala (Brandegee) J.F.B.Pastore & J.R.Abbott,filtered_on_establishmentMeans,H95R,Asemeia apopetala (Brandegee) J.F.B.Pastore & J.R.Abbott
-alien_species_cyprus:taxon:2cd71dd556f539881c654f28a66c2cc6,474DQ,"Nereis agulhana Day, 1963",filtered_on_establishmentMeans,474DQ,"Nereis (Neanthes) agulhana Day, 1963"
+alien_species_cyprus:taxon:2cd71dd556f539881c654f28a66c2cc6,474DQ,"Nereis agulhana Day, 1963",filtered_on_establishmentMeans,45Y3G,"Neanthes agulhana (Day, 1963)"
 alien_species_cyprus:taxon:2d83493b2ed3841980e895d827809514,5BTYN,"Walkerella microcarpae Boucek, 1993",scientificName_replaced_by_backbone_name,5BTYN,"Walkerella microcarpae Bouček, 1993"
 alien_species_cyprus:taxon:2d83493b2ed3841980e895d827809514,5BTYN,"Walkerella microcarpae Boucek, 1993",scientificName_replaced_by_backbone_name,5BTYN,"Walkerella microcarpae Bouček, 1993"
 alien_species_cyprus:taxon:2e96b676bcb4eae79a43cbf92fdabb91,6TJQB,Paliurus spina-christi Mill.,filtered_on_establishmentMeans,6TJQB,Paliurus spina-christi Mill.
@@ -176,19 +178,19 @@ alien_species_cyprus:taxon:2e9817e109543ad1deeccc3466a7e32a,QSNK5,"Nicobium cast
 alien_species_cyprus:taxon:2fd85da4d4668dbbd1ec5ea5c7cee7ed,3T6C9,"Leodice antennata Savigny, 1818",scientificName_replaced_by_backbone_name,3T6C9,"Leodice antennata Savigny in Lamarck, 1818"
 alien_species_cyprus:taxon:2fd85da4d4668dbbd1ec5ea5c7cee7ed,3T6C9,"Leodice antennata Savigny, 1818",scientificName_replaced_by_backbone_name,3T6C9,"Leodice antennata Savigny in Lamarck, 1818"
 alien_species_cyprus:taxon:303a8aa1fd57befc5f2c3e297c00e7a6,MNXLW,"Corticaria fulva (Comolli, 1837)",filtered_on_establishmentMeans,MNXLW,"Corticaria fulva (Comolli, 1837)"
-alien_species_cyprus:taxon:3054fb94ec7063155219d5c140f12b5d,4YC8H,Sorghum × drummondii (Nees ex Steud.) Millsp. & Chase,merged_with_accepted,4YC8H,Sorghum × drummondii (Nees ex Steud.) Millsp. & Chase
+alien_species_cyprus:taxon:3054fb94ec7063155219d5c140f12b5d,4YC8H,Sorghum × drummondii (Nees ex Steud.) Millsp. & Chase,merged_with_accepted,5L8CH,Sorghum bicolor nothosubsp. drummondii (Nees ex Steud.) de Wet ex Davidse
 alien_species_cyprus:taxon:30c865428628b55b4c194e8feb529201,,Magallana Crassostrea sp./spp,not_matched_with_COL,,
 alien_species_cyprus:taxon:311b9a100a60a942ffcfeddac629541d,PX74J,"Lyctocoris campestris (Fabricius, 1794)",filtered_on_establishmentMeans,PX74J,"Lyctocoris campestris (Fabricius, 1794)"
 alien_species_cyprus:taxon:316cf307d4fbc375790ebe5ccea51d2d,CGYJ,Amaranthus blitoides S.Wats.,scientificName_replaced_by_backbone_name,CGYJ,Amaranthus blitoides S.Watson
 alien_species_cyprus:taxon:316cf307d4fbc375790ebe5ccea51d2d,CGYJ,Amaranthus blitoides S.Wats.,scientificName_replaced_by_backbone_name,CGYJ,Amaranthus blitoides S.Watson
 alien_species_cyprus:taxon:31fc6e6ca4161059e82ed5ad365d7290,8J73M,"Sitophilus zeamais Motschulsky, 1855",filtered_on_establishmentMeans,8J73M,"Sitophilus zeamais Motschulsky, V. de, 1855"
-alien_species_cyprus:taxon:3203d75da9632b362abc9bb848df7632,NX5Q4,"Epitrimerus pyri (Nalepa, 1891)",filtered_on_establishmentMeans,NX5Q4,"Epitrimerus piri (Nalepa, 1891)"
+alien_species_cyprus:taxon:3203d75da9632b362abc9bb848df7632,NX5Q4,"Epitrimerus pyri (Nalepa, 1891)",filtered_on_establishmentMeans,NLVXD,"Eriophyes pyri (Pagenstecher, 1857)"
 alien_species_cyprus:taxon:32098b47b301dd0f9d764052e1445c4c,564YB,"Thaumastocoris peregrinus Carpintero & Dellapé, 2006",scientificName_replaced_by_backbone_name,564YB,"Thaumastocoris peregrinus D. L. Carpintero & Dellapé, 2006"
 alien_species_cyprus:taxon:32098b47b301dd0f9d764052e1445c4c,564YB,"Thaumastocoris peregrinus Carpintero & Dellapé, 2006",scientificName_replaced_by_backbone_name,564YB,"Thaumastocoris peregrinus D. L. Carpintero & Dellapé, 2006"
 alien_species_cyprus:taxon:32137fe4095fc347a6b51003463c9353,8VYWY,"Ligustrum japonicium Thunb., 1784",scientificName_replaced_by_backbone_name,8VYWY,Ligustrum L.
-alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,VG4RL,"Ctenolepisma longicaudata Escherich, 1904"
-alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,VG4RL,"Ctenolepisma longicaudata Escherich, 1904"
-alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,VG4RL,"Ctenolepisma longicaudata Escherich, 1904"
+alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,N4X77,"Ctenolepisma longicaudatum Escherich, 1904"
+alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,N4X77,"Ctenolepisma longicaudatum Escherich, 1904"
+alien_species_cyprus:taxon:3278746857c3f853cc0f65f670a6d07a,VG4RL,"Ctenolepisma longicaudata (Escherich, 1905)",filtered_on_establishmentMeans,N4X77,"Ctenolepisma longicaudatum Escherich, 1904"
 alien_species_cyprus:taxon:32d9d698c9ccc2f1ca379bc3a304816d,NDJD3,"Dermestes lardarius Linnaeus, 1758",filtered_on_establishmentMeans,NDJD3,"Dermestes lardarius Linnaeus, 1758"
 alien_species_cyprus:taxon:335777362fafdaccda5abadb893865b3,6WFVX,"Pseudodoros nigricollis Becker, 1903",filtered_on_establishmentMeans,6WFVX,"Pseudodoros nigricollis Becker, 1903"
 alien_species_cyprus:taxon:33b4c3de575eb1debb7db88cfd864d6f,5KBFC,Petroselinum crispum subsp. crispum (Mill.) Fuss,scientificName_replaced_by_backbone_name,5KBFC,Petroselinum crispum subsp. crispum
@@ -219,10 +221,10 @@ alien_species_cyprus:taxon:3a23bc510f5e47fb354824224f7d5e39,4HNR6,"Phytophthora 
 alien_species_cyprus:taxon:3a23bc510f5e47fb354824224f7d5e39,4HNR6,"Phytophthora citrophthora (R.E.Sm. & E.H.Sm.) Leonian, 1925",filtered_on_establishmentMeans,4HNR6,Phytophthora citrophthora (R.E. Sm. & E.H. Sm.) Leonian
 alien_species_cyprus:taxon:3aa31799e916111702999eacb3f3662d,5WTC7,"Cadra figulilella (Gregson, 1871)",filtered_on_establishmentMeans,5WTC7,"Cadra figulilella (Gregson, 1871)"
 alien_species_cyprus:taxon:3aafadca23e506677cde219a19f13b3f,R3R3B,"Mezium affine Boieldieu, 1856",filtered_on_establishmentMeans,R3R3B,"Mezium affine Boieldieu, 1856"
-alien_species_cyprus:taxon:3b785aa8356e718521155e2c1a53d600,M47X6,"Cartodere nodifer (Westwood, 1839)",merged_with_accepted,M47X6,"Cartodere nodifer (Westwood, 1839)"
-alien_species_cyprus:taxon:3b785aa8356e718521155e2c1a53d600,M47X6,"Cartodere nodifer (Westwood, 1839)",merged_with_accepted,M47X6,"Cartodere nodifer (Westwood, 1839)"
+alien_species_cyprus:taxon:3b785aa8356e718521155e2c1a53d600,M47X6,"Cartodere nodifer (Westwood, 1839)",merged_with_accepted,LCSNZ,"Aridius nodifer (Westwood, 1839)"
+alien_species_cyprus:taxon:3b785aa8356e718521155e2c1a53d600,M47X6,"Cartodere nodifer (Westwood, 1839)",merged_with_accepted,LCSNZ,"Aridius nodifer (Westwood, 1839)"
 alien_species_cyprus:taxon:3b91e68e4070898bc6c0806f52273db4,3RHCG,"Kyphosus vaigiensis (Quoy & Gaimard, 1825)",filtered_on_establishmentMeans,3RHCG,"Kyphosus vaigiensis (Quoy & Gaimard, 1825)"
-alien_species_cyprus:taxon:3b9fd8db6d102f7e2908b03d15dd12d0,3LJLP,Hibiscus coccineus (Medik.) Walter,merged_with_accepted,3LJLP,Hibiscus coccineus (Medik.) Walter
+alien_species_cyprus:taxon:3b9fd8db6d102f7e2908b03d15dd12d0,3LJLP,Hibiscus coccineus (Medik.) Walter,merged_with_accepted,V9XKS,Muenchhusia coccinea (Walter) M.M.Hanes & R.L.Barrett
 alien_species_cyprus:taxon:3bf0c81050a228b57b8b5a4eb838e451,5J5YQ,Jacobaea maritima subsp. maritima (L.) Pelser & Meijden,scientificName_replaced_by_backbone_name,5J5YQ,Jacobaea maritima subsp. maritima
 alien_species_cyprus:taxon:3bf0c81050a228b57b8b5a4eb838e451,5J5YQ,Jacobaea maritima subsp. maritima (L.) Pelser & Meijden,scientificName_replaced_by_backbone_name,5J5YQ,Jacobaea maritima subsp. maritima
 alien_species_cyprus:taxon:3c6fbf275e9495e5154fa90d33c1548a,85S2Y,"Streblosoma pseudocomatus Lezzi & Giangrande, 2019",filtered_on_establishmentMeans,85S2Y,"Streblosoma pseudocomatus Lezzi & Giangrande, 2019"
@@ -235,7 +237,7 @@ alien_species_cyprus:taxon:3e6a4813274eed0fef5ed7b0774ab8d0,6YT2Y,"Sitophilus gr
 alien_species_cyprus:taxon:409088493020d823ec4eb19d88502dcd,3Q94P,"Isognomon legumen (Gmelin, 1791)",filtered_on_establishmentMeans,3Q94P,"Isognomon legumen (Gmelin, 1791)"
 alien_species_cyprus:taxon:409088493020d823ec4eb19d88502dcd,3Q94P,"Isognomon legumen (Gmelin, 1791)",filtered_on_establishmentMeans,3Q94P,"Isognomon legumen (Gmelin, 1791)"
 alien_species_cyprus:taxon:411ca2b8d6f86eaa7605b252aee8c474,8BXCZ,"Drosophila melanogaster Meigen, 1830",filtered_on_establishmentMeans,8BXCZ,"Drosophila (Sophophora) melanogaster Meigen, 1830"
-alien_species_cyprus:taxon:412eb45a275c84c6ea4f476b19f0f412,69Y33,"Chlorophytum elatum R.Br., 1810",merged_with_accepted,69Y33,Chlorophytum elatum (Aiton) R.Br. ex Ker Gawl.
+alien_species_cyprus:taxon:412eb45a275c84c6ea4f476b19f0f412,69Y33,"Chlorophytum elatum R.Br., 1810",merged_with_accepted,5Y9PC,Chlorophytum capense (L.) Voss
 alien_species_cyprus:taxon:415dfd2982777ecdfc9399a9939cdfcb,CHGPM,"Sepioteuthis lessoniana Férussac in Lesson, 1831",scientificName_replaced_by_backbone_name,CHGPM,"Sepioteuthis lessoniana Lesson, 1831"
 alien_species_cyprus:taxon:415dfd2982777ecdfc9399a9939cdfcb,CHGPM,"Sepioteuthis lessoniana Férussac in Lesson, 1831",scientificName_replaced_by_backbone_name,CHGPM,"Sepioteuthis lessoniana Lesson, 1831"
 alien_species_cyprus:taxon:42d345c58b72a629332492cdd2b28c7c,6MJMD,"Hydroides elegans (Haswell, 1883) nomen protectum",scientificName_replaced_by_backbone_name,6MJMD,"Hydroides elegans (Haswell, 1883) [nomen protectum]"
@@ -244,8 +246,8 @@ alien_species_cyprus:taxon:42d345c58b72a629332492cdd2b28c7c,6MJMD,"Hydroides ele
 alien_species_cyprus:taxon:42d345c58b72a629332492cdd2b28c7c,6MJMD,"Hydroides elegans (Haswell, 1883) nomen protectum",scientificName_replaced_by_backbone_name,6MJMD,"Hydroides elegans (Haswell, 1883) [nomen protectum]"
 alien_species_cyprus:taxon:43c6e6412060d02bf283e070bcbaf5d2,782XY,"Podarkeopsis capensis (Day, 1963)",filtered_on_establishmentMeans,782XY,"Podarkeopsis capensis (Day, 1963)"
 alien_species_cyprus:taxon:454176dcda55a856482aba5e855ffd55,TVVN,"Chelonus curvimaculatus Cameron, 1906",filtered_on_establishmentMeans,TVVN,"Chelonus curvimaculatus Cameron, 1906"
-alien_species_cyprus:taxon:459d7aefa1a98f11caec52c6fb03070a,QC39S,"Lindorus lophanthae (Blaisdell, 1892)",merged_with_accepted,QC39S,"Lindorus lophanthae (Blaisdell, 1892)"
-alien_species_cyprus:taxon:459d7aefa1a98f11caec52c6fb03070a,QC39S,"Lindorus lophanthae (Blaisdell, 1892)",merged_with_accepted,QC39S,"Lindorus lophanthae (Blaisdell, 1892)"
+alien_species_cyprus:taxon:459d7aefa1a98f11caec52c6fb03070a,QC39S,"Lindorus lophanthae (Blaisdell, 1892)",merged_with_accepted,CGB99,"Rhyzobius lophanthae (Blaisdell, 1892)"
+alien_species_cyprus:taxon:459d7aefa1a98f11caec52c6fb03070a,QC39S,"Lindorus lophanthae (Blaisdell, 1892)",merged_with_accepted,CGB99,"Rhyzobius lophanthae (Blaisdell, 1892)"
 alien_species_cyprus:taxon:45eca4f9126cb166cbfc441e16fc838c,6BMXB,"Ctenocephalides felis (Bouche, 1835)",scientificName_replaced_by_backbone_name,6BMXB,"Ctenocephalides felis (Bouché, 1835)"
 alien_species_cyprus:taxon:469d3ba01eba9a083d1b3cad9360bb5e,5JZN7,Ononis natrix natrix L.,scientificName_replaced_by_backbone_name,5JZN7,Ononis natrix subsp. natrix
 alien_species_cyprus:taxon:46d89d5a0e96a6ba9c871976c00de7fe,79HYG,Sambucus ebulus L.,filtered_on_establishmentMeans,79HYG,Sambucus ebulus L.
@@ -276,16 +278,16 @@ alien_species_cyprus:taxon:4fb9096f200a5b24383fa49f4b6107eb,5D25Z,"Zelus renardi
 alien_species_cyprus:taxon:4fb9096f200a5b24383fa49f4b6107eb,5D25Z,"Zelus renardii Kolenati, 1856",scientificName_replaced_by_backbone_name,5D25Z,"Zelus renardii Kolenati, 1857"
 alien_species_cyprus:taxon:4fb9096f200a5b24383fa49f4b6107eb,5D25Z,"Zelus renardii Kolenati, 1856",scientificName_replaced_by_backbone_name,5D25Z,"Zelus renardii Kolenati, 1857"
 alien_species_cyprus:taxon:505789b7930dd83a814a095d80bc7679,VMM2,Citrus reticulata Blanco,scientificName_replaced_by_backbone_name,VMM2,Citrus × reticulata Blanco
-alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938"
-alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938"
-alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938"
+alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,5Y22T,"Charybdis (Archias) longicollis Leene, 1938"
+alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,5Y22T,"Charybdis (Archias) longicollis Leene, 1938"
+alien_species_cyprus:taxon:518bbc1ca4c93370281b64317ade3329,8SXXC,"Charybdis (Goniohellenus) longicollis Leene, 1938",merged_with_accepted,5Y22T,"Charybdis (Archias) longicollis Leene, 1938"
 alien_species_cyprus:taxon:521a20c202c5bd73d57105da85efcf90,7374F,Matthiola incana (L.) W.T.Aiton,filtered_on_establishmentMeans,7374F,Matthiola incana (L.) W.T.Aiton
 alien_species_cyprus:taxon:54225e32784c43664f0e0e024478b8a2,4WJKF,Senecio angulatus L.f.,scientificName_replaced_by_backbone_name,4WJKF,Senecio angulatus L.fil.
 alien_species_cyprus:taxon:54251798d07ab8d70c55d3736987af7e,BCBF,Ailanthus altissima (Miller) Swingle,scientificName_replaced_by_backbone_name,BCBF,Ailanthus altissima (Mill.) Swingle
 alien_species_cyprus:taxon:54735e055994f6f8d819b0549e09d5f4,DJSK,"Anaulacus rutilus (Schaum, 1863)",scientificName_replaced_by_backbone_name,DJSK,"Anaulacus (Aephnidius) rutilus (Schaum, 1863)"
 alien_species_cyprus:taxon:54a54ee926434baf59ebb5468e5755b9,3BPZ9,Eucalyptus gomphocephala DC.,scientificName_replaced_by_backbone_name,3BPZ9,Eucalyptus gomphocephala A.Cunn. ex DC.
-alien_species_cyprus:taxon:5633f14622501fc1684338158d7de158,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",merged_with_accepted,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884"
-alien_species_cyprus:taxon:5633f14622501fc1684338158d7de158,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",merged_with_accepted,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884"
+alien_species_cyprus:taxon:5633f14622501fc1684338158d7de158,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",merged_with_accepted,4Z2MX,"Sphyraena pinguis Günther, 1874"
+alien_species_cyprus:taxon:5633f14622501fc1684338158d7de158,4Z2LF,"Sphyraena chrysotaenia Klunzinger, 1884",merged_with_accepted,4Z2MX,"Sphyraena pinguis Günther, 1874"
 alien_species_cyprus:taxon:56ac0ebacb1fde2ee7114dfb7c3f7ac6,JNMB,"Atylotus agrestis (Wiedemann, 1828)",filtered_on_establishmentMeans,JNMB,"Atylotus agrestis (Wiedemann, 1828)"
 alien_species_cyprus:taxon:56d1f8d85bd80248cda5b86e5759d401,75S8F,"Paratapes textilis (Gmelin, 1791)",scientificName_replaced_by_backbone_name,75S8F,"Paratapes textile (Gmelin, 1791)"
 alien_species_cyprus:taxon:56d1f8d85bd80248cda5b86e5759d401,75S8F,"Paratapes textilis (Gmelin, 1791)",scientificName_replaced_by_backbone_name,75S8F,"Paratapes textile (Gmelin, 1791)"
@@ -309,8 +311,8 @@ alien_species_cyprus:taxon:598aa4d62f47e9263cd437c0a043dd3b,7GCSB,Zelkova abelic
 alien_species_cyprus:taxon:5a9f07447c9ce869f7d5310bb3969c90,T4GBT,"Stegobium paniceum (Linnaeus, 1758)",filtered_on_establishmentMeans,T4GBT,"Stegobium paniceum (Linnaeus, 1758)"
 alien_species_cyprus:taxon:5a9f07447c9ce869f7d5310bb3969c90,T4GBT,"Stegobium paniceum (Linnaeus, 1758)",filtered_on_establishmentMeans,T4GBT,"Stegobium paniceum (Linnaeus, 1758)"
 alien_species_cyprus:taxon:5b3c768ba6af143992c01773451f5ad4,MNYC9,"Corticaria serrata (Paykull, 1798)",filtered_on_establishmentMeans,MNYC9,"Corticaria serrata (Paykull, 1798)"
-alien_species_cyprus:taxon:5b3e7091f1cda21582754e2ffdbded4a,699XG,Campsis radicans (L.) Seem.,merged_with_accepted,699XG,Campsis radicans (L.) Seem.
-alien_species_cyprus:taxon:5b3e7091f1cda21582754e2ffdbded4a,699XG,Campsis radicans (L.) Seem.,merged_with_accepted,699XG,Campsis radicans (L.) Seem.
+alien_species_cyprus:taxon:5b3e7091f1cda21582754e2ffdbded4a,699XG,Campsis radicans (L.) Seem.,merged_with_accepted,B3FXV,Campsis radicans (L.) Bureau
+alien_species_cyprus:taxon:5b3e7091f1cda21582754e2ffdbded4a,699XG,Campsis radicans (L.) Seem.,merged_with_accepted,B3FXV,Campsis radicans (L.) Bureau
 alien_species_cyprus:taxon:5b7b2a5a6a841450c499de96576e90c5,6ZWHK,"Stomphastis conflua (Meyrick, 1941)",filtered_on_establishmentMeans,6ZWHK,"Stomphastis conflua (Meyrick, 1914)"
 alien_species_cyprus:taxon:5b7b2a5a6a841450c499de96576e90c5,6ZWHK,"Stomphastis conflua (Meyrick, 1941)",filtered_on_establishmentMeans,6ZWHK,"Stomphastis conflua (Meyrick, 1914)"
 alien_species_cyprus:taxon:5b7b2a5a6a841450c499de96576e90c5,6ZWHK,"Stomphastis conflua (Meyrick, 1941)",filtered_on_establishmentMeans,6ZWHK,"Stomphastis conflua (Meyrick, 1914)"
@@ -329,7 +331,7 @@ alien_species_cyprus:taxon:6426f45771f4223058819c0d1ffb766f,LXNTM,"Acanthoscelid
 alien_species_cyprus:taxon:6426f45771f4223058819c0d1ffb766f,LXNTM,"Acanthoscelides obtectus Say, 1831",scientificName_replaced_by_backbone_name,LXNTM,"Acanthoscelides obtectus (Say, 1831)"
 alien_species_cyprus:taxon:6445577f3fce3a151d039d44c34fafe1,3KV2Z,"Heniochus acuminatus (Linnaeus, 1758)",filtered_on_establishmentMeans,3KV2Z,"Heniochus acuminatus (Linnaeus, 1758)"
 alien_species_cyprus:taxon:6445577f3fce3a151d039d44c34fafe1,3KV2Z,"Heniochus acuminatus (Linnaeus, 1758)",filtered_on_establishmentMeans,3KV2Z,"Heniochus acuminatus (Linnaeus, 1758)"
-alien_species_cyprus:taxon:6468dc5cb96a047c2be3bcba249da343,MTMP6,Bassia scoparia (L.) A.J.Scott,filtered_on_establishmentMeans,MTMP6,Bassia scoparia (L.) A.J.Scott
+alien_species_cyprus:taxon:6468dc5cb96a047c2be3bcba249da343,MTMP6,Bassia scoparia (L.) A.J.Scott,filtered_on_establishmentMeans,KVF9,Bassia scoparia (L.) Voss
 alien_species_cyprus:taxon:64bcef2f6a2cef6d9c7b6f9f052527cf,5X3TL,"Bulla arabica Malaquias & Reid, 2008",scientificName_replaced_by_backbone_name,5X3TL,"Bulla arabica Malaquias & D. Reid, 2008"
 alien_species_cyprus:taxon:64bcef2f6a2cef6d9c7b6f9f052527cf,5X3TL,"Bulla arabica Malaquias & Reid, 2008",scientificName_replaced_by_backbone_name,5X3TL,"Bulla arabica Malaquias & D. Reid, 2008"
 alien_species_cyprus:taxon:64bcef2f6a2cef6d9c7b6f9f052527cf,5X3TL,"Bulla arabica Malaquias & Reid, 2008",scientificName_replaced_by_backbone_name,5X3TL,"Bulla arabica Malaquias & D. Reid, 2008"
@@ -347,8 +349,8 @@ alien_species_cyprus:taxon:66d77ae3dcc8a9e59002f8fa57602d96,6T5T4,"Orgilus lepid
 alien_species_cyprus:taxon:66e0ccb8791c5789c111da46eda94868,VDWNM,"Macrosiphum euphorbiae Thomas, 1878",scientificName_replaced_by_backbone_name,VDWNM,"Macrosiphum (Macrosiphum) euphorbiae (Thomas, 1878)"
 alien_species_cyprus:taxon:66e0ccb8791c5789c111da46eda94868,VDWNM,"Macrosiphum euphorbiae Thomas, 1878",scientificName_replaced_by_backbone_name,VDWNM,"Macrosiphum (Macrosiphum) euphorbiae (Thomas, 1878)"
 alien_species_cyprus:taxon:6714791df7194d76164eb6fc04e89955,SMBK6,"Ptinus exulans Erichson, 1842",filtered_on_establishmentMeans,SMBK6,"Ptinus exulans Erichson, 1842"
-alien_species_cyprus:taxon:6811abc3b8e781421c6a00649ef02664,5FJKG,Amaranthus emarginatus pseudogracilis (Thell.) Hügin,merged_with_accepted,5FJKG,Amaranthus emarginatus subsp. pseudogracilis (Thell.) Hügin
-alien_species_cyprus:taxon:6811abc3b8e781421c6a00649ef02664,5FJKG,Amaranthus emarginatus pseudogracilis (Thell.) Hügin,merged_with_accepted,5FJKG,Amaranthus emarginatus subsp. pseudogracilis (Thell.) Hügin
+alien_species_cyprus:taxon:6811abc3b8e781421c6a00649ef02664,5FJKG,Amaranthus emarginatus pseudogracilis (Thell.) Hügin,merged_with_accepted,5M6MF,Amaranthus emarginatus var. pseudogracilis (Thell.) Iamonico
+alien_species_cyprus:taxon:6811abc3b8e781421c6a00649ef02664,5FJKG,Amaranthus emarginatus pseudogracilis (Thell.) Hügin,merged_with_accepted,5M6MF,Amaranthus emarginatus var. pseudogracilis (Thell.) Iamonico
 alien_species_cyprus:taxon:6a8017409b4f5c7879c9a530cd06cc16,6YBZQ,"Seiridium cardinale (W.W.Wagener) B.Sutton & I.A.S.Gibson, 1972",scientificName_replaced_by_backbone_name,6YBZQ,Seiridium cardinale (W.W. Wagener) B. Sutton & I.A.S. Gibson
 alien_species_cyprus:taxon:6a8017409b4f5c7879c9a530cd06cc16,6YBZQ,"Seiridium cardinale (W.W.Wagener) B.Sutton & I.A.S.Gibson, 1972",scientificName_replaced_by_backbone_name,6YBZQ,Seiridium cardinale (W.W. Wagener) B. Sutton & I.A.S. Gibson
 alien_species_cyprus:taxon:6aeb8c5d5c7e206ef18ab13c977f9792,3VB8H,"Liposcelis entomophila (Enderlein, 1907)",filtered_on_establishmentMeans,3VB8H,"Liposcelis entomophila (Enderlein, 1907)"
@@ -395,7 +397,7 @@ alien_species_cyprus:taxon:75471e51c37ab42cc24ad45548d15e4e,VJR5H,"Womersleyella
 alien_species_cyprus:taxon:75471e51c37ab42cc24ad45548d15e4e,VJR5H,"Womersleyella setacea R.E.Norris, 1992",scientificName_replaced_by_backbone_name,VJR5H,Womersleyella setacea (Hollenberg) R.E.Norris
 alien_species_cyprus:taxon:7650ddf91a4ae7234f9aba1d9641c940,54N7B,Tanacetum cinerariifolium (Trev.) Schultz-Bip.,scientificName_replaced_by_backbone_name,54N7B,Tanacetum cinerariifolium (Trevis.) Sch.Bip.
 alien_species_cyprus:taxon:7650ddf91a4ae7234f9aba1d9641c940,54N7B,Tanacetum cinerariifolium (Trev.) Schultz-Bip.,scientificName_replaced_by_backbone_name,54N7B,Tanacetum cinerariifolium (Trevis.) Sch.Bip.
-alien_species_cyprus:taxon:76d30bd73cffad297694df0c6831c6cf,5HP95,Heterotheca subaxillaris subsp. subaxillaris (Lam.) Britton & Rusby,merged_with_accepted,5HP95,Heterotheca subaxillaris subsp. subaxillaris
+alien_species_cyprus:taxon:76d30bd73cffad297694df0c6831c6cf,5HP95,Heterotheca subaxillaris subsp. subaxillaris (Lam.) Britton & Rusby,merged_with_accepted,6LTLD,Heterotheca subaxillaris (Lam.) Britton & Rusby
 alien_species_cyprus:taxon:772fa051c9f2bc92668b2e2cc292e852,8J73K,"Sitophilus oryzae Schoenherr, 1838",scientificName_replaced_by_backbone_name,8J73K,"Sitophilus oryzae Hustache, A., 1930"
 alien_species_cyprus:taxon:776cf676f1e5e919a9480a89e8da61d9,8FTB3,"Globodera rostochiensis (Wollenweber, 1923)",scientificName_replaced_by_backbone_name,8FTB3,"Globodera rostochiensis (Wollenweber, 1923) Skarbilovich, 1959"
 alien_species_cyprus:taxon:776cf676f1e5e919a9480a89e8da61d9,8FTB3,"Globodera rostochiensis (Wollenweber, 1923)",scientificName_replaced_by_backbone_name,8FTB3,"Globodera rostochiensis (Wollenweber, 1923) Skarbilovich, 1959"
@@ -407,7 +409,6 @@ alien_species_cyprus:taxon:785e7417c6ecf739fc898f22aa5586b4,7FHQ3,"Variola louti
 alien_species_cyprus:taxon:785e7417c6ecf739fc898f22aa5586b4,7FHQ3,"Variola louti (Forsskål, 1775)",filtered_on_establishmentMeans,7FHQ3,"Variola louti (Forsskål, 1775)"
 alien_species_cyprus:taxon:785e7417c6ecf739fc898f22aa5586b4,7FHQ3,"Variola louti (Forsskål, 1775)",filtered_on_establishmentMeans,7FHQ3,"Variola louti (Forsskål, 1775)"
 alien_species_cyprus:taxon:785e7417c6ecf739fc898f22aa5586b4,7FHQ3,"Variola louti (Forsskål, 1775)",filtered_on_establishmentMeans,7FHQ3,"Variola louti (Forsskål, 1775)"
-alien_species_cyprus:taxon:788b0f6b5ed6894a9047e0d6ebf01f03,6XGHH,Salvia splendens Sellow ex Nees,scientificName_replaced_by_backbone_name,6XGHH,Salvia splendens Ker Gawl.
 alien_species_cyprus:taxon:7923ce5709f48948e2490a83afac3d80,SLYS,"Ceratitis capitata (Wiedemann, 1824)",scientificName_replaced_by_backbone_name,SLYS,"Ceratitis (Ceratitis) capitata (Wiedemann, 1824)"
 alien_species_cyprus:taxon:7923ce5709f48948e2490a83afac3d80,SLYS,"Ceratitis capitata (Wiedemann, 1824)",scientificName_replaced_by_backbone_name,SLYS,"Ceratitis (Ceratitis) capitata (Wiedemann, 1824)"
 alien_species_cyprus:taxon:7923ce5709f48948e2490a83afac3d80,SLYS,"Ceratitis capitata (Wiedemann, 1824)",scientificName_replaced_by_backbone_name,SLYS,"Ceratitis (Ceratitis) capitata (Wiedemann, 1824)"
@@ -416,7 +417,7 @@ alien_species_cyprus:taxon:7b174363c75209d103ccf0a94791583d,LZ5HG,"Aceria loewi 
 alien_species_cyprus:taxon:7b4d12951117e6fa6df51368ee81517a,6Q823,"Leucotina natalensis E.A.Smith, 1910",scientificName_replaced_by_backbone_name,6Q823,"Leucotina natalensis E. A. Smith, 1910"
 alien_species_cyprus:taxon:7b4d12951117e6fa6df51368ee81517a,6Q823,"Leucotina natalensis E.A.Smith, 1910",scientificName_replaced_by_backbone_name,6Q823,"Leucotina natalensis E. A. Smith, 1910"
 alien_species_cyprus:taxon:7b4d12951117e6fa6df51368ee81517a,6Q823,"Leucotina natalensis E.A.Smith, 1910",scientificName_replaced_by_backbone_name,6Q823,"Leucotina natalensis E. A. Smith, 1910"
-alien_species_cyprus:taxon:7c78d3532c3937d45f121ce9671a874d,MJFZS,Citrus × limon (L.) Burm.fil.,merged_with_accepted,MJFZS,Citrus × limon (L.) Burm.fil.
+alien_species_cyprus:taxon:7c78d3532c3937d45f121ce9671a874d,MJFZS,Citrus × limon (L.) Burm.fil.,merged_with_accepted,9XK4K,Citrus × limon (L.) Osbeck
 alien_species_cyprus:taxon:7caafd9e36567c838a97bab4eab541e9,LW89D,"Acanthocnemus nigricans (Hope, 1845)",filtered_on_establishmentMeans,LW89D,"Acanthocnemus nigricans (Hope, 1845)"
 alien_species_cyprus:taxon:7cbeff88003286df06abe1922d93edaf,LWYQ,"Bispira melanostigma (Schmarda, 1861)",filtered_on_establishmentMeans,LWYQ,"Bispira melanostigma (Schmarda, 1861)"
 alien_species_cyprus:taxon:7de9990c81395aa30fc34f68613854b2,5VNGD,"Aphis aurantii Boyer de Fonscolombe, 1841",scientificName_replaced_by_backbone_name,5VNGD,"Aphis (Toxoptera) aurantii Boyer de Fonscolombe, 1841"
@@ -425,18 +426,18 @@ alien_species_cyprus:taxon:7f6221ee255bf9b1590f89783680d36c,47D3V,Nicotiana glau
 alien_species_cyprus:taxon:7f6221ee255bf9b1590f89783680d36c,47D3V,Nicotiana glauca R.C.Graham,scientificName_replaced_by_backbone_name,47D3V,Nicotiana glauca Graham
 alien_species_cyprus:taxon:7fa8790aa7509de606efd9cec225da88,FDY2,"Aphis illinoisensis Shimer, 1866",scientificName_replaced_by_backbone_name,FDY2,"Aphis (Aphis) illinoisensis Shimer, 1866"
 alien_species_cyprus:taxon:7fa8790aa7509de606efd9cec225da88,FDY2,"Aphis illinoisensis Shimer, 1866",scientificName_replaced_by_backbone_name,FDY2,"Aphis (Aphis) illinoisensis Shimer, 1866"
-alien_species_cyprus:taxon:7fd0701ceff65642152a87233b7e558c,3CXGD,"Eupristina verticillata Waterston, 1921",merged_with_accepted,3CXGD,"Eupristina verticillata Waterston, 1921"
-alien_species_cyprus:taxon:7fd0701ceff65642152a87233b7e558c,3CXGD,"Eupristina verticillata Waterston, 1921",merged_with_accepted,3CXGD,"Eupristina verticillata Waterston, 1921"
-alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)"
-alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)"
-alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)"
+alien_species_cyprus:taxon:7fd0701ceff65642152a87233b7e558c,3CXGD,"Eupristina verticillata Waterston, 1921",merged_with_accepted,75R9C,"Parapristina verticillata (Waterston, 1921)"
+alien_species_cyprus:taxon:7fd0701ceff65642152a87233b7e558c,3CXGD,"Eupristina verticillata Waterston, 1921",merged_with_accepted,75R9C,"Parapristina verticillata (Waterston, 1921)"
+alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,6W5ZT,"Polygyra cereolus (Megerle von Mühlfeld, 1818)"
+alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,6W5ZT,"Polygyra cereolus (Megerle von Mühlfeld, 1818)"
+alien_species_cyprus:taxon:80308cf0fbed4d45881fb659fcc41141,785ZS,"Polygyra (Polygyra) cereolus (Megerle von Mühlfeld, 1818)",merged_with_accepted,6W5ZT,"Polygyra cereolus (Megerle von Mühlfeld, 1818)"
 alien_species_cyprus:taxon:80c854b1d78fb0a3622202f64ca3bdfb,4QKFG,"Purpuradusta gracilis ssp. (Gaskoin, 1849)",scientificName_replaced_by_backbone_name,4QKFG,"Purpuradusta gracilis (Gaskoin, 1849)"
 alien_species_cyprus:taxon:80c854b1d78fb0a3622202f64ca3bdfb,4QKFG,"Purpuradusta gracilis ssp. (Gaskoin, 1849)",scientificName_replaced_by_backbone_name,4QKFG,"Purpuradusta gracilis (Gaskoin, 1849)"
 alien_species_cyprus:taxon:80c854b1d78fb0a3622202f64ca3bdfb,4QKFG,"Purpuradusta gracilis ssp. (Gaskoin, 1849)",scientificName_replaced_by_backbone_name,4QKFG,"Purpuradusta gracilis (Gaskoin, 1849)"
 alien_species_cyprus:taxon:810e5b5d511e5c2f97d5028ee068260a,3X867,"Macrophthalmus indicus Davie, 2012",scientificName_replaced_by_backbone_name,3X867,"Macrophthalmus (Macrophthalmus) indicus Davie, 2012"
 alien_species_cyprus:taxon:810e5b5d511e5c2f97d5028ee068260a,3X867,"Macrophthalmus indicus Davie, 2012",scientificName_replaced_by_backbone_name,3X867,"Macrophthalmus (Macrophthalmus) indicus Davie, 2012"
 alien_species_cyprus:taxon:81ce4476e9094b06e2bb56385b3a7d71,54M9Z,Tamarix aphylla (L.) Karst.,filtered_on_establishmentMeans,54M9Z,Tamarix aphylla (L.) H.Karst.
-alien_species_cyprus:taxon:81ff912fd9ac145956c594c8c91a73dd,MJFGM,Citrus grandis (L.) Osbeck,merged_with_accepted,MJFGM,Citrus grandis (L.) Osbeck
+alien_species_cyprus:taxon:81ff912fd9ac145956c594c8c91a73dd,MJFGM,Citrus grandis (L.) Osbeck,merged_with_accepted,9XK4L,Citrus maxima (Burm.) Merr.
 alien_species_cyprus:taxon:82a316ba537f0bcebd6f39fe47ecbe50,3HLGN,Guizotia abyssinica (L.f.) Cass.,scientificName_replaced_by_backbone_name,3HLGN,Guizotia abyssinica (L.fil.) Cass.
 alien_species_cyprus:taxon:82a316ba537f0bcebd6f39fe47ecbe50,3HLGN,Guizotia abyssinica (L.f.) Cass.,scientificName_replaced_by_backbone_name,3HLGN,Guizotia abyssinica (L.fil.) Cass.
 alien_species_cyprus:taxon:82ce88ef6453a07c940781cfe85c3c8a,3DLP,"Bryocladia atlantica (Kapraun & J.N.Norris) Díaz-Tapia, 2023",filtered_on_establishmentMeans,3DLP,"Bryocladia F.Schmitz, 1897"
@@ -444,7 +445,7 @@ alien_species_cyprus:taxon:82e6139ddebd60c2ad390f9a4ac147a2,4TJ4K,Rubia tinctoru
 alien_species_cyprus:taxon:8301518badfd73bd0150ad9f6ab2bd56,6J3MC,"Finella pupoides A.Adams, 1860",scientificName_replaced_by_backbone_name,6J3MC,"Finella pupoides A. Adams, 1860"
 alien_species_cyprus:taxon:8301518badfd73bd0150ad9f6ab2bd56,6J3MC,"Finella pupoides A.Adams, 1860",scientificName_replaced_by_backbone_name,6J3MC,"Finella pupoides A. Adams, 1860"
 alien_species_cyprus:taxon:8301518badfd73bd0150ad9f6ab2bd56,6J3MC,"Finella pupoides A.Adams, 1860",scientificName_replaced_by_backbone_name,6J3MC,"Finella pupoides A. Adams, 1860"
-alien_species_cyprus:taxon:8341ddcbf3d630185f52d4f583d9297c,5BV46,Washingtonia robusta H.Wendl.,merged_with_accepted,5BV46,Washingtonia robusta H.Wendl.
+alien_species_cyprus:taxon:8341ddcbf3d630185f52d4f583d9297c,5BV46,Washingtonia robusta H.Wendl.,merged_with_accepted,5S4QM,Washingtonia filifera var. robusta (H.Wendl.) Parish
 alien_species_cyprus:taxon:8345e173c13c41fdec83b22841a35940,B6LTT,"Lysidice collaris Grube, 1870",scientificName_replaced_by_backbone_name,B6LTT,"Lysidice collaris Grube, 1868"
 alien_species_cyprus:taxon:8345e173c13c41fdec83b22841a35940,B6LTT,"Lysidice collaris Grube, 1870",scientificName_replaced_by_backbone_name,B6LTT,"Lysidice collaris Grube, 1868"
 alien_species_cyprus:taxon:8345e173c13c41fdec83b22841a35940,B6LTT,"Lysidice collaris Grube, 1870",scientificName_replaced_by_backbone_name,B6LTT,"Lysidice collaris Grube, 1868"
@@ -459,12 +460,12 @@ alien_species_cyprus:taxon:8570bfa6633c735a4fd4ad00a41bba9f,CLFRY,"Cardiocondyla
 alien_species_cyprus:taxon:8570bfa6633c735a4fd4ad00a41bba9f,CLFRY,"Cardiocondyla obscurior W.M.Wheeler, 1929",scientificName_replaced_by_backbone_name,CLFRY,"Cardiocondyla obscurior Wheeler, 1929"
 alien_species_cyprus:taxon:8570bfa6633c735a4fd4ad00a41bba9f,CLFRY,"Cardiocondyla obscurior W.M.Wheeler, 1929",scientificName_replaced_by_backbone_name,CLFRY,"Cardiocondyla obscurior Wheeler, 1929"
 alien_species_cyprus:taxon:86b841cc662561d317ffac3ac2020e13,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",filtered_on_establishmentMeans,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb."
-alien_species_cyprus:taxon:86d7ee6cf68f1ab1aff5cc8ed8858467,6MT5F,Hyssopus officinalis L.,merged_with_accepted,6MT5F,Hyssopus officinalis L.
-alien_species_cyprus:taxon:86d7ee6cf68f1ab1aff5cc8ed8858467,6MT5F,Hyssopus officinalis L.,merged_with_accepted,6MT5F,Hyssopus officinalis L.
+alien_species_cyprus:taxon:86d7ee6cf68f1ab1aff5cc8ed8858467,6MT5F,Hyssopus officinalis L.,merged_with_accepted,CD7P2,Dracocephalum officinale subsp. officinale
+alien_species_cyprus:taxon:86d7ee6cf68f1ab1aff5cc8ed8858467,6MT5F,Hyssopus officinalis L.,merged_with_accepted,CD7P2,Dracocephalum officinale subsp. officinale
 alien_species_cyprus:taxon:86f9b1bdcff3e80d13cb92aabf4038f4,LM42N,"Anthicus crinitus La Ferte-Senectere, 1849",scientificName_replaced_by_backbone_name,LM42N,"Anthicus crinitus LaFerté-Sénectère, 1848"
-alien_species_cyprus:taxon:8701759425cbaf18f9fafb0302716a28,7NFZN,Epilobium angustifolium L.,merged_with_accepted,7NFZN,Epilobium angustifolium L.
-alien_species_cyprus:taxon:8701759425cbaf18f9fafb0302716a28,7NFZN,Epilobium angustifolium L.,merged_with_accepted,7NFZN,Epilobium angustifolium L.
-alien_species_cyprus:taxon:88a2d00f7d4d6e564038bf4de478f95e,3TM4Y,Leptochloa mucronata (Michx.) Kunth,merged_with_accepted,3TM4Y,Leptochloa mucronata (Michx.) Kunth
+alien_species_cyprus:taxon:8701759425cbaf18f9fafb0302716a28,7NFZN,Epilobium angustifolium L.,merged_with_accepted,7NN3X,Chamaenerion angustifolium subsp. angustifolium
+alien_species_cyprus:taxon:8701759425cbaf18f9fafb0302716a28,7NFZN,Epilobium angustifolium L.,merged_with_accepted,7NN3X,Chamaenerion angustifolium subsp. angustifolium
+alien_species_cyprus:taxon:88a2d00f7d4d6e564038bf4de478f95e,3TM4Y,Leptochloa mucronata (Michx.) Kunth,merged_with_accepted,5GWQR,Dinebra panicea subsp. mucronata (Michx.) P.M.Peterson & N.Snow
 alien_species_cyprus:taxon:88f5de35fa4298893f37ec57b37486b9,JR6J,"Aulacorthum solani (Kaltenbach, 1843)",filtered_on_establishmentMeans,JR6J,"Aulacorthum (Aulacorthum) solani (Kaltenbach, 1843)"
 alien_species_cyprus:taxon:88f5de35fa4298893f37ec57b37486b9,JR6J,"Aulacorthum solani (Kaltenbach, 1843)",filtered_on_establishmentMeans,JR6J,"Aulacorthum (Aulacorthum) solani (Kaltenbach, 1843)"
 alien_species_cyprus:taxon:8ac10865c8d0eaa6950d9f634f960e91,NYSYG,"Ganonema farinosum K.C.Fan & Yung C.Wang, 1974",filtered_on_establishmentMeans,NYSYG,Ganonema farinosum (J.V.Lamour.) K.C.Fan & Yung C.Wang
@@ -479,15 +480,15 @@ alien_species_cyprus:taxon:8bc75fed1157a2d4b46bc8aadd8af83a,TB3WJ,"Stypopodium s
 alien_species_cyprus:taxon:8bc75fed1157a2d4b46bc8aadd8af83a,TB3WJ,"Stypopodium schimperi (Kützing) M.Verlaque & Boudouresque, 1991",scientificName_replaced_by_backbone_name,TB3WJ,Stypopodium schimperi (Kütz.) Verlaque & Boudouresque
 alien_species_cyprus:taxon:8c9cd65863deec956a9e0604755ca612,6NFN8,Juglans regia L.,filtered_on_establishmentMeans,6NFN8,Juglans regia L.
 alien_species_cyprus:taxon:8dcfeb54589993b2748f4befd106b248,QWS24,"Necrobia rufipes (De Geer, 1775)",scientificName_replaced_by_backbone_name,QWS24,"Necrobia rufipes (Fabricius, 1781)"
-alien_species_cyprus:taxon:8e0a650bf930ad219671cba883f12c25,M9GG,Boehmeria nivea (L.) Gaudich.,merged_with_accepted,M9GG,Boehmeria nivea (L.) Gaudich.
+alien_species_cyprus:taxon:8e0a650bf930ad219671cba883f12c25,M9GG,Boehmeria nivea (L.) Gaudich.,merged_with_accepted,VG9RQ,"Archiboehmeria nivea (L.) Z.Y.Wu, X.G.Fu & D.Z.Li"
 alien_species_cyprus:taxon:8e126f13f9fd5aa33e0dad4bfb984f1d,S6R74,"Pseudopachymerina spinipes (Erichson, 1833)",scientificName_replaced_by_backbone_name,S6R74,"Pseudopachymerina spinipes (Erichson, 1834)"
 alien_species_cyprus:taxon:8f0a48b5abbeeaea0edbd227ae1708e6,TQ4G6,"Xylographus bostrychoides (Dufour, 1843)",scientificName_replaced_by_backbone_name,TQ4G6,"Xylographus bostrichoides (Dufour, 1843)"
 alien_species_cyprus:taxon:8f0a48b5abbeeaea0edbd227ae1708e6,TQ4G6,"Xylographus bostrychoides (Dufour, 1843)",scientificName_replaced_by_backbone_name,TQ4G6,"Xylographus bostrichoides (Dufour, 1843)"
 alien_species_cyprus:taxon:8f0a48b5abbeeaea0edbd227ae1708e6,TQ4G6,"Xylographus bostrychoides (Dufour, 1843)",scientificName_replaced_by_backbone_name,TQ4G6,"Xylographus bostrichoides (Dufour, 1843)"
 alien_species_cyprus:taxon:8f164abd1e6899039ecfd2f30b2bcebb,LPB3R,"Anthrenus scrophulariae (Linnaeus, 1758)",filtered_on_establishmentMeans,LPB3R,"Anthrenus scrophulariae (Linnaeus, 1758)"
 alien_species_cyprus:taxon:8fd92bb1ed8dd10e5791ff479f00f23b,32SL5,Cyclamen creticum Hildebr.,scientificName_replaced_by_backbone_name,32SL5,Cyclamen creticum (Dörfl.) Hildebr.
-alien_species_cyprus:taxon:9031d01c6ac9eadc2656e0188096f9d8,BWHQC,"Eomenacanthus stramineus (Nitzsch, 1818)",filtered_on_establishmentMeans,BWHQC,"Eomenacanthus stramineum (Nitzsch, 1818)"
-alien_species_cyprus:taxon:90d57c8d7c4c69a4dc2e49a909a50303,TFQ6W,"Therophilus unimaculatus (Turner, 1918)",filtered_on_establishmentMeans,TFQ6W,"Therophilus unimaculatus (Turner, 1918)"
+alien_species_cyprus:taxon:9031d01c6ac9eadc2656e0188096f9d8,BWHQC,"Eomenacanthus stramineus (Nitzsch, 1818)",filtered_on_establishmentMeans,3ZPGT,"Menacanthus stramineus (Nitzsch, 1818)"
+alien_species_cyprus:taxon:90d57c8d7c4c69a4dc2e49a909a50303,TFQ6W,"Therophilus unimaculatus (Turner, 1918)",filtered_on_establishmentMeans,KVST,"Bassus unimaculatus (Turner, 1918)"
 alien_species_cyprus:taxon:91571d64aa0c57785be89a803947a57b,,"Ruellia formosa Ledeb. ex Steud., 1841",not_matched_with_COL,,
 alien_species_cyprus:taxon:91ab716ae7c2a908eba0b1b084c87f50,CT6FC,Spiroplasma citri Saglio et al. 1973,scientificName_replaced_by_backbone_name,CT6FC,"Spiroplasma citri Saglio et al., 1973 (Approved Lists 1980)"
 alien_species_cyprus:taxon:91ab716ae7c2a908eba0b1b084c87f50,CT6FC,Spiroplasma citri Saglio et al. 1973,scientificName_replaced_by_backbone_name,CT6FC,"Spiroplasma citri Saglio et al., 1973 (Approved Lists 1980)"
@@ -496,16 +497,16 @@ alien_species_cyprus:taxon:91ab716ae7c2a908eba0b1b084c87f50,CT6FC,Spiroplasma ci
 alien_species_cyprus:taxon:91d5bae7b1f10852e7a41ec39bcf1a1b,GTWL,"Arothron hispidus (Linnaeus, 1758)",filtered_on_establishmentMeans,GTWL,"Arothron hispidus (Linnaeus, 1758)"
 alien_species_cyprus:taxon:91d5bae7b1f10852e7a41ec39bcf1a1b,GTWL,"Arothron hispidus (Linnaeus, 1758)",filtered_on_establishmentMeans,GTWL,"Arothron hispidus (Linnaeus, 1758)"
 alien_species_cyprus:taxon:91d5bae7b1f10852e7a41ec39bcf1a1b,GTWL,"Arothron hispidus (Linnaeus, 1758)",filtered_on_establishmentMeans,GTWL,"Arothron hispidus (Linnaeus, 1758)"
-alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)"
-alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)"
-alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
-alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,CTWJP,"Clavibacter michiganensis subsp. michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,46SWR,"Neoseiulus californicus (McGregor, 1954)"
+alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,46SWR,"Neoseiulus californicus (McGregor, 1954)"
+alien_species_cyprus:taxon:9304250a1dd9cc89fcb8e79f1cb725ae,L8BN8,"Amblyseius californicus (E.A.McGregor, 1954)",merged_with_accepted,46SWR,"Neoseiulus californicus (McGregor, 1954)"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
+alien_species_cyprus:taxon:93ae2c07cea1a2dfcd19573565d2f547,CTWJP,Clavibacter michiganensis michiganensis (Smith 1910) Davis et al. 1984,merged_with_accepted,5YWW6,"Clavibacter michiganensis (Smith, 1910) Davis et al. 1984"
 alien_species_cyprus:taxon:93c5aae56fd13cb77b1ab9486ad1ee5d,VJSTZ,Broussonetia papyrifera (L.) Vent.,scientificName_replaced_by_backbone_name,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.
 alien_species_cyprus:taxon:93c5aae56fd13cb77b1ab9486ad1ee5d,VJSTZ,Broussonetia papyrifera (L.) Vent.,scientificName_replaced_by_backbone_name,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.
 alien_species_cyprus:taxon:945f6ed52af397e902cf5538fe2cdfa1,,"Acanthophora nayadiformis Papenfuss, 1968",not_matched_with_COL,,
@@ -523,19 +524,19 @@ alien_species_cyprus:taxon:971c08ec0164d8d3aadd55ee136c157b,9LW2R,"Meloidogyne a
 alien_species_cyprus:taxon:971c08ec0164d8d3aadd55ee136c157b,9LW2R,"Meloidogyne arenaria Neal, 1889",scientificName_replaced_by_backbone_name,9LW2R,"Meloidogyne arenaria (Neal, 1889) Chitwood, 1949"
 alien_species_cyprus:taxon:97b9890ec875182dc667cfc8d16274bd,3WTQ6,"Lyrodus pedicellatus (Quatrefages, 1849)",filtered_on_establishmentMeans,3WTQ6,"Lyrodus pedicellatus (Quatrefages, 1849)"
 alien_species_cyprus:taxon:97d02a6e94160150771aa5e0177990d6,TDHLY,Tecoma × smithii var. Hort.,scientificName_replaced_by_backbone_name,TDHLY,Tecoma × smithii W. Watson
-alien_species_cyprus:taxon:98561cbbf41a59ee80c62b62d5affbcf,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl,merged_with_accepted,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl
-alien_species_cyprus:taxon:98561cbbf41a59ee80c62b62d5affbcf,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl,merged_with_accepted,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl
+alien_species_cyprus:taxon:98561cbbf41a59ee80c62b62d5affbcf,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl,merged_with_accepted,KV38S,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Sweet
+alien_species_cyprus:taxon:98561cbbf41a59ee80c62b62d5affbcf,5WSR6,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Bercht. & J.Presl,merged_with_accepted,KV38S,Brugmansia suaveolens (Humb. & Bonpl. ex Willd.) Sweet
 alien_species_cyprus:taxon:985ae0c34245ca66ea8cf940d697df0d,RFBN,"Carpelimus bilineatus Stephens, 1834",filtered_on_establishmentMeans,RFBN,"Carpelimus (Paratrogophloeus) bilineatus (Stephens, 1834)"
 alien_species_cyprus:taxon:98b799948c5f6efed57bea20e50d89bb,48XPC,Oenothera affinis Camb.,scientificName_replaced_by_backbone_name,48XPC,Oenothera affinis Cambess.
-alien_species_cyprus:taxon:99305db298468c301aab9d55f6179fac,4MW74,Prosopis juliflora (Sw.) DC.,merged_with_accepted,4MW74,Prosopis juliflora (Sw.) DC.
-alien_species_cyprus:taxon:99305db298468c301aab9d55f6179fac,4MW74,Prosopis juliflora (Sw.) DC.,merged_with_accepted,4MW74,Prosopis juliflora (Sw.) DC.
+alien_species_cyprus:taxon:99305db298468c301aab9d55f6179fac,4MW74,Prosopis juliflora (Sw.) DC.,merged_with_accepted,465Q3,Neltuma juliflora (Sw.) Raf.
+alien_species_cyprus:taxon:99305db298468c301aab9d55f6179fac,4MW74,Prosopis juliflora (Sw.) DC.,merged_with_accepted,465Q3,Neltuma juliflora (Sw.) Raf.
 alien_species_cyprus:taxon:9932e82fbeaa93916e78634a5608cace,6VP4X,"Platyobria biemani Burckhardt et al., 2014",scientificName_replaced_by_backbone_name,6VP4X,"Platyobria biemani Burckhardt, Queiroz & Malenovský, 2014"
 alien_species_cyprus:taxon:9932e82fbeaa93916e78634a5608cace,6VP4X,"Platyobria biemani Burckhardt et al., 2014",scientificName_replaced_by_backbone_name,6VP4X,"Platyobria biemani Burckhardt, Queiroz & Malenovský, 2014"
 alien_species_cyprus:taxon:998a872771c6a9b5ef2bdb6bf0874ae8,7CP5X,"Trialeurodes vaporarium Westwood, 1856",scientificName_replaced_by_backbone_name,7CP5X,"Trialeurodes vaporariorum (Westwood, 1856)"
 alien_species_cyprus:taxon:998a872771c6a9b5ef2bdb6bf0874ae8,7CP5X,"Trialeurodes vaporarium Westwood, 1856",scientificName_replaced_by_backbone_name,7CP5X,"Trialeurodes vaporariorum (Westwood, 1856)"
 alien_species_cyprus:taxon:998cc72862dc35b8a1bfa052db6f3b38,7KC6W,Mentha spicata subsp. spicata L.,scientificName_replaced_by_backbone_name,7KC6W,Mentha spicata subsp. spicata
 alien_species_cyprus:taxon:998cc72862dc35b8a1bfa052db6f3b38,7KC6W,Mentha spicata subsp. spicata L.,scientificName_replaced_by_backbone_name,7KC6W,Mentha spicata subsp. spicata
-alien_species_cyprus:taxon:9ae62b4de95eb639798f671bf889ba77,6HRRJ,Festuca arundinacea Schreb.,merged_with_accepted,6HRRJ,Festuca arundinacea Schreb.
+alien_species_cyprus:taxon:9ae62b4de95eb639798f671bf889ba77,6HRRJ,Festuca arundinacea Schreb.,merged_with_accepted,3VVVJ,Lolium arundinaceum (Schreb.) Darbysh.
 alien_species_cyprus:taxon:9af8c962ff896fe9817ebd0e2c892e5a,6JM8G,Freesia refracta (Jacq.) Ecklon ex Klatt,scientificName_replaced_by_backbone_name,6JM8G,Freesia refracta (Jacq.) Klatt
 alien_species_cyprus:taxon:9b92111c5a2fc6da001e798356e93c74,DRMVM,Chenopodium strictum strictum Roth.,filtered_on_establishmentMeans,DRMVM,Chenopodium strictum subsp. strictum
 alien_species_cyprus:taxon:9ba83009e132c7c70c05d8eb916e9821,4WR9Q,"Septifer cumingii Récluz, 1848",scientificName_replaced_by_backbone_name,4WR9Q,"Septifer cumingii Récluz, 1849"
@@ -543,19 +544,19 @@ alien_species_cyprus:taxon:9ba83009e132c7c70c05d8eb916e9821,4WR9Q,"Septifer cumi
 alien_species_cyprus:taxon:9c198e672330cf4c326d6192c6c5f8d4,3L3ZW,"Hesionura serrata (Hartmann-Schröder, 1960)",filtered_on_establishmentMeans,3L3ZW,"Hesionura serrata (Hartmann-Schröder, 1960)"
 alien_species_cyprus:taxon:9d99a73069743049e869edd9fc1c2de0,6BN9L,"Ctenocephalides canis (Curtis, 1826)",filtered_on_establishmentMeans,6BN9L,"Ctenocephalides canis (Curtis, 1826)"
 alien_species_cyprus:taxon:9eaacf3f18f84089455da54f4e2f809a,F2W4,Antirrhinum majus L.,filtered_on_establishmentMeans,F2W4,Antirrhinum majus L.
-alien_species_cyprus:taxon:9f02f4657620edeb43ae1d1a56b52f25,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)",merged_with_accepted,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)"
-alien_species_cyprus:taxon:9f02f4657620edeb43ae1d1a56b52f25,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)",merged_with_accepted,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)"
+alien_species_cyprus:taxon:9f02f4657620edeb43ae1d1a56b52f25,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)",merged_with_accepted,8PM8K,"Wahlgreniella nervata arbuti (Davidson, 1910)"
+alien_species_cyprus:taxon:9f02f4657620edeb43ae1d1a56b52f25,7FT5W,"Wahlgreniella arbuti (Davidson, 1910)",merged_with_accepted,8PM8K,"Wahlgreniella nervata arbuti (Davidson, 1910)"
 alien_species_cyprus:taxon:9f384c0c585486e50c6949f088b8b160,8PK8,Acacia ligulata Bentham,scientificName_replaced_by_backbone_name,8PK8,Acacia ligulata A.Cunn. ex Benth.
-alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,LG96H,"Aphomia sabella (Hampson, 1901)"
-alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,LG96H,"Aphomia sabella (Hampson, 1901)"
-alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,LG96H,"Aphomia sabella (Hampson, 1901)"
+alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,GFK7,"Arenipses sabella Hampson, 1901"
+alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,GFK7,"Arenipses sabella Hampson, 1901"
+alien_species_cyprus:taxon:9f76a021a247ec1e55978f8ed98aedf4,LG96H,"Aphomia sabella (Hampson, 1901)",merged_with_accepted,GFK7,"Arenipses sabella Hampson, 1901"
 alien_species_cyprus:taxon:a150175237a5e6f3059841d6cc7433f6,5BSG3,"Vulpes vulpes Linnaeus, 1758",scientificName_replaced_by_backbone_name,5BSG3,"Vulpes vulpes (Linnaeus, 1758)"
 alien_species_cyprus:taxon:a1827615a7749b2dae627f97db950168,5KYDJ,Rumex acetosella acetoselloides (Balansa) Nijs.,scientificName_replaced_by_backbone_name,5KYDJ,Rumex acetosella subsp. acetoselloides (Balansa) Den Nijs
 alien_species_cyprus:taxon:a1827615a7749b2dae627f97db950168,5KYDJ,Rumex acetosella acetoselloides (Balansa) Nijs.,scientificName_replaced_by_backbone_name,5KYDJ,Rumex acetosella subsp. acetoselloides (Balansa) Den Nijs
 alien_species_cyprus:taxon:a1827615a7749b2dae627f97db950168,5KYDJ,Rumex acetosella acetoselloides (Balansa) Nijs.,scientificName_replaced_by_backbone_name,5KYDJ,Rumex acetosella subsp. acetoselloides (Balansa) Den Nijs
 alien_species_cyprus:taxon:a2d3fc975c5db4fe39d0a464feb69ee4,LRPYY,Begonia semperflorens-cultorum Hort.,scientificName_replaced_by_backbone_name,LRPYY,Begonia semperflorens-cultorum hort.
 alien_species_cyprus:taxon:a2f2c209c4840e40bba4515936a09103,883X7,"Dacus ciliatus Loew, 1862",scientificName_replaced_by_backbone_name,883X7,"Dacus (Didacus) ciliatus Loew, 1862"
-alien_species_cyprus:taxon:a30805a2e447c2ff19047e4a26a98e0e,P2NFW,"Glyptapanteles subandinus (Blanchard, 1947)",filtered_on_establishmentMeans,P2NFW,"Glyptapanteles subandinus (Blanchard, 1947)"
+alien_species_cyprus:taxon:a30805a2e447c2ff19047e4a26a98e0e,P2NFW,"Glyptapanteles subandinus (Blanchard, 1947)",filtered_on_establishmentMeans,F7ZT,"Apanteles subandinus Blanchard, 1947"
 alien_species_cyprus:taxon:a4b61f9807f75e5447649ab0b57c091c,37SMS,"Drosophila repleta Wollaston, 1858",filtered_on_establishmentMeans,37SMS,"Drosophila (Drosophila) repleta Wollaston, 1858"
 alien_species_cyprus:taxon:a56d1883c87ac7245118ef38f8a3ffdd,5BV3M,Washingtonia filifera (J.A.Linden) H.A.Wendl.,scientificName_replaced_by_backbone_name,5BV3M,Washingtonia filifera (T.Moore & Mast.) H.Wendl. ex de Bary
 alien_species_cyprus:taxon:a56d1883c87ac7245118ef38f8a3ffdd,5BV3M,Washingtonia filifera (J.A.Linden) H.A.Wendl.,scientificName_replaced_by_backbone_name,5BV3M,Washingtonia filifera (T.Moore & Mast.) H.Wendl. ex de Bary
@@ -568,7 +569,7 @@ alien_species_cyprus:taxon:a696662387f93a45e089703f94028228,53GWW,"Supella longi
 alien_species_cyprus:taxon:a696662387f93a45e089703f94028228,53GWW,"Supella longipalpa (Fabricius, 1798)",scientificName_replaced_by_backbone_name,53GWW,"Supella (Supella) longipalpa (Fabricius, 1798)"
 alien_species_cyprus:taxon:a696662387f93a45e089703f94028228,53GWW,"Supella longipalpa (Fabricius, 1798)",scientificName_replaced_by_backbone_name,53GWW,"Supella (Supella) longipalpa (Fabricius, 1798)"
 alien_species_cyprus:taxon:a696662387f93a45e089703f94028228,53GWW,"Supella longipalpa (Fabricius, 1798)",scientificName_replaced_by_backbone_name,53GWW,"Supella (Supella) longipalpa (Fabricius, 1798)"
-alien_species_cyprus:taxon:a700480bae4f33d4cb12db241a93aae2,MCGKH,Callistemon lanceolatus (Sm.) Sweet,merged_with_accepted,MCGKH,Callistemon lanceolatus (Sm.) Sweet
+alien_species_cyprus:taxon:a700480bae4f33d4cb12db241a93aae2,MCGKH,Callistemon lanceolatus (Sm.) Sweet,merged_with_accepted,3Z3QT,Melaleuca citrina (Curtis) Dum.Cours.
 alien_species_cyprus:taxon:a8fed39c49f021a699a34cc535a9dd93,775F6,Persicaria maculosa S.F.Gray,scientificName_replaced_by_backbone_name,775F6,Persicaria maculosa Gray
 alien_species_cyprus:taxon:a916916ae5d50b328901c1e02a9dd2a4,3DSL4,Faidherbia albida (Delile) A.Cheval.,scientificName_replaced_by_backbone_name,3DSL4,Faidherbia albida (Delile) A.Chev.
 alien_species_cyprus:taxon:a9654c96376a6c04f6c34e1d78b982b5,3V3XK,"Linognathus stenopsis (Burmeister, 1838)",filtered_on_establishmentMeans,3V3XK,"Linognathus stenopsis (Burmeister, 1838)"
@@ -579,40 +580,40 @@ alien_species_cyprus:taxon:a9d1f3896b4a1c1efa9ad4eff1c022d0,52JPD,"Sticteulima l
 alien_species_cyprus:taxon:a9d1f3896b4a1c1efa9ad4eff1c022d0,52JPD,"Sticteulima lentiginosa (A.Adams, 1861)",scientificName_replaced_by_backbone_name,52JPD,"Sticteulima lentiginosa (A. Adams, 1861)"
 alien_species_cyprus:taxon:aa1d22ceb835c031cf43ce5205e406f4,3JPNV,"Haplothrips gowdeyi (Franklin, 1908)",scientificName_replaced_by_backbone_name,3JPNV,"Haplothrips (Haplothrips) gowdeyi (Franklin, 1908)"
 alien_species_cyprus:taxon:aa1d22ceb835c031cf43ce5205e406f4,3JPNV,"Haplothrips gowdeyi (Franklin, 1908)",scientificName_replaced_by_backbone_name,3JPNV,"Haplothrips (Haplothrips) gowdeyi (Franklin, 1908)"
-alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)"
-alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)"
-alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)"
+alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,53DZ2,"Succinea putris (Linnaeus, 1758)"
+alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,53DZ2,"Succinea putris (Linnaeus, 1758)"
+alien_species_cyprus:taxon:ab1314a6ac77a075fff0001c0e167859,7T9GL,"Succinea (Succinea) putris (Linnaeus, 1758)",merged_with_accepted,53DZ2,"Succinea putris (Linnaeus, 1758)"
 alien_species_cyprus:taxon:ac0d72bdcd156d81fb485e9af95ff6d6,6B2F4,"Corcyra cephalonica (Stainton, 1866)",filtered_on_establishmentMeans,6B2F4,"Corcyra cephalonica (Stainton, 1866)"
 alien_species_cyprus:taxon:ac88b1e04442ff82308e11b5b9122a63,NDJC9,"Dermestes ater DeGeer, 1774",filtered_on_establishmentMeans,NDJC9,"Dermestes ater DeGeer, 1774"
 alien_species_cyprus:taxon:ac88b1e04442ff82308e11b5b9122a63,NDJC9,"Dermestes ater DeGeer, 1774",filtered_on_establishmentMeans,NDJC9,"Dermestes ater DeGeer, 1774"
 alien_species_cyprus:taxon:ac8da9449ee2a87532d462e1ce1efdb3,7G2VS,"Vespula germanica (Fabricius, 1793)",filtered_on_establishmentMeans,7G2VS,"Vespula germanica (Fabricius, 1793)"
 alien_species_cyprus:taxon:ad3b11d2bcc1caafeca0b9feeba57575,54VX8,Taraxacum officinale Weber ex Wigg.,scientificName_replaced_by_backbone_name,54VX8,Taraxacum officinale Weber ex F.H.Wigg.
 alien_species_cyprus:taxon:ad3b11d2bcc1caafeca0b9feeba57575,54VX8,Taraxacum officinale Weber ex Wigg.,scientificName_replaced_by_backbone_name,54VX8,Taraxacum officinale Weber ex F.H.Wigg.
-alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,4SBZS,"Rhizobium radiobacter (Beijerinck & van Delden, 1902) Young et al. 2001"
-alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,4SBZS,"Rhizobium radiobacter (Beijerinck & van Delden, 1902) Young et al. 2001"
-alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,4SBZS,"Rhizobium radiobacter (Beijerinck & van Delden, 1902) Young et al. 2001"
-alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,4SBZS,"Rhizobium radiobacter (Beijerinck & van Delden, 1902) Young et al. 2001"
-alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,4SBZS,"Rhizobium radiobacter (Beijerinck & van Delden, 1902) Young et al. 2001"
+alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,CRGHV,"Agrobacterium radiobacter (Beijerinck & van Delden, 1902) Conn 1942 (Approved Lists 1980)"
+alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,CRGHV,"Agrobacterium radiobacter (Beijerinck & van Delden, 1902) Conn 1942 (Approved Lists 1980)"
+alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,CRGHV,"Agrobacterium radiobacter (Beijerinck & van Delden, 1902) Conn 1942 (Approved Lists 1980)"
+alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,CRGHV,"Agrobacterium radiobacter (Beijerinck & van Delden, 1902) Conn 1942 (Approved Lists 1980)"
+alien_species_cyprus:taxon:adb18462984196958770503f1d7f7fff,4SBZS,Rhizobium radiobacter (Beijerinck & van Delden 1902) Young et al. 2001,merged_with_accepted,CRGHV,"Agrobacterium radiobacter (Beijerinck & van Delden, 1902) Conn 1942 (Approved Lists 1980)"
 alien_species_cyprus:taxon:adf68ed5b728dc71a056cb4184ca68a1,3ZXTD,Mesanthura romulea,filtered_on_establishmentMeans,3ZXTD,"Mesanthura romulea Poore & Lew Ton, 1986"
 alien_species_cyprus:taxon:aeb10495b1cc9510d6d636d7a9b54f9e,,Solenopsis sp_CYP139,not_matched_with_COL,,
 alien_species_cyprus:taxon:aeb10495b1cc9510d6d636d7a9b54f9e,,Solenopsis sp_CYP139,not_matched_with_COL,,
 alien_species_cyprus:taxon:aeb10495b1cc9510d6d636d7a9b54f9e,,Solenopsis sp_CYP139,not_matched_with_COL,,
 alien_species_cyprus:taxon:aee29bff52b8481e2b534c3d24b03efc,THFJG,"Tenebroides mauritanicus (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,THFJG,Tenebroides mauritanicus (Linnaeus)
 alien_species_cyprus:taxon:aee29bff52b8481e2b534c3d24b03efc,THFJG,"Tenebroides mauritanicus (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,THFJG,Tenebroides mauritanicus (Linnaeus)
-alien_species_cyprus:taxon:af08a510e48ef787cd09f22a4f6b81db,N3CRR,"Dichelia cedricola (Diakonoff, 1974)",filtered_on_establishmentMeans,N3CRR,"Dichelia cedricola (Diakonoff, 1974)"
-alien_species_cyprus:taxon:af08a510e48ef787cd09f22a4f6b81db,N3CRR,"Dichelia cedricola (Diakonoff, 1974)",filtered_on_establishmentMeans,N3CRR,"Dichelia cedricola (Diakonoff, 1974)"
+alien_species_cyprus:taxon:af08a510e48ef787cd09f22a4f6b81db,N3CRR,"Dichelia cedricola (Diakonoff, 1974)",filtered_on_establishmentMeans,98GR2,"Syndemis cedricola (Diakonoff, 1974)"
+alien_species_cyprus:taxon:af08a510e48ef787cd09f22a4f6b81db,N3CRR,"Dichelia cedricola (Diakonoff, 1974)",filtered_on_establishmentMeans,98GR2,"Syndemis cedricola (Diakonoff, 1974)"
 alien_species_cyprus:taxon:af180605401e93ba92caf22e6022d6cb,HBBS,Asparagus asparagoides (L.) Druce,scientificName_replaced_by_backbone_name,HBBS,Asparagus asparagoides (L.) Knuth
 alien_species_cyprus:taxon:afcaa085f472f0af3882836bc12f9138,6QJRL,Liquidambar styraciflua L.,filtered_on_establishmentMeans,6QJRL,Liquidambar styraciflua L.
-alien_species_cyprus:taxon:b0cbae20f5a67420d7173d263948a3f8,C6VTF,Cupressus macrocarpa Hartw. ex Gordon,merged_with_accepted,C6VTF,Cupressus macrocarpa Hartw.
+alien_species_cyprus:taxon:b0cbae20f5a67420d7173d263948a3f8,C6VTF,Cupressus macrocarpa Hartw. ex Gordon,merged_with_accepted,3L5D5,Hesperocyparis macrocarpa (Hartw.) Bartel
 alien_species_cyprus:taxon:b12fd764ce2ba94aef0fd9ee284c9f35,LNL53,"Attagenus unicolor Brahm, 1791",filtered_on_establishmentMeans,LNL53,"Attagenus unicolor (Brahm, 1790)"
 alien_species_cyprus:taxon:b12fd764ce2ba94aef0fd9ee284c9f35,LNL53,"Attagenus unicolor Brahm, 1791",filtered_on_establishmentMeans,LNL53,"Attagenus unicolor (Brahm, 1790)"
 alien_species_cyprus:taxon:b2c568ed80e068663382f1a64af8e14a,68ZXN,"Carassius auratus (Linnaeus, 1758)",filtered_on_establishmentMeans,68ZXN,"Carassius auratus (Linnaeus, 1758)"
-alien_species_cyprus:taxon:b367fdf166874416658561cbbb1088c5,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854",merged_with_accepted,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854"
-alien_species_cyprus:taxon:b367fdf166874416658561cbbb1088c5,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854",merged_with_accepted,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854"
+alien_species_cyprus:taxon:b367fdf166874416658561cbbb1088c5,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854",merged_with_accepted,KZNXC,"Aphis (Aphis) craccivora craccivora Koch, 1854"
+alien_species_cyprus:taxon:b367fdf166874416658561cbbb1088c5,8P4YD,"Aphis (Pergandeida) craccivora Koch, 1854",merged_with_accepted,KZNXC,"Aphis (Aphis) craccivora craccivora Koch, 1854"
 alien_species_cyprus:taxon:b45a50690622b88c1300d87d013694c3,6YMS7,"Sigambra parva (Day, 1963)",filtered_on_establishmentMeans,6YMS7,"Sigambra parva (Day, 1963)"
-alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,3QL6W,"Janetiella siskiyou Felt, 1917"
-alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,3QL6W,"Janetiella siskiyou Felt, 1917"
-alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,3QL6W,"Janetiella siskiyou Felt, 1917"
+alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,8BPR9,"Cupressatia siskiyou (Felt, 1917)"
+alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,8BPR9,"Cupressatia siskiyou (Felt, 1917)"
+alien_species_cyprus:taxon:b4ac5e7c048793cb1bea4967d75b89d1,3QL6W,"Janetiella siskiyou Felt, 1917",merged_with_accepted,8BPR9,"Cupressatia siskiyou (Felt, 1917)"
 alien_species_cyprus:taxon:b4fc802f43e41325fdec7ac51aad3b16,7D823,"Trogium pulsatorium (Linnaeus, 1758)",filtered_on_establishmentMeans,7D823,"Trogium pulsatorium (Linnaeus, 1758)"
 alien_species_cyprus:taxon:b4fc802f43e41325fdec7ac51aad3b16,7D823,"Trogium pulsatorium (Linnaeus, 1758)",filtered_on_establishmentMeans,7D823,"Trogium pulsatorium (Linnaeus, 1758)"
 alien_species_cyprus:taxon:b555d464dc6c14a8e260c08f7cafaad0,64XR5,Aeonium arboreum (L.) Webb & Berth.,scientificName_replaced_by_backbone_name,64XR5,Aeonium arboreum (L.) Webb & Berthel.
@@ -633,7 +634,7 @@ alien_species_cyprus:taxon:bb003479bb89d0a51a63ddced6ec9029,6CB22,"Dama mesopota
 alien_species_cyprus:taxon:bb5e9e42ae176dec31894b2025c9111d,733PH,"Macrosiphum rosae (Linnaeus, 1758)",filtered_on_establishmentMeans,733PH,"Macrosiphum (Macrosiphum) rosae (Linnaeus, 1758)"
 alien_species_cyprus:taxon:bb5e9e42ae176dec31894b2025c9111d,733PH,"Macrosiphum rosae (Linnaeus, 1758)",filtered_on_establishmentMeans,733PH,"Macrosiphum (Macrosiphum) rosae (Linnaeus, 1758)"
 alien_species_cyprus:taxon:bb72164cfd5e148cd15ee08b31f543ad,C6VX4,Cupressus torulosa D.Don,scientificName_replaced_by_backbone_name,C6VX4,Cupressus torulosa D.Don ex Lamb.
-alien_species_cyprus:taxon:bc0469fbffbef0495b30fd767484739a,XV6K,Consolida ajacis (L.) Schur,merged_with_accepted,XV6K,Consolida ajacis (L.) Schur
+alien_species_cyprus:taxon:bc0469fbffbef0495b30fd767484739a,XV6K,Consolida ajacis (L.) Schur,merged_with_accepted,34HZZ,Delphinium ajacis L.
 alien_species_cyprus:taxon:bc33a765a23154d2ca08ea6b0e8818cb,3YPHD,"Mediomastus capensis Day, 1961",filtered_on_establishmentMeans,3YPHD,"Mediomastus capensis Day, 1961"
 alien_species_cyprus:taxon:bc42037d65926b03a40f4abb1bf4bb28,4FWMN,"Phasianus colchicus Linnaeus, 1758",filtered_on_establishmentMeans,4FWMN,"Phasianus colchicus Linnaeus, 1758"
 alien_species_cyprus:taxon:bc9ad9bccdbf33d89c69806c2644dcf2,32WY2,"Cycloscala hyalina (G.B.Sowerby II, 1844)",scientificName_replaced_by_backbone_name,32WY2,"Cycloscala hyalina (G. B. Sowerby II, 1844)"
@@ -654,23 +655,23 @@ alien_species_cyprus:taxon:be8fb1a04d5e84d9791c447b92ae093f,58YGZ,Tripleurosperm
 alien_species_cyprus:taxon:bea5a6d6b1ac732e25623752760b0538,LQ348,"Asparagopsis armata Harvey, 1855",scientificName_replaced_by_backbone_name,LQ348,Asparagopsis armata Harv.
 alien_species_cyprus:taxon:bea5a6d6b1ac732e25623752760b0538,LQ348,"Asparagopsis armata Harvey, 1855",scientificName_replaced_by_backbone_name,LQ348,Asparagopsis armata Harv.
 alien_species_cyprus:taxon:bed31d4825f5cb8b15477bd543a0d136,3QJKZ,"Jacobiasca libyca (Bergevin & Zanon, 1922)",filtered_on_establishmentMeans,3QJKZ,"Jacobiasca lybica (Bergevin, 1922)"
-alien_species_cyprus:taxon:bf4cbad90dbb0b951f17b95fbb49af2b,D2K5N,Caulerpa chemnitzia (Esper) J.V.Lamour.,filtered_on_establishmentMeans,D2K5N,Caulerpa chemnitzia
+alien_species_cyprus:taxon:bf4cbad90dbb0b951f17b95fbb49af2b,D2K5N,Caulerpa chemnitzia (Esper) J.V.Lamour.,filtered_on_establishmentMeans,D2K5M,Caulerpa racemosa var. chemnitzia
 alien_species_cyprus:taxon:c02cf286f65eab38fe3ff48ac4ead4df,8HGBT,"Cicadulina bipunuctata (Melichar, 1904)",filtered_on_establishmentMeans,8HGBT,"Cicadulina China, 1926"
-alien_species_cyprus:taxon:c07ba386d22c72bbd2d854c7c83e3647,N9GHW,Cupressus lusitanica Mill.,merged_with_accepted,N9GHW,Cupressus lusitanica Mill.
+alien_species_cyprus:taxon:c07ba386d22c72bbd2d854c7c83e3647,N9GHW,Cupressus lusitanica Mill.,merged_with_accepted,3L5D3,Hesperocyparis lusitanica (Mill.) Bartel
 alien_species_cyprus:taxon:c0881a2ecbd6494c1a97da9e7e85432c,46RB2,"Neopseudocapitella brasiliensis Rullier & Amoureux, 1979",filtered_on_establishmentMeans,46RB2,"Neopseudocapitella brasiliensis Rullier & Amoureux, 1979"
 alien_species_cyprus:taxon:c09e56deb91431f55577274bc8f29531,4RSXP,Reseda phyteuma L.,filtered_on_establishmentMeans,4RSXP,Reseda phyteuma L.
 alien_species_cyprus:taxon:c09e56deb91431f55577274bc8f29531,4RSXP,Reseda phyteuma L.,filtered_on_establishmentMeans,4RSXP,Reseda phyteuma L.
 alien_species_cyprus:taxon:c0c55fbb4ff345e3e5dd6fe2e56fbaa4,NDJGQ,"Dermestes frischi Kugelann, 1792",filtered_on_establishmentMeans,NDJGQ,"Dermestes frischii Kugelann, 1792"
 alien_species_cyprus:taxon:c1c7392f702451434d918ad0d8c7e4e2,6PHJ7,"Leptopsylla segnis (Schönherr, 1811)",filtered_on_establishmentMeans,6PHJ7,"Leptopsylla segnis (Schönherr, 1811)"
-alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,QXZJY,"Metaxia bacillum (Issel, 1869)"
-alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,QXZJY,"Metaxia bacillum (Issel, 1869)"
-alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,QXZJY,"Metaxia bacillum (Issel, 1869)"
-alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,QXZJY,"Metaxia bacillum (Issel, 1869)"
+alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,8YP9Z,"†Teleostoma bacillum (Lamarck, 1804)"
+alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,8YP9Z,"†Teleostoma bacillum (Lamarck, 1804)"
+alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,8YP9Z,"†Teleostoma bacillum (Lamarck, 1804)"
+alien_species_cyprus:taxon:c322ba39a0cb2f7581315f6913affbaf,QXZJY,"Metaxia bacillum (Issel, 1869)",merged_with_accepted,8YP9Z,"†Teleostoma bacillum (Lamarck, 1804)"
 alien_species_cyprus:taxon:c33257d5d5efa7bca9d1de2f62d90f07,5VLPG,"Aphis spiraecola Patch, 1914",scientificName_replaced_by_backbone_name,5VLPG,"Aphis (Aphis) spiraecola Patch, 1914"
 alien_species_cyprus:taxon:c33257d5d5efa7bca9d1de2f62d90f07,5VLPG,"Aphis spiraecola Patch, 1914",scientificName_replaced_by_backbone_name,5VLPG,"Aphis (Aphis) spiraecola Patch, 1914"
-alien_species_cyprus:taxon:c35c7bb9d582fe70bc6c5b615773dc97,NX9BB,"Gallus gallus domesticus (Linnaeus, 1758)",merged_with_accepted,NX9BB,"Gallus gallus domesticus (Linnaeus, 1758)"
+alien_species_cyprus:taxon:c35c7bb9d582fe70bc6c5b615773dc97,NX9BB,"Gallus gallus domesticus (Linnaeus, 1758)",merged_with_accepted,3F72J,"Gallus gallus (Linnaeus, 1758)"
 alien_species_cyprus:taxon:c3bc8f28bd1e88585010fd73c98d11e6,64MMY,"Acomys nesiotes Bate, 1903",filtered_on_establishmentMeans,64MMY,"Acomys (Acomys) nesiotes Bate, 1903"
-alien_species_cyprus:taxon:c3cf72c391469ef60c070741102d7ba9,B3GJW,Cynara scolymus L.,merged_with_accepted,B3GJW,Cynara scolymus L.
+alien_species_cyprus:taxon:c3cf72c391469ef60c070741102d7ba9,B3GJW,Cynara scolymus L.,merged_with_accepted,9BBBS,Cynara cardunculus var. hortensis (Mill.) Brot.
 alien_species_cyprus:taxon:c3d8c08c500d6ab3b616268fed638809,3X842,"Macrophomina phaseolina (Tassi) Goid., 1947",scientificName_replaced_by_backbone_name,3X842,Macrophomina phaseolina (Tassi) Goid.
 alien_species_cyprus:taxon:c4672c1041db1755ff21d5fe90500aee,4F9TP,Persicaria lapathifolia subsp. lanigera (R.Br.) Chantar. & Tubtimtong,filtered_on_establishmentMeans,4F9TP,Persicaria lapathifolia (L.) Gray
 alien_species_cyprus:taxon:c4a66f70ea36f2d432b83eaf50081ea6,PPCJ9,"Hyalomma marginatum C.L.Koch, 1844",scientificName_replaced_by_backbone_name,PPCJ9,"Hyalomma marginatum Koch, 1844"
@@ -695,10 +696,10 @@ alien_species_cyprus:taxon:ca7895d2b7464648180e6eb405b5b938,3X9R4,"Macrosiphonie
 alien_species_cyprus:taxon:ca7895d2b7464648180e6eb405b5b938,3X9R4,"Macrosiphoniella sanborni (Gillette, 1908)",scientificName_replaced_by_backbone_name,3X9R4,"Macrosiphoniella (Macrosiphoniella) sanborni (Gillette, 1908)"
 alien_species_cyprus:taxon:cac2690ff85bb06c13e2532c6a565a00,DRGD8,"Serinus canaria domestica (Linnaeus, 1758)",scientificName_replaced_by_backbone_name,DRGD8,Serinus canaria domestica
 alien_species_cyprus:taxon:caccc285352f1c8aab1204693551885c,552D8,"Taylorilygus apicalis (Fieber, 1861)",filtered_on_establishmentMeans,552D8,"Taylorilygus apicalis (Fieber, 1861)"
-alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,5B2JH,Verbena aristigera S.Moore
-alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,5B2JH,Verbena aristigera S.Moore
-alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,5B2JH,Verbena aristigera S.Moore
-alien_species_cyprus:taxon:cb4ef01c457a8a38667a656f65d7ca36,QHVS9,Medicago sativa subsp. varia (Martyn) Arcang.,merged_with_accepted,QHVS9,Medicago sativa subsp. varia (Martyn) Arcang.
+alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,6KGWY,Glandularia aristigera (S.Moore) Tronc.
+alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,6KGWY,Glandularia aristigera (S.Moore) Tronc.
+alien_species_cyprus:taxon:cb0c024af83473c3633b3dcbc635cfc2,5B2JH,Verbena aristigera S.Moore,merged_with_accepted,6KGWY,Glandularia aristigera (S.Moore) Tronc.
+alien_species_cyprus:taxon:cb4ef01c457a8a38667a656f65d7ca36,QHVS9,Medicago sativa subsp. varia (Martyn) Arcang.,merged_with_accepted,3YNQS,Medicago × varia Martyn
 alien_species_cyprus:taxon:cc10c4c0051298bb7b7c71924a1bd221,52F5P,Sternbergia lutea (L.) Ker-Gawler ex Spreng.,scientificName_replaced_by_backbone_name,52F5P,Sternbergia lutea (L.) Ker Gawl. ex Spreng.
 alien_species_cyprus:taxon:cd93ad951c9185a1a0d716dface291b5,3VB7Y,"Liposcelis corrodens (Heymons, 1909)",filtered_on_establishmentMeans,3VB7Y,"Liposcelis corrodens (Heymons, 1909)"
 alien_species_cyprus:taxon:cd93ad951c9185a1a0d716dface291b5,3VB7Y,"Liposcelis corrodens (Heymons, 1909)",filtered_on_establishmentMeans,3VB7Y,"Liposcelis corrodens (Heymons, 1909)"
@@ -715,7 +716,7 @@ alien_species_cyprus:taxon:d2077d057d7cf438cd3867dd9dcf2896,8G9TF,"Heterodera la
 alien_species_cyprus:taxon:d2077d057d7cf438cd3867dd9dcf2896,8G9TF,"Heterodera latipons Franklin, 1969",filtered_on_establishmentMeans,8G9TF,"Heterodera latipons Franklin, 1969"
 alien_species_cyprus:taxon:d2e2f6946692eaf8ee0efcdc3b62dcda,945LQ,"Mythimna unipuncta (Haworth, 1809)",scientificName_replaced_by_backbone_name,945LQ,"Mythimna (Pseudaletia) unipuncta (Haworth, 1809)"
 alien_species_cyprus:taxon:d2e2f6946692eaf8ee0efcdc3b62dcda,945LQ,"Mythimna unipuncta (Haworth, 1809)",scientificName_replaced_by_backbone_name,945LQ,"Mythimna (Pseudaletia) unipuncta (Haworth, 1809)"
-alien_species_cyprus:taxon:d2e4bed506beb0d797bf9f928e8f5f31,VLQX9,Cassia artemisioides DC.,merged_with_accepted,VLQX9,Cassia artemisioides Gaudich. ex DC.
+alien_species_cyprus:taxon:d2e4bed506beb0d797bf9f928e8f5f31,VLQX9,Cassia artemisioides DC.,merged_with_accepted,9DM2K,Senna artemisioides (Gaudich. ex DC.) Randell
 alien_species_cyprus:taxon:d34c5306ae0292e37f035dd46db62712,7WCKZ,"Phascolion convestitum Sluiter, 1902",scientificName_replaced_by_backbone_name,7WCKZ,"Phascolion (Isomya) convestitum Sluiter, 1902"
 alien_species_cyprus:taxon:d34c5306ae0292e37f035dd46db62712,7WCKZ,"Phascolion convestitum Sluiter, 1902",scientificName_replaced_by_backbone_name,7WCKZ,"Phascolion (Isomya) convestitum Sluiter, 1902"
 alien_species_cyprus:taxon:d4c55923f27fe66b45b3d81496616aa9,4XTR5,"Sitophilus sculpturatus (Gyllenhal, 1838)",scientificName_replaced_by_backbone_name,4XTR5,"Sitophilus sculpturatus Gyllenhal, 1838"
@@ -723,9 +724,9 @@ alien_species_cyprus:taxon:d529b6ab21d131d99737ace91d5b92a1,D626,"Amphistegina l
 alien_species_cyprus:taxon:d529b6ab21d131d99737ace91d5b92a1,D626,"Amphistegina lobifera Larsen, 1976",filtered_on_establishmentMeans,D626,"Amphistegina lobifera Larsen, 1976"
 alien_species_cyprus:taxon:d529b6ab21d131d99737ace91d5b92a1,D626,"Amphistegina lobifera Larsen, 1976",filtered_on_establishmentMeans,D626,"Amphistegina lobifera Larsen, 1976"
 alien_species_cyprus:taxon:d5300bb7a57ef683c133942e07f30ab1,PJ249,Hypnea spinella (C.Agardh) Kütz.,scientificName_replaced_by_backbone_name,PJ249,Hypnea spinella (C. Agardh) Kuetzing
-alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,VMMJ,Citrus tristeza virus
-alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,VMMJ,Citrus tristeza virus
-alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,VMMJ,Citrus tristeza virus
+alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,KSQTV,Closterovirus tristezae
+alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,KSQTV,Closterovirus tristezae
+alien_species_cyprus:taxon:d59fed046e9e99fb2745137ec8ade53e,VMMJ,Citrus tristeza virus,merged_with_accepted,KSQTV,Closterovirus tristezae
 alien_species_cyprus:taxon:d620e4882cd37a32a1b132903f347dce,6GL5D,"Eriborus trochanteratus (Morley, 1913)",filtered_on_establishmentMeans,6GL5D,"Eriborus trochanteratus (Morley, 1913)"
 alien_species_cyprus:taxon:d801aeaa85cd375cde8f0843cb7d37a4,3VB7Q,"Liposcelis brunnea Motschulsky, 1852",filtered_on_establishmentMeans,3VB7Q,"Liposcelis brunnea Motschulsky, 1852"
 alien_species_cyprus:taxon:d801aeaa85cd375cde8f0843cb7d37a4,3VB7Q,"Liposcelis brunnea Motschulsky, 1852",filtered_on_establishmentMeans,3VB7Q,"Liposcelis brunnea Motschulsky, 1852"
@@ -734,12 +735,12 @@ alien_species_cyprus:taxon:d8bc21210e5e36023361c156a4003e1a,89W72,"Aedes aegypti
 alien_species_cyprus:taxon:d8bc21210e5e36023361c156a4003e1a,89W72,"Aedes aegypti Linnaeus, 1762",scientificName_replaced_by_backbone_name,89W72,"Aedes (Stegomyia) aegypti (Linnaeus, 1762)"
 alien_species_cyprus:taxon:d8bc21210e5e36023361c156a4003e1a,89W72,"Aedes aegypti Linnaeus, 1762",scientificName_replaced_by_backbone_name,89W72,"Aedes (Stegomyia) aegypti (Linnaeus, 1762)"
 alien_species_cyprus:taxon:d9e3145196a01afa17e7719f97619245,69XPN,Chlorophyllum molybdites (G.Mey.) Massee,filtered_on_establishmentMeans,69XPN,Chlorophyllum molybdites (G. Mey.) Massee
-alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,C27JN,"Myiopardalis Bezzi, 1910"
-alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,C27JN,"Myiopardalis Bezzi, 1910"
-alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,C27JN,"Myiopardalis Bezzi, 1910"
-alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,45KRV,"Naineris setosa (Verrill, 1900)"
-alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,45KRV,"Naineris setosa (Verrill, 1900)"
-alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,45KRV,"Naineris setosa (Verrill, 1900)"
+alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,BY8XY,"Carpomya Costa, 1854"
+alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,BY8XY,"Carpomya Costa, 1854"
+alien_species_cyprus:taxon:da1f6c3da0c92b706cb99fd19e38a182,C27JN,"Myiopardalis pardalina (Bigot, 1891)",merged_with_accepted,BY8XY,"Carpomya Costa, 1854"
+alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,V9TVQ,"Theodisca (Unitheodisca) setosa (Verrill, 1900)"
+alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,V9TVQ,"Theodisca (Unitheodisca) setosa (Verrill, 1900)"
+alien_species_cyprus:taxon:dab47041a81f5dfb699f75b4e4d581ed,45KRV,"Naineris setosa (Verrill, 1900)",merged_with_accepted,V9TVQ,"Theodisca (Unitheodisca) setosa (Verrill, 1900)"
 alien_species_cyprus:taxon:dc762564682c47f2847d24a57ce367ff,8BXJH,"Drosophila suzukii (Matsamura, 1931)",filtered_on_establishmentMeans,8BXJH,"Drosophila (Sophophora) suzukii (Matsumura, 1931)"
 alien_species_cyprus:taxon:dd12f92c98e33b0377fd5e85b78e0623,VK8LK,Malus domestica Borkh.,scientificName_replaced_by_backbone_name,VK8LK,Malus domestica (Suckow) Borkh.
 alien_species_cyprus:taxon:ddb63b01f49685cf869596d5958e7ff0,VM3KS,Cedrus atlantica (Endl.) Manetti ex Carriere,scientificName_replaced_by_backbone_name,VM3KS,Cedrus atlantica (Endl.) G.Manetti ex Carrière
@@ -751,8 +752,8 @@ alien_species_cyprus:taxon:de34ade94688e99d8da6fb89ed5c826f,CJ94,"Amathia vertic
 alien_species_cyprus:taxon:e0249ae986bd41b341de4127fb752ddd,6CWZ5,Diospyros kaki L.f.,scientificName_replaced_by_backbone_name,6CWZ5,Diospyros kaki L.fil.
 alien_species_cyprus:taxon:e0249ae986bd41b341de4127fb752ddd,6CWZ5,Diospyros kaki L.f.,scientificName_replaced_by_backbone_name,6CWZ5,Diospyros kaki L.fil.
 alien_species_cyprus:taxon:e0249ae986bd41b341de4127fb752ddd,6CWZ5,Diospyros kaki L.f.,scientificName_replaced_by_backbone_name,6CWZ5,Diospyros kaki L.fil.
-alien_species_cyprus:taxon:e117e8fc5b1674ae84fdf1b18a4af71e,7CFW6,Tobacco etch virus,merged_with_accepted,7CFW6,Tobacco etch virus
-alien_species_cyprus:taxon:e117e8fc5b1674ae84fdf1b18a4af71e,7CFW6,Tobacco etch virus,merged_with_accepted,7CFW6,Tobacco etch virus
+alien_species_cyprus:taxon:e117e8fc5b1674ae84fdf1b18a4af71e,7CFW6,Tobacco etch virus,merged_with_accepted,KTGLH,Potyvirus nicotianainsculpentis
+alien_species_cyprus:taxon:e117e8fc5b1674ae84fdf1b18a4af71e,7CFW6,Tobacco etch virus,merged_with_accepted,KTGLH,Potyvirus nicotianainsculpentis
 alien_species_cyprus:taxon:e17f846adc98643bcc65422551b0eb3f,679VM,Anredera cordifolia (Ten.) Steenis,filtered_on_establishmentMeans,679VM,Anredera cordifolia (Ten.) Steenis
 alien_species_cyprus:taxon:e21b5ce41cdeb6dbfdb0e5539ae72e79,69CZW,Cascabela thevetia (L.) H.Lippold,scientificName_replaced_by_backbone_name,69CZW,Cascabela thevetia (L.) Lippold
 alien_species_cyprus:taxon:e21b5ce41cdeb6dbfdb0e5539ae72e79,69CZW,Cascabela thevetia (L.) H.Lippold,scientificName_replaced_by_backbone_name,69CZW,Cascabela thevetia (L.) Lippold
@@ -761,10 +762,10 @@ alien_species_cyprus:taxon:e25fd402b97458813ed96b5d7f2f98de,6MGFP,"Hyalomma aegy
 alien_species_cyprus:taxon:e36dd701a85eecc0fa575bc371df7c1f,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2023",scientificName_replaced_by_backbone_name,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2024"
 alien_species_cyprus:taxon:e36dd701a85eecc0fa575bc371df7c1f,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2023",scientificName_replaced_by_backbone_name,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2024"
 alien_species_cyprus:taxon:e36dd701a85eecc0fa575bc371df7c1f,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2023",scientificName_replaced_by_backbone_name,CBJL6,"Ormyrus microcarpae Askew & Koutsoukos, 2024"
-alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,SSZ6B,"Shelfordella lateralis (Walker, 1868)"
-alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,SSZ6B,"Shelfordella lateralis (Walker, 1868)"
-alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,SSZ6B,"Shelfordella lateralis (Walker, 1868)"
-alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,SSZ6B,"Shelfordella lateralis (Walker, 1868)"
+alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,RFV5P,"Periplaneta lateralis Walker, 1868"
+alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,RFV5P,"Periplaneta lateralis Walker, 1868"
+alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,RFV5P,"Periplaneta lateralis Walker, 1868"
+alien_species_cyprus:taxon:e37066b84bfc7a62bc5f220568aa57ba,SSZ6B,"Shelfordella lateralis (Walker, 1868)",merged_with_accepted,RFV5P,"Periplaneta lateralis Walker, 1868"
 alien_species_cyprus:taxon:e4ae361c267625634464268d0fe43240,6RMT2,"Mnemiopsis leidyi A.Agassiz, 1865",scientificName_replaced_by_backbone_name,6RMT2,"Mnemiopsis leidyi A. Agassiz, 1865"
 alien_species_cyprus:taxon:e4ae361c267625634464268d0fe43240,6RMT2,"Mnemiopsis leidyi A.Agassiz, 1865",scientificName_replaced_by_backbone_name,6RMT2,"Mnemiopsis leidyi A. Agassiz, 1865"
 alien_species_cyprus:taxon:e4bf2ef7f989b1cd25e0ee92f5ede062,572H6,"Tinea murariella Staudinger, 1859",filtered_on_establishmentMeans,572H6,"Tinea murariella Staudinger, 1859"
@@ -779,7 +780,7 @@ alien_species_cyprus:taxon:e6abc2b46a5dbdcd0a013e670eef00b4,7YK49,Ophrys reinhol
 alien_species_cyprus:taxon:e725d9ceb2b602aaaf5f30905a83d05f,4XM4N,"Sinoxylon perforans Schrank, 1789",scientificName_replaced_by_backbone_name,4XM4N,"Sinoxylon perforans (Schrank, 1789)"
 alien_species_cyprus:taxon:e75e7ca9ac63caa16a40aa2d10b931cf,SMBHG,"Ptinus latro Fabricius, 1775",filtered_on_establishmentMeans,SMBHG,"Ptinus latro Fabricius, 1775"
 alien_species_cyprus:taxon:e77f2ed2ad10d1df3d743fed0be6a951,5C2KB,Withania somnifera (L.) Dunal,filtered_on_establishmentMeans,5C2KB,Withania somnifera (L.) Dunal
-alien_species_cyprus:taxon:e79379ea631db3f7fc0c3102efe8e62a,5KGQL,Pisum sativum sativum L.,merged_with_accepted,5KGQL,Pisum sativum subsp. sativum
+alien_species_cyprus:taxon:e79379ea631db3f7fc0c3102efe8e62a,5KGQL,Pisum sativum sativum L.,merged_with_accepted,3SKYG,Lathyrus oleraceus Lam.
 alien_species_cyprus:taxon:e7f9511723835d57b72d4679ad8afe09,6YMB6,Setaria verticillata (L.) P.Beauv.,filtered_on_establishmentMeans,6YMB6,Setaria verticillata (L.) P.Beauv.
 alien_species_cyprus:taxon:e7f9511723835d57b72d4679ad8afe09,6YMB6,Setaria verticillata (L.) P.Beauv.,filtered_on_establishmentMeans,6YMB6,Setaria verticillata (L.) P.Beauv.
 alien_species_cyprus:taxon:e807a8dce4a43813db48c1566c1bd0e6,32ZQB,"Cygnus olor (Gmelin, 1789)",filtered_on_establishmentMeans,32ZQB,"Cygnus olor (J. F. Gmelin, 1789)"
@@ -791,6 +792,7 @@ alien_species_cyprus:taxon:ea3b4d96ab16c41a3633cd5d558926c7,344WW,Daphne oleoide
 alien_species_cyprus:taxon:ea53459c1f39666102d74bfd7b3e49cb,4ZMPJ,"Steatoda grossa (C.L.Koch, 1838)",filtered_on_establishmentMeans,4ZMPJ,"Steatoda grossa (C. L. Koch, 1838)"
 alien_species_cyprus:taxon:eaee7f779852c82e965d3ff04c07dc7a,7KFN9,Ononis alopecuroides alopecuroides L.,scientificName_replaced_by_backbone_name,7KFN9,Ononis alopecuroides subsp. alopecuroides
 alien_species_cyprus:taxon:eaee7f779852c82e965d3ff04c07dc7a,7KFN9,Ononis alopecuroides alopecuroides L.,scientificName_replaced_by_backbone_name,7KFN9,Ononis alopecuroides subsp. alopecuroides
+alien_species_cyprus:taxon:eb74b481a9acb09166acfa1f3312baba,7JHQZ,Centaurea nigra subsp. nigra L.,scientificName_replaced_by_backbone_name,7JHQZ,Centaurea nigra subsp. nigra
 alien_species_cyprus:taxon:ebab1ec9079591a4c9c80bd362c5785f,3D77B,"Eurythoe complanata (Pallas, 1766)",filtered_on_establishmentMeans,3D77B,"Eurythoe complanata (Pallas, 1766)"
 alien_species_cyprus:taxon:ebfbcf366ff66311622c777fa35a0a2a,38TJN,"Edwardsiana platanicola (Vidano, 1961)",filtered_on_establishmentMeans,38TJN,"Edwardsiana platanicola (Vidano, 1961)"
 alien_species_cyprus:taxon:ec2308662b083101c7fd7a3d0f0c8a47,69DNS,"Carpelimus corticinus (Gravenhorst, 1806)",filtered_on_establishmentMeans,69DNS,"Carpelimus (Trogophloeus) corticinus (Gravenhorst, 1806)"
@@ -818,7 +820,7 @@ alien_species_cyprus:taxon:ee950ba665461517fd02f478a0b002d6,CHG3J,"Rotylenchulus
 alien_species_cyprus:taxon:eed318350cbb044d2ebdd37a58535742,6929F,"Brachycaudus amygdalinus (Schouteden, 1905)",filtered_on_establishmentMeans,6929F,"Brachycaudus (Thuleaphis) amygdalinus (Schouteden, 1905)"
 alien_species_cyprus:taxon:eed318350cbb044d2ebdd37a58535742,6929F,"Brachycaudus amygdalinus (Schouteden, 1905)",filtered_on_establishmentMeans,6929F,"Brachycaudus (Thuleaphis) amygdalinus (Schouteden, 1905)"
 alien_species_cyprus:taxon:efa71a01f476cd9732a98b5f85d0339a,PZQQT,"Lyphia tetraphylla (Fairmaire, 1856)",scientificName_replaced_by_backbone_name,PZQQT,"Lyphia tetraphylla (Fairmaire, 1857)"
-alien_species_cyprus:taxon:f0adce09c36f455451a422e7af613b8f,6ZY25,"Streptopelia senegalensis (Linnaeus, 1766)",merged_with_accepted,6ZY25,"Streptopelia senegalensis (Linnaeus, 1766)"
+alien_species_cyprus:taxon:f0adce09c36f455451a422e7af613b8f,6ZY25,"Streptopelia senegalensis (Linnaeus, 1766)",merged_with_accepted,4Z4BQ,"Spilopelia senegalensis (Linnaeus, 1766)"
 alien_species_cyprus:taxon:f0ba58ac292112f4337a895889c6fc07,VL5S5,"Oxidus gracilis (C.L.Koch, 1847)",scientificName_replaced_by_backbone_name,VL5S5,"Oxidus gracilis (C. L. Koch, 1847)"
 alien_species_cyprus:taxon:f0fe4f5e2e691caa128c8f12ec88d5ca,5X29G,"Brachycaudus cardui (Linnaeus, 1758)",filtered_on_establishmentMeans,5X29G,"Brachycaudus (Prunaphis) cardui (Linnaeus, 1758)"
 alien_species_cyprus:taxon:f0fe4f5e2e691caa128c8f12ec88d5ca,5X29G,"Brachycaudus cardui (Linnaeus, 1758)",filtered_on_establishmentMeans,5X29G,"Brachycaudus (Prunaphis) cardui (Linnaeus, 1758)"

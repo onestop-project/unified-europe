@@ -1,16 +1,16 @@
 taxonID,usage_id,scientificName,action,acceptedKey,acceptedName
 42909,BCBF,Ailanthus altissima Swingle,scientificName_replaced_by_backbone_name,BCBF,Ailanthus altissima (Mill.) Swingle
 42917,VJSTZ,Broussonetia papyrifera Vent.,scientificName_replaced_by_backbone_name,VJSTZ,Broussonetia papyrifera (L.) L'Hér. ex Vent.
-42919,TL92,Chamaesyce maculata (L.) Small,no_matching_distribution,TL92,Chamaesyce maculata (L.) Small
-42922,Y24D,Conyza bonariensis (L.) Cronq.,no_matching_distribution,Y24D,Conyza bonariensis (L.) Cronquist
-42923,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,Y24W,Conyza canadensis (L.) Cronquist
+42919,TL92,Chamaesyce maculata (L.) Small,no_matching_distribution,3CPMM,Euphorbia maculata L.
+42922,Y24D,Conyza bonariensis (L.) Cronq.,no_matching_distribution,6GNL6,Erigeron bonariensis L.
+42923,Y24W,Conyza canadensis (L.) Cronq.,no_matching_distribution,6GNBD,Erigeron canadensis L.
 42925,ZT4H,Cryphonectria parasitica (Murrill) M.E.Barr,scientificName_replaced_by_backbone_name,ZT4H,Cryphonectria parasitica (Murrill) M.E. Barr
-42931,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,5H68J,Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz
+42931,5H68J,Erigeron annuus subsp. septentrionalis (Fern. & Wieg.) Wagenitz,no_matching_distribution,6GNJG,Erigeron annuus (L.) Pers.
 42932,6GNJG,Erigeron annuus var. annuus,no_matching_distribution,6GNJG,Erigeron annuus (L.) Pers.
-42933,3DTRD,Fallopia japonica (Houtt.) Ronse Decraene,no_matching_distribution,3DTRD,Fallopia japonica (Houtt.) Ronse Decr.
+42933,3DTRD,Fallopia japonica (Houtt.) Ronse Decraene,no_matching_distribution,793ZB,Reynoutria japonica Houtt.
 42936,3F55T,Galinsoga quadriradiata Cav.,scientificName_replaced_by_backbone_name,3F55T,Galinsoga quadriradiata Ruiz & Pav.
 42940,3L7C7,Heteranthera limosa Willd.,scientificName_replaced_by_backbone_name,3L7C7,Heteranthera limosa (Sw.) Willd.
 42947,72G3X,Lindernia dubia Pennell,scientificName_replaced_by_backbone_name,72G3X,Lindernia dubia (L.) Pennell
-42950,QH2W7,Malcolmia africana (L.) R.Br.,merged_with_accepted,QH2W7,Malcolmia africana (L.) R. Br.
+42950,QH2W7,Malcolmia africana (L.) R.Br.,merged_with_accepted,5327W,Strigosella africana (L.) Botsch.
 42952,44NK3,"Mus musculus Linnaeus, 1758",scientificName_replaced_by_backbone_name,44NK3,"Mus (Mus) musculus Linnaeus, 1758"
-42959,77GF7,"Physa acuta Draparnaud, 1805",no_matching_distribution,77GF7,"Physa acuta Draparnaud, 1805"
+42959,77GF7,"Physa acuta Draparnaud, 1805",no_matching_distribution,4HGZ8,"Physella acuta (Draparnaud, 1805)"

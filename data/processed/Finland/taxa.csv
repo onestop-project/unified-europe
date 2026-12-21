@@ -12,13 +12,13 @@ taxonID,taxonKey,scientificName,taxonRank
 105010,5TZQZ,Ambrosia artemisiifolia L.,species
 105011,92SRR,Amelanchier × spicata (Lam.) K.Koch,species
 105014,FBFY,Aphanomyces astaci Schikora,species
-105016,99GDX,Aster × salignus Willd.,species
+105016,7B6K2,Symphyotrichum × salignum (Willd.) G.L.Nesom,species
 105017,K2GH,Avena fatua L.,species
-105018,MMQBK,"Balanus improvisus Darwin, 1854",species
+105018,LCHLX,"Amphibalanus improvisus (Darwin, 1854)",species
 105019,5WRC3,"Branta canadensis (Linnaeus, 1758)",species
 105020,ND3L,Bromus inermis Leyss.,species
 105021,VL7N3,Bromus sterilis L.,species
-105022,Q82P,Calystegia sepium (L.) R.Br.,species
+105022,DNYM6,Convolvulus sepium subsp. sepium,subspecies
 105024,R32T,"Carassius gibelio (Bloch, 1782)",species
 105025,RQPV,"Castor canadensis Kuhl, 1820",species
 105026,RW3W,"Catostomus catostomus (Forster, 1773)",species
@@ -27,7 +27,7 @@ taxonID,taxonKey,scientificName,taxonRank
 105029,SSYB,"Cercopagis pengoi (Ostroumov, 1891)",species
 105032,6B288,"Cordylophora caspia (Pallas, 1771)",species
 105033,YDB5,"Coregonus peled (Gmelin, 1789)",species
-105034,VCQCK,Cornus alba var. alba,variety
+105034,YGGQ,Cornus alba L.,species
 105036,33HRJ,"Cyprinus carpio Linnaeus, 1758",species
 105037,37M79,"Dreissena polymorpha (Pallas, 1771)",species
 105038,38GZJ,Echinochloa crus-galli (L.) P.Beauv.,species
@@ -35,7 +35,7 @@ taxonID,taxonKey,scientificName,taxonRank
 105041,6G4VY,Epilobium ciliatum Raf.,species
 105042,3B3LX,"Eriocheir sinensis H. Milne Edwards, 1853",species
 105043,3DGBC,"Evadne anonyx Sars, 1897",species
-105047,NTF2Z,"Felis sylvestris catus Linnaeus, 1758",subspecies
+105047,3DXV3,"Felis catus Linnaeus, 1758",species
 105048,3F3DZ,Galega orientalis Lam.,species
 105049,6JVJQ,Galium album Mill.,species
 105050,6JVJQ,Galium album Mill.,species
@@ -86,7 +86,7 @@ taxonID,taxonKey,scientificName,taxonRank
 105099,4Y76S,Solidago canadensis L.,species
 105100,6Z4X2,Solidago gigantea Aiton,species
 105101,4YB6Z,Sorbaria sorbifolia (L.) A.Braun,species
-105103,DQWP9,Symphytum officinale var. officinale,variety
+105103,53QG6,Symphytum officinale L.,species
 105104,53QH5,Symphytum × uplandicum Nyman,species
 105105,558DV,"Telmatogeton japonicus Tokunaga, 1933",species
 105106,56NTV,Thuja plicata Donn ex D.Don,species

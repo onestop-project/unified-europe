@@ -25,11 +25,11 @@ taxonID,taxonKey,scientificName,taxonRank
 1027,DXGQ,Anemone ranunculoides L.,species
 1028,DY93,Anethum graveolens L.,species
 1030,F2W4,Antirrhinum majus L.,species
-1031,FB5B,"Aphanius dispar (Rüppell, 1829)",species
-1032,FB5R,"Aphanius iberus (Valenciennes, 1846)",species
+1031,5VLYN,"Aphaniops dispar (Rüppell, 1829)",species
+1032,D559C,"Apricaphanius iberus (Valenciennes, 1846)",species
 1034,G4Y9,Aralia spinosa L.,species
 1036,682X5,"Arion fasciatus (Nilsson, 1823)",species
-1037,GMTN,"Arion (Arion) rufus (Linnaeus, 1758)",species
+1037,C69NB,"Arion ater rufus (Linnaeus, 1758)",subspecies
 1038,67QZD,Aristida oligantha Michx.,species
 1039,VJT6M,"Armoracia rusticana G.Gaertn., B.Mey. & Scherb.",species
 1040,GW2V,Artemisia annua L.,species
@@ -38,8 +38,8 @@ taxonID,taxonKey,scientificName,taxonRank
 1043,LQ38J,Asparagopsis taxiformis (Delile) Trevisan,species
 1044,688F5,Atriplex hortensis L.,species
 1045,67YM7,Azolla filiculoides Lam.,species
-1046,BSH34,Bassia scoparia (L.) Beck,species
-1047,7JFF3,Beta vulgaris subsp. vulgaris,subspecies
+1046,KVF9,Bassia scoparia (L.) Voss,species
+1047,LNNK,Beta vulgaris L.,species
 1048,LS97,Bidens frondosa L.,species
 1049,MR2T,Bougainvillea glabra Choisy,species
 1050,MSSL,"Brachidontes pharaonis (P. Fischer, 1870)",species
@@ -67,7 +67,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1073,S49W,Celosia argentea L.,species
 1075,SMYV,Ceratocystis platani (J.M. Walter) Engelbr. & T.C. Harr.,species
 1079,3MS5,Chenopodium L.,genus
-1080,MPWB9,Chrysanthemum segetum L.,species
+1080,6KGR2,Glebionis segetum (L.) Fourr.,species
 1082,VMHN,Citrullus lanatus (Thunb.) Matsum. & Nakai,species
 1084,WN3S,"Cochlicella barbara (Linnaeus, 1758)",species
 1086,D2Z69,"Codium fragile subsp. fragile (Suringar) Hariot, 1889",subspecies
@@ -83,7 +83,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1098,32ZLZ,Cydonia oblonga Mill.,species
 1099,VJTMB,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",species
 1100,6C6PZ,Cynara cardunculus L.,species
-1101,B3GJW,Cynara scolymus L.,species
+1101,9BBBS,Cynara cardunculus var. hortensis (Mill.) Brot.,variety
 1102,6BVPS,Cyperus alternifolius L.,species
 1103,33HRJ,"Cyprinus carpio Linnaeus, 1758",species
 1104,34B7C,Datura stramonium L.,species
@@ -133,7 +133,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1154,3KKX8,Hemerocallis fulva (L.) L.,species
 1155,3KKXG,Hemerocallis lilioasphodelus L.,species
 1157,3M2F8,Hippophae rhamnoides L.,species
-1158,3MNWP,Hordeum distichon L.,species
+1158,5HZ7X,Hordeum vulgare subsp. distichon (L.) Körn.,subspecies
 1159,3MNZG,Hordeum murinum L.,species
 1160,6MFNY,Humulus lupulus L.,species
 1161,6MR5M,"Hypophthalmichthys molitrix (Valenciennes, 1844)",species
@@ -176,7 +176,7 @@ taxonID,taxonKey,scientificName,taxonRank
 1204,3ZJGV,Melissa officinalis L.,species
 1206,72ZHW,Mentha spicata L.,species
 1207,3ZSB4,Mentha suaveolens Ehrh.,species
-1208,6RBGS,Mespilus germanica L.,species
+1208,KZY7R,Crataegus germanica (L.) K.Koch ex Kuntze,species
 1209,43LGW,Mirabilis jalapa L.,species
 1211,44FPX,Morus alba L.,species
 1212,44FTD,Morus nigra L.,species
@@ -197,8 +197,8 @@ taxonID,taxonKey,scientificName,taxonRank
 1228,49JFF,"Oncorhynchus mykiss (Walbaum, 1792)",species
 1229,49L68,Onobrychis viciifolia Scop.,species
 1230,6T3LT,Opuntia ficus-indica (L.) Mill.,species
-1232,753PL,Opuntia vulgaris Mill.,species
-1234,6T85Z,Orobanche lavandulacea Rchb.,species
+1232,9YKCH,Opuntia humifusa subsp. humifusa,subspecies
+1234,7KLLJ,Phelipanche lavandulacea subsp. lavandulacea,subspecies
 1235,6TGDJ,Oxalis pes-caprae L.,species
 1236,7NJ5M,Oxalis stricta L.,species
 1237,8M4TZ,"Oxychilus camelinus (Bourguignat, 1852)",species
@@ -225,13 +225,13 @@ taxonID,taxonKey,scientificName,taxonRank
 1263,77KSH,Pinus pinaster Aiton,species
 1264,4JKHZ,"Planorbarius corneus (Linnaeus, 1758)",species
 1265,4KSF6,"Poecilia reticulata Peters, 1859",species
-1266,4L9R8,Polygonum orientale L.,species
+1266,4F9VK,Persicaria orientalis (L.) Spach,species
 1267,4LQTH,"Pomatias elegans (O. F. Müller, 1774)",species
 1269,4M2DF,Portulaca oleracea L.,species
 1270,4N8NW,Prunus armeniaca L.,species
 1272,4N8QS,Prunus cerasus L.,species
 1273,4N8SY,Prunus domestica L.,species
-1275,5KPHQ,Prunus domestica subsp. domestica L.,subspecies
+1275,5KPHQ,Prunus domestica subsp. domestica,subspecies
 1276,4N94F,Prunus persica (L.) Stokes,species
 1277,4P9F3,"Pseudorasbora parva (Temminck & Schlegel, 1846)",species
 1278,4PTR3,"Pteria hirundo (Linnaeus, 1758)",species
@@ -286,16 +286,16 @@ taxonID,taxonKey,scientificName,taxonRank
 1344,7G2QH,Vicia faba L.,species
 1346,7FSGR,Vicia sativa L.,species
 1347,5BM7B,Vitis vinifera L.,species
-1348,V56K5,Vitis vinifera var. vinifera,variety
+1348,5BM7B,Vitis vinifera L.,species
 1349,7G5GQ,"Vitrea contracta (Westerlund, 1871)",species
 1350,7G588,"Viviparus viviparus (Linnaeus, 1758)",species
 1351,5BV3M,Washingtonia filifera (T.Moore & Mast.) H.Wendl. ex de Bary,species
-1352,5BV46,Washingtonia robusta H.Wendl.,species
+1352,5S4QM,Washingtonia filifera var. robusta (H.Wendl.) Parish,variety
 1353,VJR5H,Womersleyella setacea (Hollenberg) R.E.Norris,species
 1356,5CDKK,"Xerotricha conspurcata (Draparnaud, 1801)",species
 1357,5CT6S,Yucca filamentosa L.,species
 1358,5CW7S,Zantedeschia aethiopica (L.) Spreng.,species
 1359,5CXX5,Zea mays L.,species
 1360,5D5LY,Zinnia elegans Jacq.,species
-1361,5D657,Ziziphus zizyphus (L.) H.Karst.,species
+1361,5D5Z9,Ziziphus jujuba Mill.,species
 1362,7GF7W,"Zonitoides arboreus (Say, 1817)",species
